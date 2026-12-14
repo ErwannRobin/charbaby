@@ -1,0 +1,193 @@
+{
+ "run": "vela_iter5",
+ "backend": "CYCLES_OPTIX",
+ "per_view": {
+  "03-01-front-head": {
+   "legacy_metrics": {
+    "hair_iou": 0.8227,
+    "fg_iou": 0.9165,
+    "skin_bleed_pct": 0.964,
+    "nonhair_bleed_pct": 2.33,
+    "hair_dE_palette": 5.2,
+    "hair_dE_pixel_med": 8.86,
+    "psnr_full": 20.15,
+    "psnr_hair": 16.72
+   },
+   "reported": {
+    "hair_iou": 0.8199,
+    "fg_iou": 0.9165,
+    "skin_bleed_pct": 0.936,
+    "nonhair_bleed_pct": 2.29,
+    "hair_dE_palette": 2.92,
+    "hair_dE_pixel_med": 9.52,
+    "psnr_full": 20.08,
+    "psnr_hair": 16.57
+   },
+   "abs_delta": {
+    "hair_iou": 0.0028000000000000247,
+    "fg_iou": 0.0,
+    "skin_bleed_pct": 0.027999999999999914,
+    "nonhair_bleed_pct": 0.040000000000000036,
+    "hair_dE_palette": 2.2800000000000002,
+    "hair_dE_pixel_med": 0.6600000000000001,
+    "psnr_full": 0.07000000000000028,
+    "psnr_hair": 0.14999999999999858
+   },
+   "mean_abs_level_diff": 1.3654796459056713,
+   "pct_px_diff_gt_2_levels": 19.90119086371528,
+   "mask_iou_new_vs_stored": 0.9921343965317024
+  },
+  "03-02-45-degree-head": {
+   "legacy_metrics": {
+    "hair_iou": 0.7489,
+    "fg_iou": 0.8608,
+    "skin_bleed_pct": 1.682,
+    "nonhair_bleed_pct": 1.89,
+    "hair_dE_palette": 4.86,
+    "hair_dE_pixel_med": 7.06,
+    "psnr_full": 21.05,
+    "psnr_hair": 18.48
+   },
+   "reported": {
+    "hair_iou": 0.7471,
+    "fg_iou": 0.8605,
+    "skin_bleed_pct": 1.683,
+    "nonhair_bleed_pct": 1.89,
+    "hair_dE_palette": 3.54,
+    "hair_dE_pixel_med": 7.24,
+    "psnr_full": 21.08,
+    "psnr_hair": 18.63
+   },
+   "abs_delta": {
+    "hair_iou": 0.0018000000000000238,
+    "fg_iou": 0.00029999999999996696,
+    "skin_bleed_pct": 0.001000000000000112,
+    "nonhair_bleed_pct": 0.0,
+    "hair_dE_palette": 1.3200000000000003,
+    "hair_dE_pixel_med": 0.1800000000000006,
+    "psnr_full": 0.029999999999997584,
+    "psnr_hair": 0.14999999999999858
+   },
+   "mean_abs_level_diff": 1.0634596082899306,
+   "pct_px_diff_gt_2_levels": 17.510986328125,
+   "mask_iou_new_vs_stored": 0.9930068715088652
+  },
+  "03-03-profile-head": {
+   "legacy_metrics": {
+    "hair_iou": 0.9478,
+    "fg_iou": 0.9595,
+    "skin_bleed_pct": 0.644,
+    "nonhair_bleed_pct": 0.91,
+    "hair_dE_palette": 3.29,
+    "hair_dE_pixel_med": 7.03,
+    "psnr_full": 20.48,
+    "psnr_hair": 18.08
+   },
+   "reported": {
+    "hair_iou": 0.9479,
+    "fg_iou": 0.9594,
+    "skin_bleed_pct": 0.441,
+    "nonhair_bleed_pct": 0.76,
+    "hair_dE_palette": 2.53,
+    "hair_dE_pixel_med": 7.58,
+    "psnr_full": 20.44,
+    "psnr_hair": 18.0
+   },
+   "abs_delta": {
+    "hair_iou": 9.999999999998899e-05,
+    "fg_iou": 9.999999999998899e-05,
+    "skin_bleed_pct": 0.203,
+    "nonhair_bleed_pct": 0.15000000000000002,
+    "hair_dE_palette": 0.7600000000000002,
+    "hair_dE_pixel_med": 0.5499999999999998,
+    "psnr_full": 0.03999999999999915,
+    "psnr_hair": 0.0799999999999983
+   },
+   "mean_abs_level_diff": 1.9184186017071758,
+   "pct_px_diff_gt_2_levels": 28.17874484592014,
+   "mask_iou_new_vs_stored": 0.9964033620989552
+  },
+  "03-04-3-quartes-back-head": {
+   "legacy_metrics": {
+    "hair_iou": 0.7669,
+    "fg_iou": 0.8304,
+    "skin_bleed_pct": 66.776,
+    "nonhair_bleed_pct": 29.02,
+    "hair_dE_palette": 1.54,
+    "hair_dE_pixel_med": 8.03,
+    "psnr_full": 16.73,
+    "psnr_hair": 17.74
+   },
+   "reported": {
+    "hair_iou": 0.767,
+    "fg_iou": 0.8305,
+    "skin_bleed_pct": 66.767,
+    "nonhair_bleed_pct": 29.0,
+    "hair_dE_palette": 2.53,
+    "hair_dE_pixel_med": 9.19,
+    "psnr_full": 16.7,
+    "psnr_hair": 17.33
+   },
+   "abs_delta": {
+    "hair_iou": 9.999999999998899e-05,
+    "fg_iou": 9.999999999998899e-05,
+    "skin_bleed_pct": 0.009000000000000341,
+    "nonhair_bleed_pct": 0.019999999999999574,
+    "hair_dE_palette": 0.9899999999999998,
+    "hair_dE_pixel_med": 1.1600000000000001,
+    "psnr_full": 0.030000000000001137,
+    "psnr_hair": 0.41000000000000014
+   },
+   "mean_abs_level_diff": 3.787128589771412,
+   "pct_px_diff_gt_2_levels": 51.17102728949653,
+   "mask_iou_new_vs_stored": 0.9980431553580563
+  },
+  "03-05-back-head": {
+   "legacy_metrics": {
+    "hair_iou": 0.8448,
+    "fg_iou": 0.8678,
+    "skin_bleed_pct": 0.458,
+    "nonhair_bleed_pct": 17.25,
+    "hair_dE_palette": 5.11,
+    "hair_dE_pixel_med": 10.25,
+    "psnr_full": 17.48,
+    "psnr_hair": 16.55
+   },
+   "reported": {
+    "hair_iou": 0.8447,
+    "fg_iou": 0.8679,
+    "skin_bleed_pct": 0.458,
+    "nonhair_bleed_pct": 17.22,
+    "hair_dE_palette": 8.82,
+    "hair_dE_pixel_med": 12.71,
+    "psnr_full": 16.76,
+    "psnr_hair": 15.08
+   },
+   "abs_delta": {
+    "hair_iou": 9.999999999998899e-05,
+    "fg_iou": 9.999999999998899e-05,
+    "skin_bleed_pct": 0.0,
+    "nonhair_bleed_pct": 0.030000000000001137,
+    "hair_dE_palette": 3.71,
+    "hair_dE_pixel_med": 2.460000000000001,
+    "psnr_full": 0.7199999999999989,
+    "psnr_hair": 1.4700000000000006
+   },
+   "mean_abs_level_diff": 4.077620894820602,
+   "pct_px_diff_gt_2_levels": 43.23493109809028,
+   "mask_iou_new_vs_stored": 0.9983394793369648
+  }
+ },
+ "worst_abs_delta": {
+  "fg_iou": 0.00029999999999996696,
+  "hair_dE_palette": 3.71,
+  "hair_dE_pixel_med": 2.460000000000001,
+  "hair_iou": 0.0028000000000000247,
+  "nonhair_bleed_pct": 0.15000000000000002,
+  "psnr_full": 0.7199999999999989,
+  "psnr_hair": 1.4700000000000006,
+  "skin_bleed_pct": 0.203
+ },
+ "worst_mean_abs_level_diff": 4.077620894820602,
+ "worst_mask_iou_new_vs_stored": 0.9921343965317024
+}

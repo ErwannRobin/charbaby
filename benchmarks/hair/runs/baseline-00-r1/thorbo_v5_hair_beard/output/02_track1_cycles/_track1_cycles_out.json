@@ -1,0 +1,25 @@
+{
+  "rendered": {
+    "03-01-head-front": {
+      "rgb": "C:\\Users\\Public\\Documents\\Github\\model-workflow\\claude-charbaby\\out\\hair_v3_engine\\thorbo_v5_hair_beard\\02_track1_cycles\\track1_cycles_03-01-head-front.png",
+      "mask": "C:\\Users\\Public\\Documents\\Github\\model-workflow\\claude-charbaby\\out\\hair_v3_engine\\thorbo_v5_hair_beard\\02_track1_cycles\\track1_cycles_mask_03-01-head-front.png"
+    },
+    "03-02-head-45-degree": {
+      "rgb": "C:\\Users\\Public\\Documents\\Github\\model-workflow\\claude-charbaby\\out\\hair_v3_engine\\thorbo_v5_hair_beard\\02_track1_cycles\\track1_cycles_03-02-head-45-degree.png",
+      "mask": "C:\\Users\\Public\\Documents\\Github\\model-workflow\\claude-charbaby\\out\\hair_v3_engine\\thorbo_v5_hair_beard\\02_track1_cycles\\track1_cycles_mask_03-02-head-45-degree.png"
+    },
+    "03-03-head-profile": {
+      "rgb": "C:\\Users\\Public\\Documents\\Github\\model-workflow\\claude-charbaby\\out\\hair_v3_engine\\thorbo_v5_hair_beard\\02_track1_cycles\\track1_cycles_03-03-head-profile.png",
+      "mask": "C:\\Users\\Public\\Documents\\Github\\model-workflow\\claude-charbaby\\out\\hair_v3_engine\\thorbo_v5_hair_beard\\02_track1_cycles\\track1_cycles_mask_03-03-head-profile.png"
+    },
+    "03-04-head-3quarter-back": {
+      "rgb": "C:\\Users\\Public\\Documents\\Github\\model-workflow\\claude-charbaby\\out\\hair_v3_engine\\thorbo_v5_hair_beard\\02_track1_cycles\\track1_cycles_03-04-head-3quarter-back.png",
+      "mask": "C:\\Users\\Public\\Documents\\Github\\model-workflow\\claude-charbaby\\out\\hair_v3_engine\\thorbo_v5_hair_beard\\02_track1_cycles\\track1_cycles_mask_03-04-head-3quarter-back.png"
+    },
+    "03-05-head-back": {
+      "rgb": "C:\\Users\\Public\\Documents\\Github\\model-workflow\\claude-charbaby\\out\\hair_v3_engine\\thorbo_v5_hair_beard\\02_track1_cycles\\track1_cycles_03-05-head-back.png",
+      "mask": "C:\\Users\\Public\\Documents\\Github\\model-workflow\\claude-charbaby\\out\\hair_v3_engine\\thorbo_v5_hair_beard\\02_track1_cycles\\track1_cycles_mask_03-05-head-back.png"
+    }
+  },
+  "backend": "CYCLES_OPTIX"
+}

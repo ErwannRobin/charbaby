@@ -1,0 +1,52 @@
+{
+ "synth_rex_g0": {
+  "true_voxels": 79986,
+  "missing_voxels": 7654,
+  "missing_share": 0.09569174605555972,
+  "lateral_camera_sides": [
+   1
+  ],
+  "missing_in_unobserved_rear_region": 5220,
+  "true_in_unobserved_rear_region": 31672,
+  "missing_share_of_true_in_unobserved_rear": 0.16481434705733772,
+  "missing_share_of_true_elsewhere": 0.05037877219853459,
+  "missing_inside_body_exclusion": 3507,
+  "missing_within_3mm_of_body": 0,
+  "missing_beyond_3mm": 4147,
+  "missing_beyond_3mm_by_zone": {
+   "crown": 36,
+   "front": 0,
+   "temple_left": 2,
+   "temple_right": 3,
+   "occiput": 4102,
+   "nape": 4
+  },
+  "missing_beyond_3mm_in_unobserved_rear": 4106
+ },
+ "synth_vela_g0": {
+  "true_voxels": 107204,
+  "missing_voxels": 5612,
+  "missing_share": 0.052348792955486737,
+  "lateral_camera_sides": [
+   -1,
+   -1
+  ],
+  "missing_in_unobserved_rear_region": 2282,
+  "true_in_unobserved_rear_region": 38870,
+  "missing_share_of_true_in_unobserved_rear": 0.05870851556470286,
+  "missing_share_of_true_elsewhere": 0.048731231890420584,
+  "missing_inside_body_exclusion": 4480,
+  "missing_within_3mm_of_body": 0,
+  "missing_beyond_3mm": 1132,
+  "missing_beyond_3mm_by_zone": {
+   "crown": 521,
+   "temple_left": 7,
+   "temple_right": 18,
+   "occiput": 551,
+   "nape": 33,
+   "side_low_left": 0,
+   "side_low_right": 2
+  },
+  "missing_beyond_3mm_in_unobserved_rear": 991
+ }
+}

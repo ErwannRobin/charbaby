@@ -1,0 +1,25 @@
+{
+  "results": {
+    "03-01-head-front": {
+      "rgb": "C:\\Users\\Public\\Documents\\Github\\model-workflow\\claude-charbaby\\out\\hair_v3_engine\\thorbo_v5_hair_beard\\00_base\\bare_renders\\bare_03-01-head-front.png",
+      "depth_npy": "C:\\Users\\Public\\Documents\\Github\\model-workflow\\claude-charbaby\\out\\hair_v3_engine\\thorbo_v5_hair_beard\\00_base\\bare_renders\\bare_03-01-head-front_depth.npy"
+    },
+    "03-02-head-45-degree": {
+      "rgb": "C:\\Users\\Public\\Documents\\Github\\model-workflow\\claude-charbaby\\out\\hair_v3_engine\\thorbo_v5_hair_beard\\00_base\\bare_renders\\bare_03-02-head-45-degree.png",
+      "depth_npy": "C:\\Users\\Public\\Documents\\Github\\model-workflow\\claude-charbaby\\out\\hair_v3_engine\\thorbo_v5_hair_beard\\00_base\\bare_renders\\bare_03-02-head-45-degree_depth.npy"
+    },
+    "03-03-head-profile": {
+      "rgb": "C:\\Users\\Public\\Documents\\Github\\model-workflow\\claude-charbaby\\out\\hair_v3_engine\\thorbo_v5_hair_beard\\00_base\\bare_renders\\bare_03-03-head-profile.png",
+      "depth_npy": "C:\\Users\\Public\\Documents\\Github\\model-workflow\\claude-charbaby\\out\\hair_v3_engine\\thorbo_v5_hair_beard\\00_base\\bare_renders\\bare_03-03-head-profile_depth.npy"
+    },
+    "03-04-head-3quarter-back": {
+      "rgb": "C:\\Users\\Public\\Documents\\Github\\model-workflow\\claude-charbaby\\out\\hair_v3_engine\\thorbo_v5_hair_beard\\00_base\\bare_renders\\bare_03-04-head-3quarter-back.png",
+      "depth_npy": "C:\\Users\\Public\\Documents\\Github\\model-workflow\\claude-charbaby\\out\\hair_v3_engine\\thorbo_v5_hair_beard\\00_base\\bare_renders\\bare_03-04-head-3quarter-back_depth.npy"
+    },
+    "03-05-head-back": {
+      "rgb": "C:\\Users\\Public\\Documents\\Github\\model-workflow\\claude-charbaby\\out\\hair_v3_engine\\thorbo_v5_hair_beard\\00_base\\bare_renders\\bare_03-05-head-back.png",
+      "depth_npy": "C:\\Users\\Public\\Documents\\Github\\model-workflow\\claude-charbaby\\out\\hair_v3_engine\\thorbo_v5_hair_beard\\00_base\\bare_renders\\bare_03-05-head-back_depth.npy"
+    }
+  },
+  "backend": "CYCLES_OPTIX"
+}

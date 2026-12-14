@@ -1,0 +1,1 @@
+C:\Users\Public\Documents\Github\model-workflow\claude-charbaby\src\charbaby\hairbench\__main__.py evaluate-strands --case benchmarks/hair/manifests/cases/rex_4v.json --strands benchmarks/hair/data/stored_baseline/thorbo_iter2/02_track1_cycles/thorbo_iter2_track1_125k.npz --run-id legacy-stored-coverage-v2

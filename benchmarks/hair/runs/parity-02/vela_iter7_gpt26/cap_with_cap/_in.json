@@ -1,0 +1,250 @@
+{
+  "in_blend": "C:\\Users\\Public\\Documents\\Github\\model-workflow\\claude-charbaby\\out\\hair_v2_vela\\00_base\\skin_baked_ear_aligned.blend",
+  "studio_cfg_json": "C:\\Users\\Public\\Documents\\Github\\model-workflow\\claude-charbaby\\benchmarks\\hair\\data\\stored_baseline\\vela_iter7_gpt26\\_studio_cfg_6view.json",
+  "strands_npz": "C:\\Users\\Public\\Documents\\Github\\model-workflow\\claude-charbaby\\benchmarks\\hair\\data\\stored_baseline\\vela_iter7_gpt26\\02_track1_cycles\\vela_iter7_gpt26_track1.npz",
+  "root_cap_npz": "C:\\Users\\Public\\Documents\\Github\\model-workflow\\claude-charbaby\\benchmarks\\hair\\data\\stored_baseline\\vela_iter7_gpt26\\02_track1_cycles\\vela_iter7_gpt26_root_cap.npz",
+  "hair_light_gains": {
+    "front": 1.042,
+    "side": 1.247,
+    "back": 1.553,
+    "top": 1.05
+  },
+  "max_bounces": 32,
+  "transmission_bounces": 32,
+  "curve_shape": "ROUNDED",
+  "out_dir": "C:\\Users\\Public\\Documents\\Github\\model-workflow\\claude-charbaby\\benchmarks\\hair\\runs\\parity-02\\vela_iter7_gpt26\\cap_with_cap",
+  "res": 768,
+  "samples": 8,
+  "prefix": "track1_cycles",
+  "use_point_color": true,
+  "extra_views": {
+    "novel_minus90_right_ear": {
+      "name": "orbit_-90",
+      "width": 1254,
+      "height": 1254,
+      "K": [
+        [
+          3385.8,
+          0.0,
+          627.0
+        ],
+        [
+          0.0,
+          3385.8,
+          627.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "R": [
+        [
+          6.402655026951344e-17,
+          -1.0,
+          0.0
+        ],
+        [
+          0.026176948307873094,
+          1.6760196967364912e-18,
+          -0.9996573249755573
+        ],
+        [
+          0.9996573249755573,
+          6.400460996983485e-17,
+          0.026176948307873094
+        ]
+      ],
+      "t": [
+        -0.09825948625802994,
+        1.5612018236642142,
+        0.8264196897983085
+      ]
+    },
+    "novel_plus90_left_ear": {
+      "name": "orbit_+90",
+      "width": 1254,
+      "height": 1254,
+      "K": [
+        [
+          3385.8,
+          0.0,
+          627.0
+        ],
+        [
+          0.0,
+          3385.8,
+          627.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "R": [
+        [
+          6.402655026951344e-17,
+          1.0,
+          -0.0
+        ],
+        [
+          -0.026176948307873094,
+          1.6760196967364912e-18,
+          -0.9996573249755573
+        ],
+        [
+          -0.9996573249755573,
+          6.400460996983485e-17,
+          0.026176948307873094
+        ]
+      ],
+      "t": [
+        0.09825948625802994,
+        1.5612017225218648,
+        0.8264158273278163
+      ]
+    },
+    "novel_plus135_3qback_left": {
+      "name": "03-04-3-quartes-back-head",
+      "kind": "three_quarter_back_heldout",
+      "width": 1254,
+      "height": 1254,
+      "K": [
+        [
+          3385.8,
+          0.0,
+          627.0
+        ],
+        [
+          0.0,
+          3385.8,
+          627.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "R": [
+        [
+          -0.7301574604013547,
+          0.6832789203687205,
+          0.0
+        ],
+        [
+          0.059788105751265516,
+          0.063890060348992,
+          -0.9961643652526815
+        ],
+        [
+          -0.6806581119996439,
+          -0.7273568430752253,
+          -0.08750175655792487
+        ]
+      ],
+      "t": [
+        0.06713722509717544,
+        1.5620246088705843,
+        0.9656386774881324
+      ],
+      "image_path": "C:\\Users\\Public\\Documents\\Github\\model-workflow\\claude-charbaby\\out\\_external\\comfy_input_characters\\vela_marr\\03-04-3-quartes-back-head.png",
+      "masks_dir": "C:\\Users\\Public\\Documents\\Github\\model-workflow\\claude-charbaby\\out\\vela_marr_bald_v2_test\\00_ingest\\03-04-3-quartes-back-head\\masks",
+      "method": "heldout_ear_silhouette_calibrated",
+      "calib_score": 0.6452
+    },
+    "novel_plus45_front_left": {
+      "name": "orbit_+45",
+      "width": 1254,
+      "height": 1254,
+      "K": [
+        [
+          3385.8,
+          0.0,
+          627.0
+        ],
+        [
+          0.0,
+          3385.8,
+          627.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "R": [
+        [
+          0.7071067811865475,
+          0.7071067811865475,
+          -0.0
+        ],
+        [
+          0.024677670778335947,
+          -0.024677670778335947,
+          -0.9993908270190958
+        ],
+        [
+          -0.7066760308408344,
+          0.7066760308408344,
+          -0.0348994967025009
+        ]
+      ],
+      "t": [
+        0.06948131510661176,
+        1.558360805811643,
+        0.9912393574971342
+      ]
+    }
+  },
+  "view_names": [
+    "03-01-front-head",
+    "03-02-45-degree-head",
+    "03-03-profile-head",
+    "03-04-3-quartes-back-head",
+    "03-05-back-head",
+    "03-06-left-profile-head",
+    "novel_minus90_right_ear",
+    "novel_plus90_left_ear",
+    "novel_plus135_3qback_left",
+    "novel_plus45_front_left"
+  ],
+  "hair_material": {
+    "root_rgb_lin": [
+      0.30603199999999997,
+      0.24756599999999998,
+      0.231632
+    ],
+    "mid_rgb_lin": [
+      0.4936,
+      0.3993,
+      0.3736
+    ],
+    "tip_rgb_lin": [
+      0.54296,
+      0.43923,
+      0.41096
+    ],
+    "root_cap_rgb_lin": [
+      0.355392,
+      0.287496,
+      0.268992
+    ],
+    "root_cap_opacity": 0.9,
+    "color_scale": [
+      0.47040000000000004,
+      0.42,
+      0.42
+    ],
+    "roughness": 0.27,
+    "radial_roughness": 0.36,
+    "coat": 0.05,
+    "cuticle_angle_deg": 2.0,
+    "random_color": 0.06,
+    "root_radius_m": 0.000185,
+    "tip_radius_m": 7.2e-05
+  }
+}

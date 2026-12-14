@@ -1,0 +1,192 @@
+{
+ "case": "rex_4v",
+ "fit_views": [
+  "03-01-head-front",
+  "03-02-head-45-degree",
+  "03-03-head-profile",
+  "03-05-head-back"
+ ],
+ "grid_res": 128,
+ "voxel_spacing_mm": [
+  2.9921259467057353,
+  3.228346428533239,
+  3.3464563174510564
+ ],
+ "front_surface_tolerance_mm": 5.019684476176585,
+ "seen_and_unseen": {
+  "all": {
+   "hull_voxels": 119827,
+   "front_surface_voxels": 9044,
+   "unobserved_share": 0.9245245228537808
+  },
+  "zones": {
+   "crown": {
+    "hull_voxels": 57768,
+    "front_surface_voxels": 2425,
+    "unobserved_share": 0.9580217421409777
+   },
+   "front": {
+    "hull_voxels": 1935,
+    "front_surface_voxels": 729,
+    "unobserved_share": 0.6232558139534884
+   },
+   "temple_left": {
+    "hull_voxels": 7164,
+    "front_surface_voxels": 1689,
+    "unobserved_share": 0.7642378559463987
+   },
+   "temple_right": {
+    "hull_voxels": 7414,
+    "front_surface_voxels": 592,
+    "unobserved_share": 0.920151065551659
+   },
+   "occiput": {
+    "hull_voxels": 45103,
+    "front_surface_voxels": 3580,
+    "unobserved_share": 0.9206261224308805
+   },
+   "nape": {
+    "hull_voxels": 443,
+    "front_surface_voxels": 29,
+    "unobserved_share": 0.9345372460496614
+   },
+   "side_low_left": {
+    "hull_voxels": 0,
+    "front_surface_voxels": 0,
+    "unobserved_share": NaN
+   },
+   "side_low_right": {
+    "hull_voxels": 0,
+    "front_surface_voxels": 0,
+    "unobserved_share": NaN
+   },
+   "front_low": {
+    "hull_voxels": 0,
+    "front_surface_voxels": 0,
+    "unobserved_share": NaN
+   }
+  }
+ },
+ "hull_reach_from_head": {
+  "all": {
+   "n": 119827,
+   "p50_mm": 26.4896247535944,
+   "p95_mm": 99.72882270812988,
+   "max_mm": 163.26187551021576
+  },
+  "zones": {
+   "crown": {
+    "n": 57768,
+    "p50_mm": 30.08474037051201,
+    "p95_mm": 117.17046052217484,
+    "max_mm": 154.06417846679688
+   },
+   "front": {
+    "n": 1935,
+    "p50_mm": 60.0002259016037,
+    "p95_mm": 153.23685109615326,
+    "max_mm": 163.26187551021576
+   },
+   "temple_left": {
+    "n": 7164,
+    "p50_mm": 24.28651787340641,
+    "p95_mm": 43.8411720097065,
+    "max_mm": 56.598711758852005
+   },
+   "temple_right": {
+    "n": 7414,
+    "p50_mm": 22.99603447318077,
+    "p95_mm": 43.95700246095657,
+    "max_mm": 57.57846310734749
+   },
+   "occiput": {
+    "n": 45103,
+    "p50_mm": 22.99603447318077,
+    "p95_mm": 50.42213946580887,
+    "max_mm": 73.34645092487335
+   },
+   "nape": {
+    "n": 443,
+    "p50_mm": 7.130767218768597,
+    "p95_mm": 24.07624199986458,
+    "max_mm": 30.08474037051201
+   },
+   "side_low_left": {
+    "n": 0,
+    "p50_mm": NaN,
+    "p95_mm": NaN,
+    "max_mm": NaN
+   },
+   "side_low_right": {
+    "n": 0,
+    "p50_mm": NaN,
+    "p95_mm": NaN,
+    "max_mm": NaN
+   },
+   "front_low": {
+    "n": 0,
+    "p50_mm": NaN,
+    "p95_mm": NaN,
+    "max_mm": NaN
+   }
+  }
+ },
+ "hull_volume_cm3": 3873.4668985337403,
+ "slices": {
+  "image": "volume_slices.png",
+  "slices": [
+   {
+    "name": "crown",
+    "z_m": 1.7162436265645065,
+    "index": 109
+   },
+   {
+    "name": "temples",
+    "z_m": 1.679432607072545,
+    "index": 98
+   },
+   {
+    "name": "occiput",
+    "z_m": 1.6459680438980344,
+    "index": 88
+   },
+   {
+    "name": "nape",
+    "z_m": 1.5890782865013664,
+    "index": 71
+   },
+   {
+    "name": "sagittal",
+    "x_m": -0.0014960033687080876,
+    "index": 63
+   }
+  ],
+  "legend": {
+   "body": [
+    110,
+    110,
+    110
+   ],
+   "hull_unobserved": [
+    60,
+    150,
+    240
+   ],
+   "hull_front_surface": [
+    210,
+    130,
+    40
+   ],
+   "true_hair_inside_hull": [
+    70,
+    190,
+    70
+   ],
+   "true_hair_outside_hull": [
+    60,
+    60,
+    220
+   ]
+  }
+ }
+}

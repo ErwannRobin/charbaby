@@ -1,0 +1,45 @@
+{
+ "python": "3.12.13",
+ "python_executable": "C:\\Users\\Public\\Documents\\Github\\model-workflow\\charbaby\\.venv\\Scripts\\python.exe",
+ "platform": "Windows-11-10.0.26300-SP0",
+ "processor": "AMD64 Family 25 Model 97 Stepping 2, AuthenticAMD",
+ "cpu_count": 32,
+ "packages": {
+  "numpy": "2.5.4",
+  "scipy": "1.18.1",
+  "cv2": "5.1.0",
+  "torch": "2.11.0+cu128",
+  "PIL": "13.0.0",
+  "pydantic": "2.14.4"
+ },
+ "gpu": {
+  "nvidia_smi": "NVIDIA GeForce RTX 4090, 621.47, 24564 MiB",
+  "torch_cuda_available": true,
+  "torch_cuda_version": "12.8",
+  "device_name": "NVIDIA GeForce RTX 4090",
+  "total_memory_mb": 24564,
+  "cudnn_deterministic": false,
+  "cudnn_benchmark": false
+ },
+ "blender": {
+  "path": "C:\\Program Files\\Blender Foundation\\Blender 5.3\\blender.exe",
+  "version": "Blender 5.3.0"
+ },
+ "git": {
+  "commit": "c2e50df5c79c7005f5b9b8f110ca99e5096a9bc5",
+  "branch": "claude-charbaby",
+  "dirty": true,
+  "source_modified": [
+   "src/charbaby/hairbench/__main__.py",
+   "src/charbaby/hairbench/envinfo.py",
+   "src/charbaby/hairbench/freeze.py",
+   "src/charbaby/hairbench/mirror.py",
+   "src/charbaby/hairbench/replay.py"
+  ],
+  "source_untracked": [
+   "src/charbaby/hairbench/blendpaths.py"
+  ],
+  "source_digest": "c353be4ae550cd679dbc3f7b7c1b1bb881e9eb2ee6ae1ee67bff5167f80b43ca"
+ },
+ "package_root": "C:\\Users\\Public\\Documents\\Github\\model-workflow\\claude-charbaby"
+}

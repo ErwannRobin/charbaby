@@ -1,0 +1,54 @@
+{
+  "out_json": "C:\\Users\\Public\\Documents\\Github\\model-workflow\\agy-crybaby\\benchmarks\\hair\\v6\\diagnostics\\m3_engines\\ue59_v6_verification_report.json",
+  "capture_dir": "C:\\Users\\Public\\Documents\\Github\\model-workflow\\agy-crybaby\\benchmarks\\hair\\runs\\v6_m3_engines\\ue59_v6_captures",
+  "characters": [
+    {
+      "name": "vela_v6_src",
+      "abc_path": "C:\\Users\\Public\\Documents\\Github\\model-workflow\\agy-crybaby\\benchmarks\\hair\\runs\\v6_m3_engines\\vela_v6_source.abc",
+      "fbx_path": "C:\\Users\\Public\\Documents\\Github\\model-workflow\\agy-crybaby\\benchmarks\\hair\\runs\\goal15_ue59\\vela_head_skm.fbx",
+      "ue_head_center_cm": [
+        9.826,
+        0.0,
+        156.174
+      ],
+      "base_rgb_lin": [
+        0.46,
+        0.44,
+        0.43
+      ],
+      "roughness": 0.28
+    },
+    {
+      "name": "v6_rex_swap_bob",
+      "abc_path": "C:\\Users\\Public\\Documents\\Github\\model-workflow\\agy-crybaby\\benchmarks\\hair\\runs\\v6_m3_engines\\v6_swap_bob_on_rex.abc",
+      "fbx_path": "C:\\Users\\Public\\Documents\\Github\\model-workflow\\agy-crybaby\\benchmarks\\hair\\runs\\goal15_ue59\\thorbo_head_skm.fbx",
+      "ue_head_center_cm": [
+        9.893,
+        -0.0,
+        156.212
+      ],
+      "base_rgb_lin": [
+        0.46,
+        0.44,
+        0.43
+      ],
+      "roughness": 0.28
+    },
+    {
+      "name": "v6_vela_swap_spiky",
+      "abc_path": "C:\\Users\\Public\\Documents\\Github\\model-workflow\\agy-crybaby\\benchmarks\\hair\\runs\\v6_m3_engines\\v6_swap_spiky_on_vela.abc",
+      "fbx_path": "C:\\Users\\Public\\Documents\\Github\\model-workflow\\agy-crybaby\\benchmarks\\hair\\runs\\goal15_ue59\\vela_head_skm.fbx",
+      "ue_head_center_cm": [
+        9.826,
+        0.0,
+        156.174
+      ],
+      "base_rgb_lin": [
+        0.045,
+        0.036,
+        0.032
+      ],
+      "roughness": 0.3
+    }
+  ]
+}

@@ -1,0 +1,26 @@
+{
+ "case": "benchmarks/hair/manifests/cases/vela_4v.json",
+ "fit_views": [
+  "03-01-front-head",
+  "03-02-45-degree-head",
+  "03-03-profile-head",
+  "03-05-back-head"
+ ],
+ "strands_file": "benchmarks/hair/data/stored_baseline/vela_iter5/02_track1_cycles/vela_iter5_track1_125k.npz",
+ "coverage": {
+  "root_sigma_m": 0.0004,
+  "tip_sigma_m": 0.00017,
+  "length_scale": 0.64,
+  "max_sigma_m": 0.0017,
+  "opacity": 0.9,
+  "head_margin_m": 0.002,
+  "depth_tau_m": 0.0024,
+  "pixel_center_offset": 0.5,
+  "color": [
+   0.75,
+   0.75,
+   0.75
+  ],
+  "label": "coverage-v0 (legacy Track 2 width, fixed opacity 0.90)"
+ }
+}

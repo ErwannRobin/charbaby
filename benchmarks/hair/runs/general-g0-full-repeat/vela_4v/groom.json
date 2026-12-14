@@ -1,0 +1,186 @@
+{
+ "case": "vela_4v",
+ "fit_views": [
+  "03-01-front-head",
+  "03-02-45-degree-head",
+  "03-03-profile-head",
+  "03-05-back-head"
+ ],
+ "units": "metre",
+ "seed": 2026,
+ "config": {
+  "grid_res": 128,
+  "far_air_dilate_px": 26,
+  "field_res": 72,
+  "n_guides": 2048,
+  "n_ctrl": 8,
+  "n_eval_guides": 24,
+  "n_strands": 125000,
+  "n_points": 16,
+  "n_meso_clumps": 600,
+  "seed": 2026,
+  "voxel_spacing": "isotropic",
+  "sculpt": {
+   "n_ctrl": 8,
+   "n_eval": 24,
+   "render_res": 512,
+   "n_iters": 380,
+   "lr": 0.0026,
+   "root_radius_m": 0.00145,
+   "tip_radius_m": 0.00085,
+   "head_clearance_m": 0.002,
+   "ear_front_clearance_m": 0.0038,
+   "max_disp_m": 0.085,
+   "uv_pos_laplacian_w": 500.0,
+   "uv_tan_smooth_w": 1.95,
+   "seed": 2026
+  }
+ },
+ "style": {
+  "archetype": "draped",
+  "has_part": true,
+  "part_x_m": 0.025999254941940303,
+  "sweep_sign": -1.0,
+  "crown_loft_m": 0.013794474303722382,
+  "below_ear_hang_m": 0.1070399172604084,
+  "z_hair_min": 1.4642714373767376,
+  "z_hair_max": 1.7066336199641228,
+  "mean_shell_thickness_m": 0.049989437102905196,
+  "color_var_lab": 36.96292495727539
+ },
+ "trace_meta": {
+  "n_guides": 2048,
+  "n_ctrl": 8,
+  "n_eval": 24,
+  "archetype": "draped",
+  "has_part": true,
+  "part_x_m": 0.026,
+  "mean_length_cm": 15.03,
+  "p10_length_cm": 5.89,
+  "p90_length_cm": 24.84
+ },
+ "sculpt_meta": {
+  "best_per_view_iou": {
+   "03-01-front-head": 0.9154,
+   "03-02-45-degree-head": 0.8964,
+   "03-03-profile-head": 0.9684,
+   "03-05-back-head": 0.8016
+  },
+  "best_mean_iou": 0.8954,
+  "logs": [
+   {
+    "iter": 1,
+    "mean_iou": 0.6998,
+    "bleed_pct": 18.815,
+    "per_view": {
+     "03-01-front-head": 0.7424,
+     "03-02-45-degree-head": 0.5989,
+     "03-03-profile-head": 0.699,
+     "03-05-back-head": 0.7589
+    }
+   },
+   {
+    "iter": 60,
+    "mean_iou": 0.8681,
+    "bleed_pct": 2.552,
+    "per_view": {
+     "03-01-front-head": 0.9067,
+     "03-02-45-degree-head": 0.8703,
+     "03-03-profile-head": 0.9512,
+     "03-05-back-head": 0.7441
+    }
+   },
+   {
+    "iter": 120,
+    "mean_iou": 0.8782,
+    "bleed_pct": 2.183,
+    "per_view": {
+     "03-01-front-head": 0.9137,
+     "03-02-45-degree-head": 0.8788,
+     "03-03-profile-head": 0.9587,
+     "03-05-back-head": 0.7614
+    }
+   },
+   {
+    "iter": 180,
+    "mean_iou": 0.8852,
+    "bleed_pct": 2.125,
+    "per_view": {
+     "03-01-front-head": 0.9128,
+     "03-02-45-degree-head": 0.8898,
+     "03-03-profile-head": 0.959,
+     "03-05-back-head": 0.7792
+    }
+   },
+   {
+    "iter": 240,
+    "mean_iou": 0.8885,
+    "bleed_pct": 2.06,
+    "per_view": {
+     "03-01-front-head": 0.9108,
+     "03-02-45-degree-head": 0.8953,
+     "03-03-profile-head": 0.96,
+     "03-05-back-head": 0.7879
+    }
+   },
+   {
+    "iter": 300,
+    "mean_iou": 0.8933,
+    "bleed_pct": 1.874,
+    "per_view": {
+     "03-01-front-head": 0.9141,
+     "03-02-45-degree-head": 0.8962,
+     "03-03-profile-head": 0.9651,
+     "03-05-back-head": 0.7976
+    }
+   },
+   {
+    "iter": 360,
+    "mean_iou": 0.8935,
+    "bleed_pct": 1.868,
+    "per_view": {
+     "03-01-front-head": 0.9146,
+     "03-02-45-degree-head": 0.8971,
+     "03-03-profile-head": 0.9651,
+     "03-05-back-head": 0.7973
+    }
+   },
+   {
+    "iter": 380,
+    "mean_iou": 0.8937,
+    "bleed_pct": 1.861,
+    "per_view": {
+     "03-01-front-head": 0.9146,
+     "03-02-45-degree-head": 0.8973,
+     "03-03-profile-head": 0.9652,
+     "03-05-back-head": 0.7975
+    }
+   }
+  ]
+ },
+ "expand_meta": {
+  "n_strands": 125000,
+  "n_eval": 16,
+  "n_meso_clumps": 600,
+  "archetype": "draped",
+  "penetration_pct": 0.0045,
+  "root_drift_mm": 0.0,
+  "layer_counts": {
+   "undercoat": 31608,
+   "body": 56154,
+   "canopy": 29770,
+   "halo": 7468
+  },
+  "baby_hair_count": 650,
+  "flyaway_count": 6818
+ },
+ "sculpt_returned_unsculpted_guides": false,
+ "timings": {
+  "load_inputs_s": 4.21,
+  "volume_and_style_s": 4.45,
+  "orientation_field_s": 0.4,
+  "trace_guides_s": 1.25,
+  "sculpt_guides_s": 76.07,
+  "expand_strands_s": 12.53
+ }
+}

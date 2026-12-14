@@ -1,0 +1,1 @@
+C:\Users\Public\Documents\Github\model-workflow\claude-charbaby\src\charbaby\hairbench\__main__.py reconstruct --require-clean --case benchmarks/hair/manifests/cases/synth_vela_g0.json --run-id clean-g4air8-r1 --set far_air_dilate_px=8

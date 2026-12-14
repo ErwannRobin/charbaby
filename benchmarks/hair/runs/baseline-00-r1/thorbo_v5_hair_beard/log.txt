@@ -1,0 +1,41 @@
+[    4.84s] [Thorbo Step0] Calibrated Held-Out 03-04: yaw=-116.9 pitch=1.8 dist=0.830 f=1792.0 cx=644.6 cy=397.9 loss=14.0906
+[    4.84s] [Thorbo v5 Step0] Rendering 5-view clean-shaven bare RGB + View-Z depth...
+[   21.84s] [Thorbo v5 Mask] 03-01-head-front          : {'hair_pct': 8.51, 'skin_pct': 15.59, 'ear_overlap_px': 0}
+[   23.36s] [Thorbo v5 Mask] 03-02-head-45-degree      : {'hair_pct': 7.86, 'skin_pct': 16.43, 'ear_overlap_px': 0}
+[   24.96s] [Thorbo v5 Mask] 03-03-head-profile        : {'hair_pct': 10.24, 'skin_pct': 14.68, 'ear_overlap_px': 0}
+[   26.18s] [Thorbo v5 Mask] 03-04-head-3quarter-back  : {'hair_pct': 14.57, 'skin_pct': 10.49, 'ear_overlap_px': 0}
+[   27.30s] [Thorbo v5 Mask] 03-05-head-back           : {'hair_pct': 15.55, 'skin_pct': 4.26, 'ear_overlap_px': 0}
+[   27.74s] [Thorbo v5 3D Beard] {'n_strands': 52000, 'n_pts': 6, 'active_beard_tris': 2993, 'silver_fraction_pct': 26.7, 'mean_len_mm': 7.98, 'p90_len_mm': 10.9}
+[   32.40s] [Thorbo v5 Hull] Raw occ=130,746 -> Behind-Ear Super-Ellipse occ=130,118
+[   32.43s] [Thorbo v5 Style] archetype=medium_layered has_part=True color_var=35.9
+[   37.74s] [Sculpt v3 | it   1/320] meanIoU=0.6679 (03-01-=0.646 03-02-=0.583 03-03-=0.694 03-05-=0.749) bleed=15.01% gabor=0.265
+[   46.48s] [Sculpt v3 | it  60/320] meanIoU=0.9146 (03-01-=0.896 03-02-=0.892 03-03-=0.922 03-05-=0.948) bleed=1.39% gabor=0.188
+[   55.41s] [Sculpt v3 | it 120/320] meanIoU=0.9234 (03-01-=0.909 03-02-=0.903 03-03-=0.928 03-05-=0.955) bleed=1.25% gabor=0.162
+[   63.81s] [Sculpt v3 | it 180/320] meanIoU=0.9243 (03-01-=0.909 03-02-=0.905 03-03-=0.929 03-05-=0.955) bleed=1.21% gabor=0.149
+[   73.20s] [Sculpt v3 | it 240/320] meanIoU=0.9283 (03-01-=0.912 03-02-=0.909 03-03-=0.934 03-05-=0.958) bleed=1.05% gabor=0.141
+[   82.26s] [Sculpt v3 | it 300/320] meanIoU=0.9287 (03-01-=0.913 03-02-=0.910 03-03-=0.934 03-05-=0.958) bleed=1.06% gabor=0.136
+[   85.36s] [Sculpt v3 | it 320/320] meanIoU=0.9289 (03-01-=0.913 03-02-=0.910 03-03-=0.935 03-05-=0.958) bleed=1.06% gabor=0.135
+[   85.36s] [Thorbo v5 Guide Sculpt] {'03-01-head-front': 0.9172, '03-02-head-45-degree': 0.9194, '03-03-head-profile': 0.9406, '03-05-head-back': 0.9576} mean=0.9337
+[  105.75s] [Thorbo v5 Expand 125K] {'n_strands': 125000, 'n_eval': 16, 'n_meso_clumps': 220, 'archetype': 'medium_layered', 'penetration_pct': 0.0, 'root_drift_mm': 0.0, 'layer_counts': {'undercoat': 31581, 'body': 56140, 'canopy': 29789, 'halo': 7490}, 'baby_hair_count': 674, 'flyaway_count': 6816}
+[  108.08s] [Thorbo v5 Track 2 | it   1/240] loss=2.5661 (03-01-=0.792 03-02-=0.793 03-03-=0.780 03-05-=0.780) SkinB=1.68%
+[  123.61s] [Thorbo v5 Track 2 | it  60/240] loss=1.1976 (03-01-=0.904 03-02-=0.922 03-03-=0.931 03-05-=0.950) SkinB=1.62%
+[  139.20s] [Thorbo v5 Track 2 | it 120/240] loss=1.1002 (03-01-=0.908 03-02-=0.926 03-03-=0.937 03-05-=0.954) SkinB=1.63%
+[  151.18s] [Thorbo v5 Track 2 | it 180/240] loss=1.0656 (03-01-=0.910 03-02-=0.927 03-03-=0.939 03-05-=0.955) SkinB=1.56%
+[  162.85s] [Thorbo v5 Track 2 | it 240/240] loss=1.0547 (03-01-=0.910 03-02-=0.927 03-03-=0.940 03-05-=0.956) SkinB=1.54%
+[  162.99s] [Thorbo v5 Track 2] 03-01-head-front          : {'hair_iou': 0.9096, 'fg_iou': 0.9677, 'skin_bleed_pct': 0.213, 'nonhair_bleed_pct': 4.11, 'hair_dE_palette': 1.47, 'hair_dE_pixel_med': 6.44, 'psnr_full': 21.45, 'psnr_hair': 22.06}
+[  163.09s] [Thorbo v5 Track 2] 03-02-head-45-degree      : {'hair_iou': 0.9272, 'fg_iou': 0.95, 'skin_bleed_pct': 0.299, 'nonhair_bleed_pct': 5.56, 'hair_dE_palette': 0.39, 'hair_dE_pixel_med': 6.04, 'psnr_full': 21.09, 'psnr_hair': 23.02}
+[  163.19s] [Thorbo v5 Track 2] 03-03-head-profile        : {'hair_iou': 0.9401, 'fg_iou': 0.9635, 'skin_bleed_pct': 0.699, 'nonhair_bleed_pct': 3.58, 'hair_dE_palette': 0.39, 'hair_dE_pixel_med': 4.75, 'psnr_full': 21.02, 'psnr_hair': 23.58}
+[  163.29s] [Thorbo v5 Track 2] 03-04-head-3quarter-back  : {'hair_iou': 0.7384, 'fg_iou': 0.8827, 'skin_bleed_pct': 6.669, 'nonhair_bleed_pct': 28.05, 'hair_dE_palette': 1.47, 'hair_dE_pixel_med': 11.81, 'psnr_full': 17.48, 'psnr_hair': 16.9}
+[  163.40s] [Thorbo v5 Track 2] 03-05-head-back           : {'hair_iou': 0.9557, 'fg_iou': 0.9705, 'skin_bleed_pct': 1.497, 'nonhair_bleed_pct': 2.36, 'hair_dE_palette': 1.0, 'hair_dE_pixel_med': 4.91, 'psnr_full': 22.0, 'psnr_hair': 24.24}
+[  179.43s] [Thorbo v5 Track 1 Cal 1] c_scale=[0.595, 0.595, 0.595]
+[  191.89s] [Thorbo v5 Track 1 Cal 2] c_scale=[0.45, 0.45, 0.45]
+[  211.90s] [Thorbo v5 Track 1 Cycles+Beard] 03-01-head-front          : {'hair_iou': 0.836, 'fg_iou': 0.9575, 'skin_bleed_pct': 0.132, 'nonhair_bleed_pct': 2.56, 'hair_dE_palette': 13.96, 'hair_dE_pixel_med': 20.02, 'psnr_full': 18.91, 'psnr_hair': 12.32}
+[  212.00s] [Thorbo v5 Track 1 Cycles+Beard] 03-02-head-45-degree      : {'hair_iou': 0.8733, 'fg_iou': 0.9412, 'skin_bleed_pct': 0.357, 'nonhair_bleed_pct': 3.9, 'hair_dE_palette': 15.11, 'hair_dE_pixel_med': 20.57, 'psnr_full': 18.69, 'psnr_hair': 11.9}
+[  212.09s] [Thorbo v5 Track 1 Cycles+Beard] 03-03-head-profile        : {'hair_iou': 0.8776, 'fg_iou': 0.9488, 'skin_bleed_pct': 0.323, 'nonhair_bleed_pct': 1.59, 'hair_dE_palette': 31.14, 'hair_dE_pixel_med': 29.28, 'psnr_full': 17.51, 'psnr_hair': 9.92}
+[  212.15s] [Thorbo v5 Track 1 Cycles+Beard] 03-04-head-3quarter-back  : {'hair_iou': 0.7579, 'fg_iou': 0.8865, 'skin_bleed_pct': 3.976, 'nonhair_bleed_pct': 21.14, 'hair_dE_palette': 22.03, 'hair_dE_pixel_med': 22.38, 'psnr_full': 16.81, 'psnr_hair': 12.24}
+[  212.22s] [Thorbo v5 Track 1 Cycles+Beard] 03-05-head-back           : {'hair_iou': 0.9301, 'fg_iou': 0.96, 'skin_bleed_pct': 0.84, 'nonhair_bleed_pct': 1.16, 'hair_dE_palette': 40.64, 'hair_dE_pixel_med': 36.97, 'psnr_full': 16.06, 'psnr_hair': 8.88}
+[  212.64s] 
+[  212.64s] === THORBO v5 HAIR + 3D BEARD SUMMARY (208.2s) ===
+[  212.64s] Track 1 Train4: {'hair_iou': 0.8792, 'fg_iou': 0.9519, 'skin_bleed_pct': 0.413, 'hair_dE_palette': 25.2125, 'psnr_full': 17.7925} HeldOut: {'hair_iou': 0.7579, 'fg_iou': 0.8865, 'skin_bleed_pct': 3.976, 'nonhair_bleed_pct': 21.14, 'hair_dE_palette': 22.03, 'hair_dE_pixel_med': 22.38, 'psnr_full': 16.81, 'psnr_hair': 12.24}
+[  212.64s] Track 2 Train4: {'hair_iou': 0.9331, 'fg_iou': 0.9629, 'skin_bleed_pct': 0.677, 'hair_dE_palette': 0.8125, 'psnr_full': 21.39} HeldOut: {'hair_iou': 0.7384, 'fg_iou': 0.8827, 'skin_bleed_pct': 6.669, 'nonhair_bleed_pct': 28.05, 'hair_dE_palette': 1.47, 'hair_dE_pixel_med': 11.81, 'psnr_full': 17.48, 'psnr_hair': 16.9}
+[  212.66s] HAIRBENCH_GPU_PEAK={"peak_allocated_mb": 5475.7, "peak_reserved_mb": 6208.0}

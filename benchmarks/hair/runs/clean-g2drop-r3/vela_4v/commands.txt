@@ -1,0 +1,1 @@
+C:\Users\Public\Documents\Github\model-workflow\claude-charbaby\src\charbaby\hairbench\__main__.py reconstruct --require-clean --case benchmarks/hair/manifests/cases/vela_4v.json --run-id clean-g2drop-r3 --set drop_unexplained_hair=true

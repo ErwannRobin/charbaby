@@ -1,0 +1,56 @@
+[    3.94s] [Vela Iter7 GPT-2.6 6-View] scalp=1796 verts (618.3 cm^2), ear_pinna=2502 verts
+[    9.12s] [Vela Iter7] Building 6-view bilateral Omega_hair + 2,048-guide differentiable sculpt...
+[   13.97s] [Vela Iter7 Hull] Raw occ=95,361 -> Carved occ=94,421 | ear_front_pts=1895
+[   14.03s] [Vela Iter7 Style] part_x=+3.20cm has_part=True archetype=draped
+[   18.76s] [Sculpt v3 | it   1/420] meanIoU=0.7497 (03-01-=0.625 03-02-=0.703 03-03-=0.850 03-04-=0.779 03-05-=0.782 03-06-=0.759) bleed=15.50% gabor=0.164
+[   35.28s] [Sculpt v3 | it  60/420] meanIoU=0.8872 (03-01-=0.860 03-02-=0.922 03-03-=0.931 03-04-=0.912 03-05-=0.762 03-06-=0.936) bleed=2.54% gabor=0.185
+[   51.78s] [Sculpt v3 | it 120/420] meanIoU=0.8890 (03-01-=0.864 03-02-=0.922 03-03-=0.933 03-04-=0.913 03-05-=0.764 03-06-=0.938) bleed=2.48% gabor=0.171
+[   68.17s] [Sculpt v3 | it 180/420] meanIoU=0.8960 (03-01-=0.871 03-02-=0.923 03-03-=0.937 03-04-=0.922 03-05-=0.777 03-06-=0.946) bleed=2.21% gabor=0.163
+[   80.41s] [Sculpt v3 | it 240/420] meanIoU=0.8977 (03-01-=0.878 03-02-=0.924 03-03-=0.937 03-04-=0.922 03-05-=0.779 03-06-=0.946) bleed=2.21% gabor=0.160
+[   91.39s] [Sculpt v3 | it 300/420] meanIoU=0.9017 (03-01-=0.882 03-02-=0.924 03-03-=0.940 03-04-=0.929 03-05-=0.785 03-06-=0.950) bleed=2.01% gabor=0.156
+[  104.71s] [Sculpt v3 | it 360/420] meanIoU=0.9026 (03-01-=0.882 03-02-=0.928 03-03-=0.941 03-04-=0.929 03-05-=0.785 03-06-=0.951) bleed=2.00% gabor=0.154
+[  116.11s] [Sculpt v3 | it 420/420] meanIoU=0.9031 (03-01-=0.883 03-02-=0.929 03-03-=0.941 03-04-=0.930 03-05-=0.785 03-06-=0.951) bleed=2.01% gabor=0.153
+[  116.12s] [Vela Iter7 Guide Sculpt] {'03-01-front-head': 0.8827, '03-02-45-degree-head': 0.9226, '03-03-profile-head': 0.9451, '03-04-3-quartes-back-head': 0.9291, '03-05-back-head': 0.7889, '03-06-left-profile-head': 0.957} mean=0.9042
+[  133.05s] [Vela Iter7 Expand 125K] {'n_strands': 125000, 'n_eval': 16, 'n_meso_clumps': 180, 'archetype': 'draped', 'penetration_pct': 0.0134, 'root_drift_mm': 0.0, 'layer_counts': {'undercoat': 31573, 'body': 56136, 'canopy': 29807, 'halo': 7484}, 'baby_hair_count': 639, 'flyaway_count': 6845}
+[  133.05s] 
+[  133.05s] [Vela Iter7 Track 2] 6-View 768px 125K GaussianHair Refinement...
+[  136.03s] [Vela Iter7 Track 2 | it   1/300] loss=4.1637 (03-01=0.806 03-02=0.841 03-03=0.850 03-04=0.850 03-05=0.850 03-06=0.850) SkinB=1.01%
+[  149.46s] [Vela Iter7 Track 2 | it  75/300] loss=3.8218 (03-01=0.780 03-02=0.876 03-03=0.948 03-04=0.946 03-05=0.807 03-06=0.937) SkinB=1.69%
+[  162.77s] [Vela Iter7 Track 2 | it 150/300] loss=3.3942 (03-01=0.767 03-02=0.864 03-03=0.957 03-04=0.952 03-05=0.824 03-06=0.943) SkinB=1.34%
+[  175.67s] [Vela Iter7 Track 2 | it 225/300] loss=3.1230 (03-01=0.748 03-02=0.851 03-03=0.963 03-04=0.956 03-05=0.837 03-06=0.948) SkinB=1.21%
+[  188.90s] [Vela Iter7 Track 2 | it 300/300] loss=3.0344 (03-01=0.736 03-02=0.841 03-03=0.966 03-04=0.959 03-05=0.843 03-06=0.949) SkinB=1.18%
+[  189.02s] [Vela Iter7 Track 2 Mode C] 03-01-front-head          : {'hair_iou': 0.7356, 'fg_iou': 0.8963, 'skin_bleed_pct': 1.297, 'nonhair_bleed_pct': 6.01, 'hair_dE_palette': 1.0, 'hair_dE_pixel_med': 4.71, 'psnr_full': 22.54, 'psnr_hair': 21.55}
+[  189.14s] [Vela Iter7 Track 2 Mode C] 03-02-45-degree-head      : {'hair_iou': 0.8408, 'fg_iou': 0.9419, 'skin_bleed_pct': 0.488, 'nonhair_bleed_pct': 4.56, 'hair_dE_palette': 0.78, 'hair_dE_pixel_med': 3.54, 'psnr_full': 24.64, 'psnr_hair': 24.28}
+[  189.24s] [Vela Iter7 Track 2 Mode C] 03-03-profile-head        : {'hair_iou': 0.9668, 'fg_iou': 0.9901, 'skin_bleed_pct': 0.896, 'nonhair_bleed_pct': 1.96, 'hair_dE_palette': 0.0, 'hair_dE_pixel_med': 3.09, 'psnr_full': 27.09, 'psnr_hair': 26.2}
+[  189.35s] [Vela Iter7 Track 2 Mode C] 03-04-3-quartes-back-head : {'hair_iou': 0.9589, 'fg_iou': 0.973, 'skin_bleed_pct': 1.351, 'nonhair_bleed_pct': 3.91, 'hair_dE_palette': 0.0, 'hair_dE_pixel_med': 2.8, 'psnr_full': 27.11, 'psnr_hair': 26.69}
+[  189.46s] [Vela Iter7 Track 2 Mode C] 03-05-back-head           : {'hair_iou': 0.8438, 'fg_iou': 0.8901, 'skin_bleed_pct': 4.392, 'nonhair_bleed_pct': 17.75, 'hair_dE_palette': 1.41, 'hair_dE_pixel_med': 2.86, 'psnr_full': 22.71, 'psnr_hair': 26.32}
+[  189.55s] [Vela Iter7 Track 2 Mode C] 03-06-left-profile-head   : {'hair_iou': 0.949, 'fg_iou': 0.9822, 'skin_bleed_pct': 1.258, 'nonhair_bleed_pct': 3.35, 'hair_dE_palette': 0.0, 'hair_dE_pixel_med': 3.14, 'psnr_full': 26.87, 'psnr_hair': 24.82}
+[  191.89s] [Vela Iter7 Track 2] Exported PLY: {'path': 'C:\\Users\\Public\\Documents\\Github\\model-workflow\\claude-charbaby\\out\\hair_v3_engine\\vela_iter7_gpt26\\03_track2_gaussianhair\\vela_iter7_gpt26_track2_gaussianhair.ply', 'n_gaussians': 1875000, 'size_mb': 127.5, 'mean_s_len_mm': 5.229, 'mean_s_rad_mm': 0.312}
+[  191.89s] 
+[  191.89s] [Vela Iter7 Track 3] Building 64K Bishop-Coupled Real-Time Hybrid + .cbhair v2...
+[  192.09s] [Vela Iter7 Track 3 Bishop] 03-01-front-head          : {'hair_iou': 0.7318, 'fg_iou': 0.8935, 'skin_bleed_pct': 0.959, 'nonhair_bleed_pct': 5.28, 'hair_dE_palette': 1.0, 'hair_dE_pixel_med': 5.29, 'psnr_full': 22.26, 'psnr_hair': 20.84}
+[  192.19s] [Vela Iter7 Track 3 Bishop] 03-02-45-degree-head      : {'hair_iou': 0.8365, 'fg_iou': 0.94, 'skin_bleed_pct': 0.208, 'nonhair_bleed_pct': 3.89, 'hair_dE_palette': 0.78, 'hair_dE_pixel_med': 4.14, 'psnr_full': 24.35, 'psnr_hair': 23.41}
+[  192.29s] [Vela Iter7 Track 3 Bishop] 03-03-profile-head        : {'hair_iou': 0.9604, 'fg_iou': 0.9886, 'skin_bleed_pct': 0.787, 'nonhair_bleed_pct': 1.51, 'hair_dE_palette': 1.0, 'hair_dE_pixel_med': 3.54, 'psnr_full': 26.57, 'psnr_hair': 25.02}
+[  192.40s] [Vela Iter7 Track 3 Bishop] 03-04-3-quartes-back-head : {'hair_iou': 0.9583, 'fg_iou': 0.9729, 'skin_bleed_pct': 1.296, 'nonhair_bleed_pct': 3.68, 'hair_dE_palette': 0.0, 'hair_dE_pixel_med': 3.4, 'psnr_full': 26.51, 'psnr_hair': 25.18}
+[  192.55s] [Vela Iter7 Track 3 Bishop] 03-05-back-head           : {'hair_iou': 0.844, 'fg_iou': 0.8912, 'skin_bleed_pct': 4.221, 'nonhair_bleed_pct': 17.39, 'hair_dE_palette': 1.41, 'hair_dE_pixel_med': 3.39, 'psnr_full': 22.41, 'psnr_hair': 25.05}
+[  192.68s] [Vela Iter7 Track 3 Bishop] 03-06-left-profile-head   : {'hair_iou': 0.9498, 'fg_iou': 0.9825, 'skin_bleed_pct': 0.863, 'nonhair_bleed_pct': 2.58, 'hair_dE_palette': 1.0, 'hair_dE_pixel_med': 3.67, 'psnr_full': 26.42, 'psnr_hair': 23.92}
+[  203.91s] [Vela Iter7 Track 3] FPS@768=21.29 | ADMM={'static_rest_sag_mean_mm': 0.0149, 'static_rest_sag_max_mm': 0.595, 'mean_stretch_err_pct': 0.0, 'max_stretch_err_pct': 0.0005, 'mean_tip_sway_mm': 13.74, 'peak_tip_sway_mm': 151.73, 'lock_separation_index': 0.963, 'root_drift_mm': 0.0}
+[  204.00s] 
+[  204.00s] [Vela Iter7 Track 1] Rendering 125K Cycles (32b Light-Linked + Matte Root Cap) + UE5 .abc...
+[  204.02s] [Vela Iter7 Track 1 Clutter Prune] Kept 125,000/125,000 strands
+[  208.13s] [Vela Iter7 UE5 .abc] {'path': 'C:\\Users\\Public\\Documents\\Github\\model-workflow\\claude-charbaby\\out\\hair_v3_engine\\vela_iter7_gpt26\\vela_iter7_gpt26_ue5_groom.abc', 'size_mb': 59.97, 'guide_count': 2048, 'render_strand_count': 125000, 'format': 'Alembic Ogawa v1 (UE5 Groom v1.5, cm)'}
+[  222.90s] [Vela Iter7 Track 1 Cal 1] c_scale=[0.789, 0.704, 0.686] hl_gains={'front': 1.148, 'side': 1.107, 'back': 1.417, 'top': 1.05}
+[  237.50s] [Vela Iter7 Track 1 Cal 2] c_scale=[0.592, 0.529, 0.503] hl_gains={'front': 1.127, 'side': 1.175, 'back': 1.443, 'top': 1.05}
+[  250.98s] [Vela Iter7 Track 1 Cal 3] c_scale=[0.47, 0.42, 0.42] hl_gains={'front': 1.111, 'side': 1.253, 'back': 1.463, 'top': 1.05}
+[  319.72s] [Vela Iter7 Track 1 Cycles] 03-01-front-head          : {'hair_iou': 0.6698, 'fg_iou': 0.8709, 'skin_bleed_pct': 1.598, 'nonhair_bleed_pct': 5.46, 'hair_dE_palette': 9.26, 'hair_dE_pixel_med': 11.02, 'psnr_full': 19.98, 'psnr_hair': 15.29}
+[  319.77s] [Vela Iter7 Track 1 Cycles] 03-02-45-degree-head      : {'hair_iou': 0.7706, 'fg_iou': 0.9187, 'skin_bleed_pct': 0.232, 'nonhair_bleed_pct': 3.32, 'hair_dE_palette': 2.73, 'hair_dE_pixel_med': 8.69, 'psnr_full': 22.02, 'psnr_hair': 17.46}
+[  319.83s] [Vela Iter7 Track 1 Cycles] 03-03-profile-head        : {'hair_iou': 0.9119, 'fg_iou': 0.9787, 'skin_bleed_pct': 1.37, 'nonhair_bleed_pct': 1.42, 'hair_dE_palette': 3.44, 'hair_dE_pixel_med': 9.26, 'psnr_full': 22.15, 'psnr_hair': 17.48}
+[  319.89s] [Vela Iter7 Track 1 Cycles] 03-04-3-quartes-back-head : {'hair_iou': 0.9494, 'fg_iou': 0.9708, 'skin_bleed_pct': 1.058, 'nonhair_bleed_pct': 2.38, 'hair_dE_palette': 10.32, 'hair_dE_pixel_med': 9.85, 'psnr_full': 21.08, 'psnr_hair': 17.46}
+[  319.98s] [Vela Iter7 Track 1 Cycles] 03-05-back-head           : {'hair_iou': 0.8481, 'fg_iou': 0.8983, 'skin_bleed_pct': 4.175, 'nonhair_bleed_pct': 15.22, 'hair_dE_palette': 10.43, 'hair_dE_pixel_med': 11.36, 'psnr_full': 18.05, 'psnr_hair': 16.05}
+[  320.06s] [Vela Iter7 Track 1 Cycles] 03-06-left-profile-head   : {'hair_iou': 0.9098, 'fg_iou': 0.9733, 'skin_bleed_pct': 1.445, 'nonhair_bleed_pct': 1.92, 'hair_dE_palette': 7.4, 'hair_dE_pixel_med': 10.2, 'psnr_full': 21.82, 'psnr_hair': 16.61}
+[  320.62s] 
+[  320.62s] === VELA ITER 7 (GPT-2.6 6-VIEW) SUMMARY (316.7s) ===
+[  320.62s] Track 1 Mean6: {'hair_iou': 0.8433, 'fg_iou': 0.9351, 'skin_bleed_pct': 1.6463, 'nonhair_bleed_pct': 4.9533, 'hair_dE_palette': 7.2633, 'hair_dE_pixel_med': 10.0633, 'psnr_full': 20.85, 'psnr_hair': 16.725}
+[  320.62s] Track 2 Mean6: {'hair_iou': 0.8825, 'fg_iou': 0.9456, 'skin_bleed_pct': 1.6137, 'nonhair_bleed_pct': 6.2567, 'hair_dE_palette': 0.5317, 'hair_dE_pixel_med': 3.3567, 'psnr_full': 25.16, 'psnr_hair': 24.9767}
+[  320.62s] Track 3 Mean6: {'hair_iou': 0.8801, 'fg_iou': 0.9448, 'skin_bleed_pct': 1.389, 'nonhair_bleed_pct': 5.7217, 'hair_dE_palette': 0.865, 'hair_dE_pixel_med': 3.905, 'psnr_full': 24.7533, 'psnr_hair': 23.9033} FPS: 21.29
+[  320.64s] HAIRBENCH_GPU_PEAK={"peak_allocated_mb": 6417.4, "peak_reserved_mb": 7508.0}

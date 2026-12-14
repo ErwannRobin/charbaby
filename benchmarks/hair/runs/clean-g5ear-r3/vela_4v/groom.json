@@ -1,0 +1,196 @@
+{
+ "case": "vela_4v",
+ "fit_views": [
+  "03-01-front-head",
+  "03-02-45-degree-head",
+  "03-03-profile-head",
+  "03-05-back-head"
+ ],
+ "units": "metre",
+ "seed": 2026,
+ "config": {
+  "grid_res": 128,
+  "far_air_dilate_px": 26,
+  "field_res": 72,
+  "n_guides": 2048,
+  "n_ctrl": 8,
+  "n_eval_guides": 24,
+  "n_strands": 125000,
+  "n_points": 16,
+  "n_meso_clumps": 600,
+  "seed": 2026,
+  "voxel_spacing": "isotropic",
+  "drop_unexplained_hair": false,
+  "ear_mask_source": "base_topology",
+  "sculpt": {
+   "n_ctrl": 8,
+   "n_eval": 24,
+   "render_res": 512,
+   "n_iters": 380,
+   "lr": 0.0026,
+   "root_radius_m": 0.00145,
+   "tip_radius_m": 0.00085,
+   "head_clearance_m": 0.002,
+   "ear_front_clearance_m": 0.0038,
+   "max_disp_m": 0.085,
+   "uv_pos_laplacian_w": 500.0,
+   "uv_tan_smooth_w": 1.95,
+   "seed": 2026
+  }
+ },
+ "style": {
+  "archetype": "draped",
+  "has_part": true,
+  "part_x_m": 0.025999254941940303,
+  "sweep_sign": -1.0,
+  "crown_loft_m": 0.013794474303722382,
+  "below_ear_hang_m": 0.07068728283047676,
+  "z_hair_min": 1.4642714373767376,
+  "z_hair_max": 1.7066336199641228,
+  "mean_shell_thickness_m": 0.04969038891619914,
+  "color_var_lab": 36.96292495727539
+ },
+ "trace_meta": {
+  "n_guides": 2048,
+  "n_ctrl": 8,
+  "n_eval": 24,
+  "archetype": "draped",
+  "has_part": true,
+  "part_x_m": 0.026,
+  "mean_length_cm": 14.99,
+  "p10_length_cm": 5.9,
+  "p90_length_cm": 24.81
+ },
+ "sculpt_meta": {
+  "best_per_view_iou": {
+   "03-01-front-head": 0.9158,
+   "03-02-45-degree-head": 0.8883,
+   "03-03-profile-head": 0.9694,
+   "03-05-back-head": 0.805
+  },
+  "best_mean_iou": 0.8946,
+  "logs": [
+   {
+    "iter": 1,
+    "mean_iou": 0.6993,
+    "bleed_pct": 18.993,
+    "per_view": {
+     "03-01-front-head": 0.7431,
+     "03-02-45-degree-head": 0.6005,
+     "03-03-profile-head": 0.6947,
+     "03-05-back-head": 0.759
+    }
+   },
+   {
+    "iter": 60,
+    "mean_iou": 0.8681,
+    "bleed_pct": 2.559,
+    "per_view": {
+     "03-01-front-head": 0.9098,
+     "03-02-45-degree-head": 0.8676,
+     "03-03-profile-head": 0.9506,
+     "03-05-back-head": 0.7442
+    }
+   },
+   {
+    "iter": 120,
+    "mean_iou": 0.8775,
+    "bleed_pct": 2.198,
+    "per_view": {
+     "03-01-front-head": 0.9117,
+     "03-02-45-degree-head": 0.8703,
+     "03-03-profile-head": 0.9595,
+     "03-05-back-head": 0.7684
+    }
+   },
+   {
+    "iter": 180,
+    "mean_iou": 0.8841,
+    "bleed_pct": 2.177,
+    "per_view": {
+     "03-01-front-head": 0.9071,
+     "03-02-45-degree-head": 0.8829,
+     "03-03-profile-head": 0.9595,
+     "03-05-back-head": 0.7869
+    }
+   },
+   {
+    "iter": 240,
+    "mean_iou": 0.8876,
+    "bleed_pct": 2.112,
+    "per_view": {
+     "03-01-front-head": 0.91,
+     "03-02-45-degree-head": 0.8871,
+     "03-03-profile-head": 0.9617,
+     "03-05-back-head": 0.7917
+    }
+   },
+   {
+    "iter": 300,
+    "mean_iou": 0.8938,
+    "bleed_pct": 1.935,
+    "per_view": {
+     "03-01-front-head": 0.9174,
+     "03-02-45-degree-head": 0.8936,
+     "03-03-profile-head": 0.9655,
+     "03-05-back-head": 0.7985
+    }
+   },
+   {
+    "iter": 360,
+    "mean_iou": 0.8949,
+    "bleed_pct": 1.905,
+    "per_view": {
+     "03-01-front-head": 0.918,
+     "03-02-45-degree-head": 0.8956,
+     "03-03-profile-head": 0.9666,
+     "03-05-back-head": 0.7992
+    }
+   },
+   {
+    "iter": 380,
+    "mean_iou": 0.895,
+    "bleed_pct": 1.901,
+    "per_view": {
+     "03-01-front-head": 0.918,
+     "03-02-45-degree-head": 0.8959,
+     "03-03-profile-head": 0.9667,
+     "03-05-back-head": 0.7993
+    }
+   }
+  ]
+ },
+ "expand_meta": {
+  "n_strands": 125000,
+  "n_eval": 16,
+  "n_meso_clumps": 600,
+  "archetype": "draped",
+  "penetration_pct": 0.0064,
+  "root_drift_mm": 0.0,
+  "layer_counts": {
+   "undercoat": 31608,
+   "body": 56154,
+   "canopy": 29770,
+   "halo": 7468
+  },
+  "baby_hair_count": 645,
+  "flyaway_count": 6823
+ },
+ "sculpt_returned_unsculpted_guides": false,
+ "unexplained_hair_removed": {},
+ "ear_label": {
+  "ear_vertices_in_scalp_file": 30,
+  "ear_vertices_in_label": 2532,
+  "scalp_vertices_on_ear": 154,
+  "scalp_faces_on_ear": 260,
+  "root_weight_removed": 0.008077516944508997
+ },
+ "timings": {
+  "load_inputs_s": 2.96,
+  "volume_and_style_s": 3.15,
+  "orientation_field_s": 0.37,
+  "trace_guides_s": 1.11,
+  "sculpt_guides_s": 37.64,
+  "expand_strands_s": 12.11
+ }
+}

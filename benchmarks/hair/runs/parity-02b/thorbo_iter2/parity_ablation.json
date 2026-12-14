@@ -1,0 +1,769 @@
+{
+ "cycles_radius_m": [
+  9.6e-05,
+  3.6e-05
+ ],
+ "radius_scale": {
+  "min": 0.212158203125,
+  "median": 1.087890625,
+  "max": 1.5498046875
+ },
+ "variants": {
+  "v0_legacy_width": {
+   "root_sigma_m": 0.0004,
+   "tip_sigma_m": 0.00017,
+   "length_scale": 0.64,
+   "max_sigma_m": 0.0017,
+   "opacity": 0.9,
+   "head_margin_m": 0.002,
+   "depth_tau_m": 0.0024,
+   "pixel_center_offset": 0.5,
+   "color": [
+    0.75,
+    0.75,
+    0.75
+   ],
+   "label": "coverage-v0 (legacy Track 2 width, fixed opacity 0.90)",
+   "screen_dilation_px2": 0.22,
+   "compensate_dilation": false,
+   "supersample": 1,
+   "backend": "cylindrical",
+   "ribbon_aspect": 1.0,
+   "taper_exponent": 1.35,
+   "taper_at_segment_midpoint": false,
+   "min_sigma_m": null,
+   "max_splat_length_m": null,
+   "max_segment_px": null
+  },
+  "physical_width_only": {
+   "root_sigma_m": 5.305164769729844e-05,
+   "tip_sigma_m": 1.9894367886486915e-05,
+   "length_scale": 0.64,
+   "max_sigma_m": 0.0017,
+   "opacity": 0.9,
+   "head_margin_m": 0.002,
+   "depth_tau_m": 0.0024,
+   "pixel_center_offset": 0.5,
+   "color": [
+    0.75,
+    0.75,
+    0.75
+   ],
+   "label": "physical sigma, no compensation, 1x, engine clamps",
+   "screen_dilation_px2": 0.22,
+   "compensate_dilation": false,
+   "supersample": 1,
+   "backend": "cylindrical",
+   "ribbon_aspect": 1.0,
+   "taper_exponent": 1.35,
+   "taper_at_segment_midpoint": false,
+   "min_sigma_m": null,
+   "max_splat_length_m": null,
+   "max_segment_px": null
+  },
+  "physical_compensated_1x": {
+   "root_sigma_m": 5.305164769729844e-05,
+   "tip_sigma_m": 1.9894367886486915e-05,
+   "length_scale": 0.64,
+   "max_sigma_m": 0.0017,
+   "opacity": 0.9,
+   "head_margin_m": 0.002,
+   "depth_tau_m": 0.0024,
+   "pixel_center_offset": 0.5,
+   "color": [
+    0.75,
+    0.75,
+    0.75
+   ],
+   "label": "physical sigma, compensated, 1x, engine clamps",
+   "screen_dilation_px2": 0.22,
+   "compensate_dilation": true,
+   "supersample": 1,
+   "backend": "cylindrical",
+   "ribbon_aspect": 1.0,
+   "taper_exponent": 1.35,
+   "taper_at_segment_midpoint": false,
+   "min_sigma_m": null,
+   "max_splat_length_m": null,
+   "max_segment_px": null
+  },
+  "physical_compensated_2x_engine_clamps": {
+   "root_sigma_m": 5.305164769729844e-05,
+   "tip_sigma_m": 1.9894367886486915e-05,
+   "length_scale": 0.64,
+   "max_sigma_m": 0.0017,
+   "opacity": 0.9,
+   "head_margin_m": 0.002,
+   "depth_tau_m": 0.0024,
+   "pixel_center_offset": 0.5,
+   "color": [
+    0.75,
+    0.75,
+    0.75
+   ],
+   "label": "physical sigma, compensated, 2x, engine clamps (60 um floor, 12 mm cap, 36 px tile radius)",
+   "screen_dilation_px2": 0.22,
+   "compensate_dilation": true,
+   "supersample": 2,
+   "backend": "cylindrical",
+   "ribbon_aspect": 1.0,
+   "taper_exponent": 1.35,
+   "taper_at_segment_midpoint": false,
+   "min_sigma_m": null,
+   "max_splat_length_m": null,
+   "max_segment_px": null
+  },
+  "physical_unclamped": {
+   "root_sigma_m": 5.305164769729844e-05,
+   "tip_sigma_m": 1.9894367886486915e-05,
+   "length_scale": 0.64,
+   "max_sigma_m": 0.0017,
+   "opacity": 0.9,
+   "head_margin_m": 0.002,
+   "depth_tau_m": 0.0024,
+   "pixel_center_offset": 0.5,
+   "color": [
+    0.75,
+    0.75,
+    0.75
+   ],
+   "label": "coverage-v2 (physical radius 0.096->0.036 mm, compensated, 2x supersampled, no width floor, length cap or tile truncation)",
+   "screen_dilation_px2": 0.22,
+   "compensate_dilation": true,
+   "supersample": 2,
+   "backend": "cylindrical",
+   "ribbon_aspect": 1.0,
+   "taper_exponent": 1.35,
+   "taper_at_segment_midpoint": false,
+   "min_sigma_m": 1e-07,
+   "max_splat_length_m": 1000.0,
+   "max_segment_px": 16.0
+  },
+  "physical_unclamped_cycles_taper": {
+   "root_sigma_m": 5.305164769729844e-05,
+   "tip_sigma_m": 1.9894367886486915e-05,
+   "length_scale": 0.64,
+   "max_sigma_m": 0.0017,
+   "opacity": 0.9,
+   "head_margin_m": 0.002,
+   "depth_tau_m": 0.0024,
+   "pixel_center_offset": 0.5,
+   "color": [
+    0.75,
+    0.75,
+    0.75
+   ],
+   "label": "as unclamped, with the Cycles width profile",
+   "screen_dilation_px2": 0.22,
+   "compensate_dilation": true,
+   "supersample": 2,
+   "backend": "cylindrical",
+   "ribbon_aspect": 1.0,
+   "taper_exponent": 1.55,
+   "taper_at_segment_midpoint": true,
+   "min_sigma_m": 1e-07,
+   "max_splat_length_m": 1000.0,
+   "max_segment_px": 16.0
+  },
+  "physical_unclamped_cycles_taper_radius_scale": {
+   "root_sigma_m": 5.305164769729844e-05,
+   "tip_sigma_m": 1.9894367886486915e-05,
+   "length_scale": 0.64,
+   "max_sigma_m": 0.0017,
+   "opacity": 0.9,
+   "head_margin_m": 0.002,
+   "depth_tau_m": 0.0024,
+   "pixel_center_offset": 0.5,
+   "color": [
+    0.75,
+    0.75,
+    0.75
+   ],
+   "label": "as the Cycles width profile, with the run's stored per-point radius scale",
+   "screen_dilation_px2": 0.22,
+   "compensate_dilation": true,
+   "supersample": 2,
+   "backend": "cylindrical",
+   "ribbon_aspect": 1.0,
+   "taper_exponent": 1.55,
+   "taper_at_segment_midpoint": true,
+   "min_sigma_m": 1e-07,
+   "max_splat_length_m": 1000.0,
+   "max_segment_px": 16.0
+  },
+  "side_no_width_floor": {
+   "root_sigma_m": 5.305164769729844e-05,
+   "tip_sigma_m": 1.9894367886486915e-05,
+   "length_scale": 0.64,
+   "max_sigma_m": 0.0017,
+   "opacity": 0.9,
+   "head_margin_m": 0.002,
+   "depth_tau_m": 0.0024,
+   "pixel_center_offset": 0.5,
+   "color": [
+    0.75,
+    0.75,
+    0.75
+   ],
+   "label": "engine clamps, without the 60 um width floor only",
+   "screen_dilation_px2": 0.22,
+   "compensate_dilation": true,
+   "supersample": 2,
+   "backend": "cylindrical",
+   "ribbon_aspect": 1.0,
+   "taper_exponent": 1.35,
+   "taper_at_segment_midpoint": false,
+   "min_sigma_m": 1e-07,
+   "max_splat_length_m": null,
+   "max_segment_px": null
+  },
+  "side_no_length_limits": {
+   "root_sigma_m": 5.305164769729844e-05,
+   "tip_sigma_m": 1.9894367886486915e-05,
+   "length_scale": 0.64,
+   "max_sigma_m": 0.0017,
+   "opacity": 0.9,
+   "head_margin_m": 0.002,
+   "depth_tau_m": 0.0024,
+   "pixel_center_offset": 0.5,
+   "color": [
+    0.75,
+    0.75,
+    0.75
+   ],
+   "label": "engine clamps, without the length cap and tile truncation only",
+   "screen_dilation_px2": 0.22,
+   "compensate_dilation": true,
+   "supersample": 2,
+   "backend": "cylindrical",
+   "ribbon_aspect": 1.0,
+   "taper_exponent": 1.35,
+   "taper_at_segment_midpoint": false,
+   "min_sigma_m": null,
+   "max_splat_length_m": 1000.0,
+   "max_segment_px": 16.0
+  },
+  "physical_unclamped_cycles_taper_half_pixel_late": {
+   "root_sigma_m": 5.305164769729844e-05,
+   "tip_sigma_m": 1.9894367886486915e-05,
+   "length_scale": 0.64,
+   "max_sigma_m": 0.0017,
+   "opacity": 0.9,
+   "head_margin_m": 0.002,
+   "depth_tau_m": 0.0024,
+   "pixel_center_offset": 0.0,
+   "color": [
+    0.75,
+    0.75,
+    0.75
+   ],
+   "label": "as the Cycles width profile, without the half-pixel correction",
+   "screen_dilation_px2": 0.22,
+   "compensate_dilation": true,
+   "supersample": 2,
+   "backend": "cylindrical",
+   "ribbon_aspect": 1.0,
+   "taper_exponent": 1.55,
+   "taper_at_segment_midpoint": true,
+   "min_sigma_m": 1e-07,
+   "max_splat_length_m": 1000.0,
+   "max_segment_px": 16.0
+  },
+  "physical_unclamped_cycles_taper_bishop": {
+   "root_sigma_m": 5.305164769729844e-05,
+   "tip_sigma_m": 1.9894367886486915e-05,
+   "length_scale": 0.64,
+   "max_sigma_m": 0.0017,
+   "opacity": 0.9,
+   "head_margin_m": 0.002,
+   "depth_tau_m": 0.0024,
+   "pixel_center_offset": 0.5,
+   "color": [
+    0.75,
+    0.75,
+    0.75
+   ],
+   "label": "as the Cycles width profile, through the Bishop track",
+   "screen_dilation_px2": 0.22,
+   "compensate_dilation": true,
+   "supersample": 2,
+   "backend": "bishop",
+   "ribbon_aspect": 1.0,
+   "taper_exponent": 1.55,
+   "taper_at_segment_midpoint": true,
+   "min_sigma_m": 1e-07,
+   "max_splat_length_m": 1000.0,
+   "max_segment_px": 16.0
+  }
+ },
+ "per_view": {
+  "03-01-head-front": {
+   "cycles_area_px": 42881,
+   "v0_legacy_width": {
+    "iou_vs_cycles": 0.8588883324987481,
+    "soft_iou_vs_cycles": 0.8502793312072754,
+    "area_ratio": 1.1642452368181713,
+    "signed_distance_median_px": 2.23606797749979,
+    "signed_distance_p95_abs_px": 6.324555320336759
+   },
+   "physical_width_only": {
+    "iou_vs_cycles": 0.8736271573242048,
+    "soft_iou_vs_cycles": 0.8644497990608215,
+    "area_ratio": 1.1443529768428908,
+    "signed_distance_median_px": 2.0,
+    "signed_distance_p95_abs_px": 5.830951894845301
+   },
+   "physical_compensated_1x": {
+    "iou_vs_cycles": 0.9271515993229461,
+    "soft_iou_vs_cycles": 0.9214208722114563,
+    "area_ratio": 1.0710104708379002,
+    "signed_distance_median_px": 1.0,
+    "signed_distance_p95_abs_px": 3.1622776601683795
+   },
+   "physical_compensated_2x_engine_clamps": {
+    "iou_vs_cycles": 0.9331279092637514,
+    "soft_iou_vs_cycles": 0.926417887210846,
+    "area_ratio": 1.062871668104755,
+    "signed_distance_median_px": 1.0,
+    "signed_distance_p95_abs_px": 2.8284271247461903
+   },
+   "physical_unclamped": {
+    "iou_vs_cycles": 0.9493923002059615,
+    "soft_iou_vs_cycles": 0.9433581829071045,
+    "area_ratio": 1.0085818894148924,
+    "signed_distance_median_px": 0.0,
+    "signed_distance_p95_abs_px": 2.23606797749979
+   },
+   "physical_unclamped_cycles_taper": {
+    "iou_vs_cycles": 0.9499638238220132,
+    "soft_iou_vs_cycles": 0.9440991878509521,
+    "area_ratio": 1.0112170891537045,
+    "signed_distance_median_px": 0.0,
+    "signed_distance_p95_abs_px": 2.23606797749979
+   },
+   "physical_unclamped_cycles_taper_radius_scale": {
+    "iou_vs_cycles": 0.9523669641848379,
+    "soft_iou_vs_cycles": 0.9472436904907227,
+    "area_ratio": 1.014925025069378,
+    "signed_distance_median_px": 0.0,
+    "signed_distance_p95_abs_px": 2.23606797749979
+   },
+   "side_no_width_floor": {
+    "iou_vs_cycles": 0.948795520736911,
+    "soft_iou_vs_cycles": 0.9392251968383789,
+    "area_ratio": 1.0129661155290222,
+    "signed_distance_median_px": 0.0,
+    "signed_distance_p95_abs_px": 2.23606797749979
+   },
+   "side_no_length_limits": {
+    "iou_vs_cycles": 0.942638707824204,
+    "soft_iou_vs_cycles": 0.9397767186164856,
+    "area_ratio": 1.0502786782024673,
+    "signed_distance_median_px": 1.0,
+    "signed_distance_p95_abs_px": 2.23606797749979
+   },
+   "physical_unclamped_cycles_taper_half_pixel_late": {
+    "iou_vs_cycles": 0.9463701027435927,
+    "soft_iou_vs_cycles": 0.9416421055793762,
+    "area_ratio": 1.010097712273501,
+    "signed_distance_median_px": 0.0,
+    "signed_distance_p95_abs_px": 2.23606797749979
+   },
+   "physical_unclamped_cycles_taper_bishop": {
+    "iou_vs_cycles": 0.9499853030953942,
+    "soft_iou_vs_cycles": 0.944098711013794,
+    "area_ratio": 1.0111937688020336,
+    "signed_distance_median_px": 0.0,
+    "signed_distance_p95_abs_px": 2.23606797749979
+   }
+  },
+  "03-02-head-45-degree": {
+   "cycles_area_px": 44265,
+   "v0_legacy_width": {
+    "iou_vs_cycles": 0.872299747713655,
+    "soft_iou_vs_cycles": 0.8618888854980469,
+    "area_ratio": 1.1460070032757257,
+    "signed_distance_median_px": 2.23606797749979,
+    "signed_distance_p95_abs_px": 7.211102550927978
+   },
+   "physical_width_only": {
+    "iou_vs_cycles": 0.8859373436092484,
+    "soft_iou_vs_cycles": 0.8754466772079468,
+    "area_ratio": 1.1283632666892578,
+    "signed_distance_median_px": 2.0,
+    "signed_distance_p95_abs_px": 6.4031242374328485
+   },
+   "physical_compensated_1x": {
+    "iou_vs_cycles": 0.9373247216792725,
+    "soft_iou_vs_cycles": 0.9303752183914185,
+    "area_ratio": 1.060002259121202,
+    "signed_distance_median_px": 1.0,
+    "signed_distance_p95_abs_px": 3.0
+   },
+   "physical_compensated_2x_engine_clamps": {
+    "iou_vs_cycles": 0.9419803967626897,
+    "soft_iou_vs_cycles": 0.9353798627853394,
+    "area_ratio": 1.0544674121766633,
+    "signed_distance_median_px": 1.0,
+    "signed_distance_p95_abs_px": 2.8284271247461903
+   },
+   "physical_unclamped": {
+    "iou_vs_cycles": 0.9584021856478727,
+    "soft_iou_vs_cycles": 0.9506925344467163,
+    "area_ratio": 1.008042471478595,
+    "signed_distance_median_px": 0.0,
+    "signed_distance_p95_abs_px": 2.23606797749979
+   },
+   "physical_unclamped_cycles_taper": {
+    "iou_vs_cycles": 0.9584415584415584,
+    "soft_iou_vs_cycles": 0.9513559341430664,
+    "area_ratio": 1.0099853157121879,
+    "signed_distance_median_px": 0.0,
+    "signed_distance_p95_abs_px": 2.1622776601683795
+   },
+   "physical_unclamped_cycles_taper_radius_scale": {
+    "iou_vs_cycles": 0.9597466015573446,
+    "soft_iou_vs_cycles": 0.9539566040039062,
+    "area_ratio": 1.012741443578448,
+    "signed_distance_median_px": 0.0,
+    "signed_distance_p95_abs_px": 2.0
+   },
+   "side_no_width_floor": {
+    "iou_vs_cycles": 0.9582005582049535,
+    "soft_iou_vs_cycles": 0.9478306770324707,
+    "area_ratio": 1.0129673556986332,
+    "signed_distance_median_px": 0.0,
+    "signed_distance_p95_abs_px": 2.0
+   },
+   "side_no_length_limits": {
+    "iou_vs_cycles": 0.950711820534944,
+    "soft_iou_vs_cycles": 0.9476685523986816,
+    "area_ratio": 1.0430362588952897,
+    "signed_distance_median_px": 1.0,
+    "signed_distance_p95_abs_px": 2.23606797749979
+   },
+   "physical_unclamped_cycles_taper_half_pixel_late": {
+    "iou_vs_cycles": 0.9558978641118046,
+    "soft_iou_vs_cycles": 0.9488884806632996,
+    "area_ratio": 1.0108211905568734,
+    "signed_distance_median_px": 0.0,
+    "signed_distance_p95_abs_px": 2.23606797749979
+   },
+   "physical_unclamped_cycles_taper_bishop": {
+    "iou_vs_cycles": 0.9584415584415584,
+    "soft_iou_vs_cycles": 0.9513555765151978,
+    "area_ratio": 1.0099853157121879,
+    "signed_distance_median_px": 0.0,
+    "signed_distance_p95_abs_px": 2.1622776601683795
+   }
+  },
+  "03-03-head-profile": {
+   "cycles_area_px": 55503,
+   "v0_legacy_width": {
+    "iou_vs_cycles": 0.9047766547114444,
+    "soft_iou_vs_cycles": 0.8955875039100647,
+    "area_ratio": 1.1050934183737815,
+    "signed_distance_median_px": 2.0,
+    "signed_distance_p95_abs_px": 6.324555320336759
+   },
+   "physical_width_only": {
+    "iou_vs_cycles": 0.9143012470964235,
+    "soft_iou_vs_cycles": 0.9050043225288391,
+    "area_ratio": 1.0935805271787111,
+    "signed_distance_median_px": 2.0,
+    "signed_distance_p95_abs_px": 5.830951894845301
+   },
+   "physical_compensated_1x": {
+    "iou_vs_cycles": 0.9556798177487833,
+    "soft_iou_vs_cycles": 0.9501052498817444,
+    "area_ratio": 1.0416193719258418,
+    "signed_distance_median_px": 1.0,
+    "signed_distance_p95_abs_px": 2.23606797749979
+   },
+   "physical_compensated_2x_engine_clamps": {
+    "iou_vs_cycles": 0.957936810049486,
+    "soft_iou_vs_cycles": 0.9529058337211609,
+    "area_ratio": 1.038754661910167,
+    "signed_distance_median_px": 1.0,
+    "signed_distance_p95_abs_px": 2.23606797749979
+   },
+   "physical_unclamped": {
+    "iou_vs_cycles": 0.9723473584872064,
+    "soft_iou_vs_cycles": 0.9670761823654175,
+    "area_ratio": 0.9957299605426734,
+    "signed_distance_median_px": 0.0,
+    "signed_distance_p95_abs_px": 1.4142135623730951
+   },
+   "physical_unclamped_cycles_taper": {
+    "iou_vs_cycles": 0.9724876764009752,
+    "soft_iou_vs_cycles": 0.9675948023796082,
+    "area_ratio": 0.997009170675459,
+    "signed_distance_median_px": 0.0,
+    "signed_distance_p95_abs_px": 1.4142135623730951
+   },
+   "physical_unclamped_cycles_taper_radius_scale": {
+    "iou_vs_cycles": 0.9745058620505613,
+    "soft_iou_vs_cycles": 0.9697360396385193,
+    "area_ratio": 0.9996216420734014,
+    "signed_distance_median_px": 0.0,
+    "signed_distance_p95_abs_px": 1.2360679774997898
+   },
+   "side_no_width_floor": {
+    "iou_vs_cycles": 0.9719453803865934,
+    "soft_iou_vs_cycles": 0.96364426612854,
+    "area_ratio": 1.0034592724717584,
+    "signed_distance_median_px": 0.0,
+    "signed_distance_p95_abs_px": 1.2360679774997898
+   },
+   "side_no_length_limits": {
+    "iou_vs_cycles": 0.9667272790852187,
+    "soft_iou_vs_cycles": 0.9644998908042908,
+    "area_ratio": 1.026647208259013,
+    "signed_distance_median_px": 0.0,
+    "signed_distance_p95_abs_px": 2.0
+   },
+   "physical_unclamped_cycles_taper_half_pixel_late": {
+    "iou_vs_cycles": 0.9718818361285504,
+    "soft_iou_vs_cycles": 0.9661111235618591,
+    "area_ratio": 0.9976037331315425,
+    "signed_distance_median_px": 0.0,
+    "signed_distance_p95_abs_px": 1.2360679774997898
+   },
+   "physical_unclamped_cycles_taper_bishop": {
+    "iou_vs_cycles": 0.9724876764009752,
+    "soft_iou_vs_cycles": 0.967594563961029,
+    "area_ratio": 0.997009170675459,
+    "signed_distance_median_px": 0.0,
+    "signed_distance_p95_abs_px": 1.4142135623730951
+   }
+  },
+  "03-04-head-3quarter-back": {
+   "cycles_area_px": 97994,
+   "v0_legacy_width": {
+    "iou_vs_cycles": 0.8949550668517572,
+    "soft_iou_vs_cycles": 0.8874534964561462,
+    "area_ratio": 1.1173745331346818,
+    "signed_distance_median_px": 3.605551275463989,
+    "signed_distance_p95_abs_px": 13.341664064126334
+   },
+   "physical_width_only": {
+    "iou_vs_cycles": 0.9023130329091545,
+    "soft_iou_vs_cycles": 0.894746720790863,
+    "area_ratio": 1.1082413208971977,
+    "signed_distance_median_px": 3.1622776601683795,
+    "signed_distance_p95_abs_px": 12.35304075074103
+   },
+   "physical_compensated_1x": {
+    "iou_vs_cycles": 0.9482753607737858,
+    "soft_iou_vs_cycles": 0.9403142333030701,
+    "area_ratio": 1.051401106190175,
+    "signed_distance_median_px": 1.0,
+    "signed_distance_p95_abs_px": 6.324555320336759
+   },
+   "physical_compensated_2x_engine_clamps": {
+    "iou_vs_cycles": 0.9510494949396747,
+    "soft_iou_vs_cycles": 0.9443768262863159,
+    "area_ratio": 1.047911096597751,
+    "signed_distance_median_px": 1.0,
+    "signed_distance_p95_abs_px": 5.830951894845301
+   },
+   "physical_unclamped": {
+    "iou_vs_cycles": 0.9719175739037691,
+    "soft_iou_vs_cycles": 0.9632599353790283,
+    "area_ratio": 0.9999285670551258,
+    "signed_distance_median_px": 0.0,
+    "signed_distance_p95_abs_px": 2.605551275463989
+   },
+   "physical_unclamped_cycles_taper": {
+    "iou_vs_cycles": 0.9724521508242228,
+    "soft_iou_vs_cycles": 0.9638274908065796,
+    "area_ratio": 1.0012959977141458,
+    "signed_distance_median_px": 0.0,
+    "signed_distance_p95_abs_px": 2.605551275463989
+   },
+   "physical_unclamped_cycles_taper_radius_scale": {
+    "iou_vs_cycles": 0.974058737210284,
+    "soft_iou_vs_cycles": 0.9665241837501526,
+    "area_ratio": 1.00427577198604,
+    "signed_distance_median_px": 0.0,
+    "signed_distance_p95_abs_px": 2.0
+   },
+   "side_no_width_floor": {
+    "iou_vs_cycles": 0.9679840119910067,
+    "soft_iou_vs_cycles": 0.9565193057060242,
+    "area_ratio": 1.0097761087413515,
+    "signed_distance_median_px": 0.0,
+    "signed_distance_p95_abs_px": 3.605551275463989
+   },
+   "side_no_length_limits": {
+    "iou_vs_cycles": 0.9656753738350086,
+    "soft_iou_vs_cycles": 0.9611214399337769,
+    "area_ratio": 1.0296038532971405,
+    "signed_distance_median_px": 1.0,
+    "signed_distance_p95_abs_px": 2.23606797749979
+   },
+   "physical_unclamped_cycles_taper_half_pixel_late": {
+    "iou_vs_cycles": 0.9713886459370068,
+    "soft_iou_vs_cycles": 0.9630230665206909,
+    "area_ratio": 1.0011021082923444,
+    "signed_distance_median_px": 0.0,
+    "signed_distance_p95_abs_px": 3.0
+   },
+   "physical_unclamped_cycles_taper_bishop": {
+    "iou_vs_cycles": 0.9724521508242228,
+    "soft_iou_vs_cycles": 0.9638272523880005,
+    "area_ratio": 1.0012959977141458,
+    "signed_distance_median_px": 0.0,
+    "signed_distance_p95_abs_px": 2.605551275463989
+   }
+  },
+  "03-05-head-back": {
+   "cycles_area_px": 85503,
+   "v0_legacy_width": {
+    "iou_vs_cycles": 0.9505614230127849,
+    "soft_iou_vs_cycles": 0.9456048011779785,
+    "area_ratio": 1.0520098709986785,
+    "signed_distance_median_px": 2.0,
+    "signed_distance_p95_abs_px": 5.0990195135927845
+   },
+   "physical_width_only": {
+    "iou_vs_cycles": 0.9558747903856903,
+    "soft_iou_vs_cycles": 0.9511445760726929,
+    "area_ratio": 1.0461621229664457,
+    "signed_distance_median_px": 1.4142135623730951,
+    "signed_distance_p95_abs_px": 5.0
+   },
+   "physical_compensated_1x": {
+    "iou_vs_cycles": 0.9781057838747724,
+    "soft_iou_vs_cycles": 0.9748302698135376,
+    "area_ratio": 1.02035016315217,
+    "signed_distance_median_px": 1.0,
+    "signed_distance_p95_abs_px": 2.23606797749979
+   },
+   "physical_compensated_2x_engine_clamps": {
+    "iou_vs_cycles": 0.9788357969519881,
+    "soft_iou_vs_cycles": 0.9757489562034607,
+    "area_ratio": 1.0197303018607535,
+    "signed_distance_median_px": 1.0,
+    "signed_distance_p95_abs_px": 2.23606797749979
+   },
+   "physical_unclamped": {
+    "iou_vs_cycles": 0.9876212858040347,
+    "soft_iou_vs_cycles": 0.9831661581993103,
+    "area_ratio": 0.9981053296375566,
+    "signed_distance_median_px": 0.0,
+    "signed_distance_p95_abs_px": 1.4142135623730951
+   },
+   "physical_unclamped_cycles_taper": {
+    "iou_vs_cycles": 0.9877644541108875,
+    "soft_iou_vs_cycles": 0.983474612236023,
+    "area_ratio": 0.9988304503935534,
+    "signed_distance_median_px": 0.0,
+    "signed_distance_p95_abs_px": 1.2360679774997898
+   },
+   "physical_unclamped_cycles_taper_radius_scale": {
+    "iou_vs_cycles": 0.9885578734389172,
+    "soft_iou_vs_cycles": 0.9848334789276123,
+    "area_ratio": 1.0000701729763868,
+    "signed_distance_median_px": 0.0,
+    "signed_distance_p95_abs_px": 1.2360679774997898
+   },
+   "side_no_width_floor": {
+    "iou_vs_cycles": 0.9859872168153399,
+    "soft_iou_vs_cycles": 0.9810163378715515,
+    "area_ratio": 1.002339099212893,
+    "signed_distance_median_px": 0.0,
+    "signed_distance_p95_abs_px": 1.4142135623730951
+   },
+   "side_no_length_limits": {
+    "iou_vs_cycles": 0.9839438437953849,
+    "soft_iou_vs_cycles": 0.9817855954170227,
+    "area_ratio": 1.0130638691040081,
+    "signed_distance_median_px": 0.0,
+    "signed_distance_p95_abs_px": 2.0
+   },
+   "physical_unclamped_cycles_taper_half_pixel_late": {
+    "iou_vs_cycles": 0.9866288398483827,
+    "soft_iou_vs_cycles": 0.9824087619781494,
+    "area_ratio": 0.998315848566717,
+    "signed_distance_median_px": 0.0,
+    "signed_distance_p95_abs_px": 1.2360679774997898
+   },
+   "physical_unclamped_cycles_taper_bishop": {
+    "iou_vs_cycles": 0.9877644541108875,
+    "soft_iou_vs_cycles": 0.9834745526313782,
+    "area_ratio": 0.9988304503935534,
+    "signed_distance_median_px": 0.0,
+    "signed_distance_p95_abs_px": 1.2360679774997898
+   }
+  }
+ },
+ "summary": {
+  "v0_legacy_width": {
+   "mean_iou_vs_cycles": 0.896296244957678,
+   "worst_iou_vs_cycles": 0.8588883324987481,
+   "mean_area_ratio": 1.1169460125202078,
+   "mean_signed_distance_median_px": 2.415537446092714
+  },
+  "physical_width_only": {
+   "mean_iou_vs_cycles": 0.9064107142649442,
+   "worst_iou_vs_cycles": 0.8736271573242048,
+   "mean_area_ratio": 1.1041400429149006,
+   "mean_signed_distance_median_px": 2.115298244508295
+  },
+  "physical_compensated_1x": {
+   "mean_iou_vs_cycles": 0.949307456679912,
+   "worst_iou_vs_cycles": 0.9271515993229461,
+   "mean_area_ratio": 1.048876674245458,
+   "mean_signed_distance_median_px": 1.0
+  },
+  "physical_compensated_2x_engine_clamps": {
+   "mean_iou_vs_cycles": 0.9525860815935179,
+   "worst_iou_vs_cycles": 0.9331279092637514,
+   "mean_area_ratio": 1.044747028130018,
+   "mean_signed_distance_median_px": 1.0
+  },
+  "physical_unclamped": {
+   "mean_iou_vs_cycles": 0.9679361408097689,
+   "worst_iou_vs_cycles": 0.9493923002059615,
+   "mean_area_ratio": 1.0020776436257688,
+   "mean_signed_distance_median_px": 0.0
+  },
+  "physical_unclamped_cycles_taper": {
+   "mean_iou_vs_cycles": 0.9682219327199315,
+   "worst_iou_vs_cycles": 0.9499638238220132,
+   "mean_area_ratio": 1.00366760472981,
+   "mean_signed_distance_median_px": 0.0
+  },
+  "physical_unclamped_cycles_taper_radius_scale": {
+   "mean_iou_vs_cycles": 0.9698472076883891,
+   "worst_iou_vs_cycles": 0.9523669641848379,
+   "mean_area_ratio": 1.006326811136731,
+   "mean_signed_distance_median_px": 0.0
+  },
+  "side_no_width_floor": {
+   "mean_iou_vs_cycles": 0.9665825376269609,
+   "worst_iou_vs_cycles": 0.948795520736911,
+   "mean_area_ratio": 1.0083015903307317,
+   "mean_signed_distance_median_px": 0.0
+  },
+  "side_no_length_limits": {
+   "mean_iou_vs_cycles": 0.961939405014952,
+   "worst_iou_vs_cycles": 0.942638707824204,
+   "mean_area_ratio": 1.0325259735515837,
+   "mean_signed_distance_median_px": 0.6
+  },
+  "physical_unclamped_cycles_taper_half_pixel_late": {
+   "mean_iou_vs_cycles": 0.9664334577538675,
+   "worst_iou_vs_cycles": 0.9463701027435927,
+   "mean_area_ratio": 1.0035881185641957,
+   "mean_signed_distance_median_px": 0.0
+  },
+  "physical_unclamped_cycles_taper_bishop": {
+   "mean_iou_vs_cycles": 0.9682262285746077,
+   "worst_iou_vs_cycles": 0.9499853030953942,
+   "mean_area_ratio": 1.003662940659476,
+   "mean_signed_distance_median_px": 0.0
+  }
+ }
+}

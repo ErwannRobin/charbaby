@@ -1,0 +1,68 @@
+{
+ "vela_4v G0 strand roots": {
+  "n_roots": 125000,
+  "tolerance_mm": 0.1,
+  "detached_roots": 0,
+  "distance_mm": {
+   "median": 1.3844742241531094e-05,
+   "p99": 0.00011339229637030708,
+   "max": 0.05944395161350258
+  },
+  "roots_on_forbidden_region": 917
+ },
+ "vela_4v G0 guide roots": {
+  "n_roots": 2048,
+  "tolerance_mm": 0.1,
+  "detached_roots": 0,
+  "distance_mm": {
+   "median": 1.0253014881556055e-05,
+   "p99": 0.00011174258645496592,
+   "max": 0.00019689888119955867
+  },
+  "roots_on_forbidden_region": 74
+ },
+ "vela_iter5 stored strand roots": {
+  "n_roots": 125000,
+  "tolerance_mm": 0.1,
+  "detached_roots": 0,
+  "distance_mm": {
+   "median": 1.3844742241531094e-05,
+   "p99": 0.00011339229637030708,
+   "max": 0.05944395161350258
+  },
+  "roots_on_forbidden_region": 917
+ },
+ "rex_4v G0 strand roots": {
+  "n_roots": 125000,
+  "tolerance_mm": 0.1,
+  "detached_roots": 0,
+  "distance_mm": {
+   "median": 1.5208028614210889e-05,
+   "p99": 0.00011505008664869361,
+   "max": 0.0009895670700643677
+  },
+  "roots_on_forbidden_region": 2
+ },
+ "rex_4v G0 guide roots": {
+  "n_roots": 2048,
+  "tolerance_mm": 0.1,
+  "detached_roots": 0,
+  "distance_mm": {
+   "median": 1.354655587704201e-05,
+   "p99": 0.00011244661926923526,
+   "max": 0.00016614691844552
+  },
+  "roots_on_forbidden_region": 0
+ },
+ "thorbo_iter2 stored strand roots": {
+  "n_roots": 125000,
+  "tolerance_mm": 0.1,
+  "detached_roots": 0,
+  "distance_mm": {
+   "median": 1.5208028614210889e-05,
+   "p99": 0.00011505008664869361,
+   "max": 0.0009895670700643677
+  },
+  "roots_on_forbidden_region": 2
+ }
+}

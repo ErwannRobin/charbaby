@@ -1,0 +1,1 @@
+C:\Users\Public\Documents\Github\model-workflow\claude-charbaby\src\charbaby\hairbench\__main__.py protocol --case benchmarks/hair/manifests/cases/rex_4v.json --run-id-prefix general-g1vox --set voxel_spacing=per_axis

@@ -1,0 +1,45 @@
+{
+  "in_blend": "C:\\Users\\Public\\Documents\\Github\\model-workflow\\claude-charbaby\\out\\rexThorbo_bald\\03_skin\\skin_baked.blend",
+  "studio_cfg_json": "C:\\Users\\Public\\Documents\\Github\\model-workflow\\claude-charbaby\\out\\hair_v3_engine\\thorbo\\00_base\\studio_render_cfg_5view.json",
+  "strands_npz": "C:\\Users\\Public\\Documents\\Github\\model-workflow\\claude-charbaby\\out\\hair_v3_engine\\thorbo_iter2\\02_track1_cycles\\thorbo_iter2_track1_125k.npz",
+  "out_dir": "C:\\Users\\Public\\Documents\\Github\\model-workflow\\claude-charbaby\\out\\hair_v3_engine\\thorbo_iter2\\02_track1_cycles",
+  "res": 448,
+  "samples": 24,
+  "prefix": "cal_p3",
+  "use_point_color": true,
+  "view_names": [
+    "03-01-head-front",
+    "03-02-head-45-degree",
+    "03-03-head-profile",
+    "03-05-head-back"
+  ],
+  "hair_material": {
+    "root_rgb_lin": [
+      0.02,
+      0.02,
+      0.02
+    ],
+    "mid_rgb_lin": [
+      0.0278,
+      0.0127,
+      0.0078
+    ],
+    "tip_rgb_lin": [
+      0.03280399999999999,
+      0.014986,
+      0.009203999999999999
+    ],
+    "color_scale": [
+      0.33594533382641795,
+      0.2657516826933795,
+      0.23914752577473822
+    ],
+    "roughness": 0.25,
+    "radial_roughness": 0.33,
+    "coat": 0.06,
+    "cuticle_angle_deg": 2.0,
+    "random_color": 0.06,
+    "root_radius_m": 0.000145,
+    "tip_radius_m": 3.8e-05
+  }
+}

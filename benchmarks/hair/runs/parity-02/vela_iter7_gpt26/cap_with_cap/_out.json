@@ -1,0 +1,45 @@
+{
+  "rendered": {
+    "03-01-front-head": {
+      "rgb": "C:\\Users\\Public\\Documents\\Github\\model-workflow\\claude-charbaby\\benchmarks\\hair\\runs\\parity-02\\vela_iter7_gpt26\\cap_with_cap\\track1_cycles_03-01-front-head.png",
+      "mask": "C:\\Users\\Public\\Documents\\Github\\model-workflow\\claude-charbaby\\benchmarks\\hair\\runs\\parity-02\\vela_iter7_gpt26\\cap_with_cap\\track1_cycles_mask_03-01-front-head.png"
+    },
+    "03-02-45-degree-head": {
+      "rgb": "C:\\Users\\Public\\Documents\\Github\\model-workflow\\claude-charbaby\\benchmarks\\hair\\runs\\parity-02\\vela_iter7_gpt26\\cap_with_cap\\track1_cycles_03-02-45-degree-head.png",
+      "mask": "C:\\Users\\Public\\Documents\\Github\\model-workflow\\claude-charbaby\\benchmarks\\hair\\runs\\parity-02\\vela_iter7_gpt26\\cap_with_cap\\track1_cycles_mask_03-02-45-degree-head.png"
+    },
+    "03-03-profile-head": {
+      "rgb": "C:\\Users\\Public\\Documents\\Github\\model-workflow\\claude-charbaby\\benchmarks\\hair\\runs\\parity-02\\vela_iter7_gpt26\\cap_with_cap\\track1_cycles_03-03-profile-head.png",
+      "mask": "C:\\Users\\Public\\Documents\\Github\\model-workflow\\claude-charbaby\\benchmarks\\hair\\runs\\parity-02\\vela_iter7_gpt26\\cap_with_cap\\track1_cycles_mask_03-03-profile-head.png"
+    },
+    "03-04-3-quartes-back-head": {
+      "rgb": "C:\\Users\\Public\\Documents\\Github\\model-workflow\\claude-charbaby\\benchmarks\\hair\\runs\\parity-02\\vela_iter7_gpt26\\cap_with_cap\\track1_cycles_03-04-3-quartes-back-head.png",
+      "mask": "C:\\Users\\Public\\Documents\\Github\\model-workflow\\claude-charbaby\\benchmarks\\hair\\runs\\parity-02\\vela_iter7_gpt26\\cap_with_cap\\track1_cycles_mask_03-04-3-quartes-back-head.png"
+    },
+    "03-05-back-head": {
+      "rgb": "C:\\Users\\Public\\Documents\\Github\\model-workflow\\claude-charbaby\\benchmarks\\hair\\runs\\parity-02\\vela_iter7_gpt26\\cap_with_cap\\track1_cycles_03-05-back-head.png",
+      "mask": "C:\\Users\\Public\\Documents\\Github\\model-workflow\\claude-charbaby\\benchmarks\\hair\\runs\\parity-02\\vela_iter7_gpt26\\cap_with_cap\\track1_cycles_mask_03-05-back-head.png"
+    },
+    "03-06-left-profile-head": {
+      "rgb": "C:\\Users\\Public\\Documents\\Github\\model-workflow\\claude-charbaby\\benchmarks\\hair\\runs\\parity-02\\vela_iter7_gpt26\\cap_with_cap\\track1_cycles_03-06-left-profile-head.png",
+      "mask": "C:\\Users\\Public\\Documents\\Github\\model-workflow\\claude-charbaby\\benchmarks\\hair\\runs\\parity-02\\vela_iter7_gpt26\\cap_with_cap\\track1_cycles_mask_03-06-left-profile-head.png"
+    },
+    "novel_minus90_right_ear": {
+      "rgb": "C:\\Users\\Public\\Documents\\Github\\model-workflow\\claude-charbaby\\benchmarks\\hair\\runs\\parity-02\\vela_iter7_gpt26\\cap_with_cap\\track1_cycles_novel_minus90_right_ear.png",
+      "mask": "C:\\Users\\Public\\Documents\\Github\\model-workflow\\claude-charbaby\\benchmarks\\hair\\runs\\parity-02\\vela_iter7_gpt26\\cap_with_cap\\track1_cycles_mask_novel_minus90_right_ear.png"
+    },
+    "novel_plus90_left_ear": {
+      "rgb": "C:\\Users\\Public\\Documents\\Github\\model-workflow\\claude-charbaby\\benchmarks\\hair\\runs\\parity-02\\vela_iter7_gpt26\\cap_with_cap\\track1_cycles_novel_plus90_left_ear.png",
+      "mask": "C:\\Users\\Public\\Documents\\Github\\model-workflow\\claude-charbaby\\benchmarks\\hair\\runs\\parity-02\\vela_iter7_gpt26\\cap_with_cap\\track1_cycles_mask_novel_plus90_left_ear.png"
+    },
+    "novel_plus135_3qback_left": {
+      "rgb": "C:\\Users\\Public\\Documents\\Github\\model-workflow\\claude-charbaby\\benchmarks\\hair\\runs\\parity-02\\vela_iter7_gpt26\\cap_with_cap\\track1_cycles_novel_plus135_3qback_left.png",
+      "mask": "C:\\Users\\Public\\Documents\\Github\\model-workflow\\claude-charbaby\\benchmarks\\hair\\runs\\parity-02\\vela_iter7_gpt26\\cap_with_cap\\track1_cycles_mask_novel_plus135_3qback_left.png"
+    },
+    "novel_plus45_front_left": {
+      "rgb": "C:\\Users\\Public\\Documents\\Github\\model-workflow\\claude-charbaby\\benchmarks\\hair\\runs\\parity-02\\vela_iter7_gpt26\\cap_with_cap\\track1_cycles_novel_plus45_front_left.png",
+      "mask": "C:\\Users\\Public\\Documents\\Github\\model-workflow\\claude-charbaby\\benchmarks\\hair\\runs\\parity-02\\vela_iter7_gpt26\\cap_with_cap\\track1_cycles_mask_novel_plus45_front_left.png"
+    }
+  },
+  "backend": "CYCLES_OPTIX"
+}

@@ -1,0 +1,36 @@
+{
+ "has_cap": true,
+ "per_view": {
+  "03-01-head-front": {
+   "mask_px_with_cap": 43702,
+   "mask_px_without_cap": 43339,
+   "cap_only_px": 363,
+   "cap_only_share_of_mask": 0.008306256006590088
+  },
+  "03-02-head-45-degree": {
+   "mask_px_with_cap": 42955,
+   "mask_px_without_cap": 42332,
+   "cap_only_px": 623,
+   "cap_only_share_of_mask": 0.014503550226981726
+  },
+  "03-03-head-profile": {
+   "mask_px_with_cap": 54310,
+   "mask_px_without_cap": 54167,
+   "cap_only_px": 143,
+   "cap_only_share_of_mask": 0.0026330325906831153
+  },
+  "03-04-head-3quarter-back": {
+   "mask_px_with_cap": 97903,
+   "mask_px_without_cap": 97562,
+   "cap_only_px": 341,
+   "cap_only_share_of_mask": 0.003483039334851843
+  },
+  "03-05-head-back": {
+   "mask_px_with_cap": 86609,
+   "mask_px_without_cap": 86439,
+   "cap_only_px": 170,
+   "cap_only_share_of_mask": 0.001962844508076528
+  }
+ },
+ "worst_cap_only_share": 0.014503550226981726
+}

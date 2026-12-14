@@ -1,0 +1,37 @@
+{
+ "python": "3.12.13",
+ "python_executable": "C:\\Users\\Public\\Documents\\Github\\model-workflow\\charbaby\\.venv\\Scripts\\python.exe",
+ "platform": "Windows-11-10.0.26300-SP0",
+ "processor": "AMD64 Family 25 Model 97 Stepping 2, AuthenticAMD",
+ "cpu_count": 32,
+ "packages": {
+  "numpy": "2.5.4",
+  "scipy": "1.18.1",
+  "cv2": "5.1.0",
+  "torch": "2.11.0+cu128",
+  "PIL": "13.0.0",
+  "pydantic": "2.14.4"
+ },
+ "gpu": {
+  "nvidia_smi": "NVIDIA GeForce RTX 4090, 621.47, 24564 MiB",
+  "torch_cuda_available": true,
+  "torch_cuda_version": "12.8",
+  "device_name": "NVIDIA GeForce RTX 4090",
+  "total_memory_mb": 24564,
+  "cudnn_deterministic": false,
+  "cudnn_benchmark": false
+ },
+ "blender": {
+  "path": "C:\\Program Files\\Blender Foundation\\Blender 5.3\\blender.exe",
+  "version": "Blender 5.3.0"
+ },
+ "git": {
+  "commit": "d7d6130c9f849db541c8c55808960b83e3f92359",
+  "branch": "claude-charbaby",
+  "dirty": true,
+  "source_modified": [],
+  "source_untracked": [],
+  "source_digest": "4cf04052651a0638a95814627dfd9a14d2229a237a94372185443335bd716038"
+ },
+ "package_root": "C:\\Users\\Public\\Documents\\Github\\model-workflow\\claude-charbaby"
+}

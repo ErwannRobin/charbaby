@@ -1,0 +1,414 @@
+{
+  "in_blend": "C:\\Users\\Public\\Documents\\Github\\model-workflow\\claude-charbaby\\out\\rexThorbo_bald_clean_v5\\03_skin\\skin_baked.blend",
+  "studio_cfg_json": "C:\\Users\\Public\\Documents\\Github\\model-workflow\\claude-charbaby\\out\\hair_v3_engine\\thorbo_v5_hair_beard\\00_base\\studio_render_cfg_5view.json",
+  "out_dir": "C:\\Users\\Public\\Documents\\Github\\model-workflow\\claude-charbaby\\out\\hair_v3_engine\\thorbo_v5_hair_beard\\00_base\\bare_renders",
+  "res": 768,
+  "samples": 48,
+  "prefix": "bare",
+  "render_depth": true,
+  "cameras": [
+    {
+      "name": "03-01-head-front",
+      "kind": "front",
+      "image_path": "C:\\Users\\Public\\Documents\\Github\\model-workflow\\claude-charbaby\\out\\_external\\gemini_brain\\547ebf39-8f1d-4d0a-988f-7c27644d7627\\scratch\\rex_bare_clean\\03-01-head-front.png",
+      "width": 1024,
+      "height": 1024,
+      "K": [
+        [
+          1792.0,
+          0.0,
+          512.0
+        ],
+        [
+          0.0,
+          1792.0,
+          512.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "R": [
+        [
+          0.9995248768991176,
+          0.027548773419280193,
+          -0.013823369448044189
+        ],
+        [
+          -0.012189769882943208,
+          -0.058608794231794485,
+          -0.9982066012348827
+        ],
+        [
+          -0.028309538498620057,
+          0.9979008339117612,
+          -0.05824513463120173
+        ]
+      ],
+      "t": [
+        0.04425691266515816,
+        1.5224159150622558,
+        0.8856072393192367
+      ],
+      "method": "pnp_landmarks",
+      "masks_dir": "C:\\Users\\Public\\Documents\\Github\\model-workflow\\claude-charbaby\\out\\rexThorbo_bald_clean_v3\\00_ingest\\03-01-head-front\\masks",
+      "iid_albedo_path": "C:\\Users\\Public\\Documents\\Github\\model-workflow\\claude-charbaby\\out\\rexThorbo_bald_clean_v3\\00_ingest\\03-01-head-front\\iid_albedo.npy",
+      "iid_roughness_path": "C:\\Users\\Public\\Documents\\Github\\model-workflow\\claude-charbaby\\out\\rexThorbo_bald_clean_v3\\00_ingest\\03-01-head-front\\iid_roughness.npy",
+      "normal_path": "C:\\Users\\Public\\Documents\\Github\\model-workflow\\claude-charbaby\\out\\rexThorbo_bald_clean_v3\\00_ingest\\03-01-head-front\\normal.npy",
+      "pose_view": "03-01-head-front"
+    },
+    {
+      "name": "03-02-head-45-degree",
+      "kind": "three_quarter_right",
+      "image_path": "C:\\Users\\Public\\Documents\\Github\\model-workflow\\claude-charbaby\\out\\_external\\gemini_brain\\547ebf39-8f1d-4d0a-988f-7c27644d7627\\scratch\\rex_bare_clean\\03-02-head-45-degree.png",
+      "width": 1024,
+      "height": 1024,
+      "K": [
+        [
+          2764.8,
+          0.0,
+          512.0
+        ],
+        [
+          0.0,
+          2764.8,
+          512.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "R": [
+        [
+          0.9261726887449321,
+          -0.375276212497061,
+          -0.03703937036241531
+        ],
+        [
+          -0.03903917011965283,
+          0.002275724860794616,
+          -0.9992350895923976
+        ],
+        [
+          0.37507345123235825,
+          0.9269102358967771,
+          -0.012542757688365908
+        ]
+      ],
+      "t": [
+        0.046538146227363415,
+        1.530528180481813,
+        1.1885857355763252
+      ],
+      "method": "pnp_landmarks",
+      "masks_dir": "C:\\Users\\Public\\Documents\\Github\\model-workflow\\claude-charbaby\\out\\rexThorbo_bald_clean_v3\\00_ingest\\03-02-head-45-degree\\masks",
+      "iid_albedo_path": "C:\\Users\\Public\\Documents\\Github\\model-workflow\\claude-charbaby\\out\\rexThorbo_bald_clean_v3\\00_ingest\\03-02-head-45-degree\\iid_albedo.npy",
+      "iid_roughness_path": "C:\\Users\\Public\\Documents\\Github\\model-workflow\\claude-charbaby\\out\\rexThorbo_bald_clean_v3\\00_ingest\\03-02-head-45-degree\\iid_roughness.npy",
+      "normal_path": "C:\\Users\\Public\\Documents\\Github\\model-workflow\\claude-charbaby\\out\\rexThorbo_bald_clean_v3\\00_ingest\\03-02-head-45-degree\\normal.npy",
+      "pose_view": "03-02-head-45-degree"
+    },
+    {
+      "name": "03-03-head-profile",
+      "kind": "three_quarter_left",
+      "image_path": "C:\\Users\\Public\\Documents\\Github\\model-workflow\\claude-charbaby\\out\\_external\\gemini_brain\\547ebf39-8f1d-4d0a-988f-7c27644d7627\\scratch\\rex_bare_clean\\03-03-head-profile.png",
+      "width": 1024,
+      "height": 1024,
+      "K": [
+        [
+          1792.0,
+          0.0,
+          512.0
+        ],
+        [
+          0.0,
+          1792.0,
+          512.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "R": [
+        [
+          0.6507548945558498,
+          0.7558019405206061,
+          0.07267388744859447
+        ],
+        [
+          0.07298094001645748,
+          0.03300822336043459,
+          -0.9967869579729168
+        ],
+        [
+          -0.7557723530309368,
+          0.6539678003509606,
+          -0.03367887317306098
+        ]
+      ],
+      "t": [
+        -0.06967483376005662,
+        1.526575334526682,
+        0.8894132859358732
+      ],
+      "method": "silhouette_orbit+landmarks",
+      "masks_dir": "C:\\Users\\Public\\Documents\\Github\\model-workflow\\claude-charbaby\\out\\rexThorbo_bald_clean_v3\\00_ingest\\03-03-head-profile\\masks",
+      "iid_albedo_path": "C:\\Users\\Public\\Documents\\Github\\model-workflow\\claude-charbaby\\out\\rexThorbo_bald_clean_v3\\00_ingest\\03-03-head-profile\\iid_albedo.npy",
+      "iid_roughness_path": "C:\\Users\\Public\\Documents\\Github\\model-workflow\\claude-charbaby\\out\\rexThorbo_bald_clean_v3\\00_ingest\\03-03-head-profile\\iid_roughness.npy",
+      "normal_path": "C:\\Users\\Public\\Documents\\Github\\model-workflow\\claude-charbaby\\out\\rexThorbo_bald_clean_v3\\00_ingest\\03-03-head-profile\\normal.npy",
+      "method_detail": "silhouette_orbit+near_side_landmarks",
+      "solve": {
+        "method": "silhouette_orbit+near_side_landmarks",
+        "yaw_deg": 49.13,
+        "elev_deg": 1.93,
+        "roll_deg": 4.17,
+        "dist_m": 0.7723,
+        "shift_m": [
+          -0.03065,
+          -0.03428
+        ],
+        "focal_px": 1792.0,
+        "silhouette_residual_px": 2.11,
+        "silhouette_rows": 85,
+        "near_side_landmark_residual_px": 8.73,
+        "near_side_landmark_ids": [
+          263,
+          362,
+          291,
+          300,
+          276,
+          358,
+          454
+        ],
+        "near_side_landmark_err_px": [
+          2.9,
+          5.2,
+          4.7,
+          2.4,
+          3.0,
+          2.8,
+          62.4
+        ],
+        "yaw_scan": [
+          [
+            42.0,
+            7.99
+          ],
+          [
+            46.0,
+            6.71
+          ],
+          [
+            48.0,
+            6.48
+          ],
+          [
+            50.0,
+            6.39
+          ],
+          [
+            52.0,
+            6.6
+          ],
+          [
+            54.0,
+            7.37
+          ],
+          [
+            58.0,
+            9.31
+          ],
+          [
+            62.0,
+            11.87
+          ],
+          [
+            66.0,
+            14.57
+          ],
+          [
+            70.0,
+            17.53
+          ],
+          [
+            74.0,
+            20.28
+          ],
+          [
+            78.0,
+            24.32
+          ],
+          [
+            82.0,
+            23.95
+          ],
+          [
+            86.0,
+            24.05
+          ],
+          [
+            90.0,
+            24.45
+          ]
+        ],
+        "pipeline_camera_before": {
+          "kind": "profile_left",
+          "method": "profile_calibrated",
+          "yaw_deg": 91.8,
+          "K": [
+            [
+              2048.0,
+              0.0,
+              512.0
+            ],
+            [
+              0.0,
+              2048.0,
+              512.0
+            ],
+            [
+              0.0,
+              0.0,
+              1.0
+            ]
+          ],
+          "R": [
+            [
+              6.405132834369498e-17,
+              0.999999999999,
+              -0.0
+            ],
+            [
+              -0.0,
+              0.0,
+              -0.9999999999974616
+            ],
+            [
+              -0.9999999999984616,
+              6.405132834366049e-17,
+              0.0
+            ]
+          ],
+          "t": [
+            0.07004399747320107,
+            1.5259650140662353,
+            0.9286752853147602
+          ]
+        }
+      },
+      "pose_view": "03-03-head-profile"
+    },
+    {
+      "K": [
+        [
+          1792.0,
+          0.0,
+          644.6248347162674
+        ],
+        [
+          0.0,
+          1792.0,
+          397.91480062769466
+        ],
+        [
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "R": [
+        [
+          -0.45292134163172887,
+          -0.8915504799474423,
+          0.0
+        ],
+        [
+          -0.028371387410985886,
+          0.014413100703949808,
+          -0.9994935351989395
+        ],
+        [
+          0.8910989410109803,
+          -0.4526919529145433,
+          -0.031822524970945454
+        ]
+      ],
+      "t": [
+        -0.08740153367319797,
+        1.5626555952106498,
+        0.8353268048386788
+      ],
+      "width": 1024,
+      "height": 1024,
+      "method": "ear_nose_neck_calibrated",
+      "name": "03-04-head-3quarter-back",
+      "pose_view": "03-04-head-3quarter-back"
+    },
+    {
+      "name": "03-05-head-back",
+      "kind": "back",
+      "image_path": "C:\\Users\\Public\\Documents\\Github\\model-workflow\\claude-charbaby\\out\\_external\\gemini_brain\\547ebf39-8f1d-4d0a-988f-7c27644d7627\\scratch\\rex_bare_clean\\03-05-head-back.png",
+      "masks_dir": "C:\\Users\\Public\\Documents\\Github\\model-workflow\\claude-charbaby\\out\\rexThorbo_bald_clean_v3\\00_ingest\\03-05-head-back\\masks",
+      "width": 1024,
+      "height": 1024,
+      "K": [
+        [
+          1792.0,
+          0.0,
+          512.0
+        ],
+        [
+          0.0,
+          1792.0,
+          512.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "R": [
+        [
+          -0.9998435268752899,
+          -0.017689594839379364,
+          0.0
+        ],
+        [
+          -0.00013944622143729888,
+          0.007881718214423121,
+          -0.9999689290536681
+        ],
+        [
+          0.017689045206927476,
+          -0.999812460790726,
+          -0.007882951684505134
+        ]
+      ],
+      "t": [
+        0.009996095857636809,
+        1.5292363493519006,
+        0.7788505919295547
+      ],
+      "method": "back_shoulder_silhouette_calibrated",
+      "calibration": {
+        "yaw_deg": 181.01,
+        "elev_deg": 0.45,
+        "dist_m": 0.8601,
+        "shift_m": [
+          0.01165,
+          -0.02603
+        ],
+        "focal_px": 1792.0,
+        "y_min_frac": 0.14,
+        "lower_silhouette_iou": 0.9704
+      },
+      "pose_view": "03-05-head-back"
+    }
+  ]
+}

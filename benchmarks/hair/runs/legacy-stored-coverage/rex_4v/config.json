@@ -1,0 +1,26 @@
+{
+ "case": "benchmarks/hair/manifests/cases/rex_4v.json",
+ "fit_views": [
+  "03-01-head-front",
+  "03-02-head-45-degree",
+  "03-03-head-profile",
+  "03-05-head-back"
+ ],
+ "strands_file": "benchmarks/hair/data/stored_baseline/thorbo_iter2/02_track1_cycles/thorbo_iter2_track1_125k.npz",
+ "coverage": {
+  "root_sigma_m": 0.0004,
+  "tip_sigma_m": 0.00017,
+  "length_scale": 0.64,
+  "max_sigma_m": 0.0017,
+  "opacity": 0.9,
+  "head_margin_m": 0.002,
+  "depth_tau_m": 0.0024,
+  "pixel_center_offset": 0.5,
+  "color": [
+   0.75,
+   0.75,
+   0.75
+  ],
+  "label": "coverage-v0 (legacy Track 2 width, fixed opacity 0.90)"
+ }
+}

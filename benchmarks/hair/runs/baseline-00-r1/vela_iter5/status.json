@@ -1,0 +1,22 @@
+{
+ "run_name": "vela_iter5",
+ "run_id": "baseline-00-r1",
+ "driver": "C:\\Users\\Public\\Documents\\Github\\model-workflow\\claude-charbaby\\out\\hair_v3_engine\\vela\\04b_run_vela_v3_iter5_360_perfection.py",
+ "driver_sha256": "00044e732dedd31e933b97ab6a9e6d2718aa186d304d75dffc253856680f7414",
+ "argv": [],
+ "command": [
+  "C:\\Users\\Public\\Documents\\Github\\model-workflow\\charbaby\\.venv\\Scripts\\python.exe",
+  "-u",
+  "-m",
+  "charbaby.hairbench._driver_launcher",
+  "C:\\Users\\Public\\Documents\\Github\\model-workflow\\claude-charbaby\\out\\hair_v3_engine\\vela\\04b_run_vela_v3_iter5_360_perfection.py"
+ ],
+ "started_utc": "2026-12-11T16:30:19+00:00",
+ "elapsed_s": 354.8,
+ "returncode": 0,
+ "timed_out": false,
+ "gpu_peak": {
+  "peak_allocated_mb": 6710.0,
+  "peak_reserved_mb": 7842.0
+ }
+}

@@ -1,0 +1,158 @@
+{
+ "case": "rex_4v",
+ "fit_views": [
+  "03-01-head-front"
+ ],
+ "units": "metre",
+ "seed": 2026,
+ "config": {
+  "grid_res": 128,
+  "far_air_dilate_px": 26,
+  "field_res": 72,
+  "n_guides": 2048,
+  "n_ctrl": 8,
+  "n_eval_guides": 24,
+  "n_strands": 125000,
+  "n_points": 16,
+  "n_meso_clumps": 720,
+  "seed": 2026,
+  "voxel_spacing": "per_axis",
+  "drop_unexplained_hair": false,
+  "sculpt": {
+   "n_ctrl": 8,
+   "n_eval": 24,
+   "render_res": 512,
+   "n_iters": 380,
+   "lr": 0.0026,
+   "root_radius_m": 0.00135,
+   "tip_radius_m": 0.00055,
+   "head_clearance_m": 0.002,
+   "ear_front_clearance_m": 0.0038,
+   "max_disp_m": 0.085,
+   "uv_pos_laplacian_w": 190.0,
+   "uv_tan_smooth_w": 0.95,
+   "seed": 2026
+  }
+ },
+ "style": {
+  "archetype": "spiky_short",
+  "has_part": false,
+  "part_x_m": 5.960464477539063e-08,
+  "sweep_sign": -1.0,
+  "crown_loft_m": 0.0673146782897589,
+  "below_ear_hang_m": 0.0,
+  "z_hair_min": 1.5857318301839154,
+  "z_hair_max": 1.7597475586913702,
+  "mean_shell_thickness_m": 0.10033560301546589,
+  "color_var_lab": 36.027259826660156
+ },
+ "trace_meta": {
+  "n_guides": 2048,
+  "n_ctrl": 8,
+  "n_eval": 24,
+  "archetype": "spiky_short",
+  "has_part": false,
+  "part_x_m": 0.0,
+  "mean_length_cm": 3.61,
+  "p10_length_cm": 1.78,
+  "p90_length_cm": 6.22
+ },
+ "sculpt_meta": {
+  "best_per_view_iou": {
+   "03-01-head-front": 0.9496
+  },
+  "best_mean_iou": 0.9496,
+  "logs": [
+   {
+    "iter": 1,
+    "mean_iou": 0.6512,
+    "bleed_pct": 1.043,
+    "per_view": {
+     "03-01-head-front": 0.6512
+    }
+   },
+   {
+    "iter": 60,
+    "mean_iou": 0.9252,
+    "bleed_pct": 1.069,
+    "per_view": {
+     "03-01-head-front": 0.9252
+    }
+   },
+   {
+    "iter": 120,
+    "mean_iou": 0.9332,
+    "bleed_pct": 0.882,
+    "per_view": {
+     "03-01-head-front": 0.9332
+    }
+   },
+   {
+    "iter": 180,
+    "mean_iou": 0.9349,
+    "bleed_pct": 0.887,
+    "per_view": {
+     "03-01-head-front": 0.9349
+    }
+   },
+   {
+    "iter": 240,
+    "mean_iou": 0.9362,
+    "bleed_pct": 0.891,
+    "per_view": {
+     "03-01-head-front": 0.9362
+    }
+   },
+   {
+    "iter": 300,
+    "mean_iou": 0.943,
+    "bleed_pct": 0.814,
+    "per_view": {
+     "03-01-head-front": 0.943
+    }
+   },
+   {
+    "iter": 360,
+    "mean_iou": 0.9435,
+    "bleed_pct": 0.807,
+    "per_view": {
+     "03-01-head-front": 0.9435
+    }
+   },
+   {
+    "iter": 380,
+    "mean_iou": 0.9437,
+    "bleed_pct": 0.805,
+    "per_view": {
+     "03-01-head-front": 0.9437
+    }
+   }
+  ]
+ },
+ "expand_meta": {
+  "n_strands": 125000,
+  "n_eval": 16,
+  "n_meso_clumps": 720,
+  "archetype": "spiky_short",
+  "penetration_pct": 0.0,
+  "root_drift_mm": 0.0,
+  "layer_counts": {
+   "undercoat": 31595,
+   "body": 56173,
+   "canopy": 29772,
+   "halo": 7460
+  },
+  "baby_hair_count": 640,
+  "flyaway_count": 6820
+ },
+ "sculpt_returned_unsculpted_guides": false,
+ "unexplained_hair_removed": {},
+ "timings": {
+  "load_inputs_s": 0.82,
+  "volume_and_style_s": 3.34,
+  "orientation_field_s": 0.04,
+  "trace_guides_s": 0.99,
+  "sculpt_guides_s": 16.47,
+  "expand_strands_s": 7.64
+ }
+}

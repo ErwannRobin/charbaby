@@ -1,0 +1,1 @@
+C:\Users\Public\Documents\Github\model-workflow\claude-charbaby\src\charbaby\hairbench\__main__.py evaluate-strands --case benchmarks/hair/manifests/cases/vela_4v.json --strands benchmarks/hair/data/stored_baseline/vela_iter5/02_track1_cycles/vela_iter5_track1_125k.npz --run-id legacy-stored-coverage

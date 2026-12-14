@@ -1,0 +1,22 @@
+{
+ "run_name": "thorbo_v5_hair_beard",
+ "run_id": "baseline-00-r1",
+ "driver": "C:\\Users\\Public\\Documents\\Github\\model-workflow\\claude-charbaby\\out\\hair_v3_engine\\thorbo\\01b_run_thorbo_v5_hair_and_3d_beard.py",
+ "driver_sha256": "5b22d9444ab51836f00fedb6ff59cb5ad752981525c0de5513ddb8a50ffbf913",
+ "argv": [],
+ "command": [
+  "C:\\Users\\Public\\Documents\\Github\\model-workflow\\charbaby\\.venv\\Scripts\\python.exe",
+  "-u",
+  "-m",
+  "charbaby.hairbench._driver_launcher",
+  "C:\\Users\\Public\\Documents\\Github\\model-workflow\\claude-charbaby\\out\\hair_v3_engine\\thorbo\\01b_run_thorbo_v5_hair_and_3d_beard.py"
+ ],
+ "started_utc": "2026-12-11T16:47:11+00:00",
+ "elapsed_s": 213.59,
+ "returncode": 0,
+ "timed_out": false,
+ "gpu_peak": {
+  "peak_allocated_mb": 5475.7,
+  "peak_reserved_mb": 6208.0
+ }
+}

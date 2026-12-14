@@ -1,0 +1,150 @@
+{
+  "elapsed_s": 208.2,
+  "base_v5_blend": "C:\\Users\\Public\\Documents\\Github\\model-workflow\\claude-charbaby\\out\\rexThorbo_bald_clean_v5\\03_skin\\skin_baked.blend",
+  "beard_stats": {
+    "n_strands": 52000,
+    "n_pts": 6,
+    "active_beard_tris": 2993,
+    "silver_fraction_pct": 26.7,
+    "mean_len_mm": 7.98,
+    "p90_len_mm": 10.9
+  },
+  "track1_color_scale": [
+    0.45,
+    0.45,
+    0.45
+  ],
+  "track1_train4": {
+    "hair_iou": 0.8792,
+    "fg_iou": 0.9519,
+    "skin_bleed_pct": 0.413,
+    "hair_dE_palette": 25.2125,
+    "psnr_full": 17.7925
+  },
+  "track1_per_view": {
+    "03-01-head-front": {
+      "hair_iou": 0.836,
+      "fg_iou": 0.9575,
+      "skin_bleed_pct": 0.132,
+      "nonhair_bleed_pct": 2.56,
+      "hair_dE_palette": 13.96,
+      "hair_dE_pixel_med": 20.02,
+      "psnr_full": 18.91,
+      "psnr_hair": 12.32
+    },
+    "03-02-head-45-degree": {
+      "hair_iou": 0.8733,
+      "fg_iou": 0.9412,
+      "skin_bleed_pct": 0.357,
+      "nonhair_bleed_pct": 3.9,
+      "hair_dE_palette": 15.11,
+      "hair_dE_pixel_med": 20.57,
+      "psnr_full": 18.69,
+      "psnr_hair": 11.9
+    },
+    "03-03-head-profile": {
+      "hair_iou": 0.8776,
+      "fg_iou": 0.9488,
+      "skin_bleed_pct": 0.323,
+      "nonhair_bleed_pct": 1.59,
+      "hair_dE_palette": 31.14,
+      "hair_dE_pixel_med": 29.28,
+      "psnr_full": 17.51,
+      "psnr_hair": 9.92
+    },
+    "03-04-head-3quarter-back": {
+      "hair_iou": 0.7579,
+      "fg_iou": 0.8865,
+      "skin_bleed_pct": 3.976,
+      "nonhair_bleed_pct": 21.14,
+      "hair_dE_palette": 22.03,
+      "hair_dE_pixel_med": 22.38,
+      "psnr_full": 16.81,
+      "psnr_hair": 12.24
+    },
+    "03-05-head-back": {
+      "hair_iou": 0.9301,
+      "fg_iou": 0.96,
+      "skin_bleed_pct": 0.84,
+      "nonhair_bleed_pct": 1.16,
+      "hair_dE_palette": 40.64,
+      "hair_dE_pixel_med": 36.97,
+      "psnr_full": 16.06,
+      "psnr_hair": 8.88
+    }
+  },
+  "track2_train4": {
+    "hair_iou": 0.9331,
+    "fg_iou": 0.9629,
+    "skin_bleed_pct": 0.677,
+    "hair_dE_palette": 0.8125,
+    "psnr_full": 21.39
+  },
+  "track2_per_view": {
+    "03-01-head-front": {
+      "hair_iou": 0.9096,
+      "fg_iou": 0.9677,
+      "skin_bleed_pct": 0.213,
+      "nonhair_bleed_pct": 4.11,
+      "hair_dE_palette": 1.47,
+      "hair_dE_pixel_med": 6.44,
+      "psnr_full": 21.45,
+      "psnr_hair": 22.06
+    },
+    "03-02-head-45-degree": {
+      "hair_iou": 0.9272,
+      "fg_iou": 0.95,
+      "skin_bleed_pct": 0.299,
+      "nonhair_bleed_pct": 5.56,
+      "hair_dE_palette": 0.39,
+      "hair_dE_pixel_med": 6.04,
+      "psnr_full": 21.09,
+      "psnr_hair": 23.02
+    },
+    "03-03-head-profile": {
+      "hair_iou": 0.9401,
+      "fg_iou": 0.9635,
+      "skin_bleed_pct": 0.699,
+      "nonhair_bleed_pct": 3.58,
+      "hair_dE_palette": 0.39,
+      "hair_dE_pixel_med": 4.75,
+      "psnr_full": 21.02,
+      "psnr_hair": 23.58
+    },
+    "03-04-head-3quarter-back": {
+      "hair_iou": 0.7384,
+      "fg_iou": 0.8827,
+      "skin_bleed_pct": 6.669,
+      "nonhair_bleed_pct": 28.05,
+      "hair_dE_palette": 1.47,
+      "hair_dE_pixel_med": 11.81,
+      "psnr_full": 17.48,
+      "psnr_hair": 16.9
+    },
+    "03-05-head-back": {
+      "hair_iou": 0.9557,
+      "fg_iou": 0.9705,
+      "skin_bleed_pct": 1.497,
+      "nonhair_bleed_pct": 2.36,
+      "hair_dE_palette": 1.0,
+      "hair_dE_pixel_med": 4.91,
+      "psnr_full": 22.0,
+      "psnr_hair": 24.24
+    }
+  },
+  "cbhair": {
+    "path": "C:\\Users\\Public\\Documents\\Github\\model-workflow\\claude-charbaby\\out\\hair_v3_engine\\thorbo_v5_hair_beard\\04_track3_hybrid\\thorbo_v5_unified.cbhair",
+    "size_kb": 121.84,
+    "n_guides": 2048,
+    "n_ctrl": 8
+  },
+  "ply": {
+    "path": "C:\\Users\\Public\\Documents\\Github\\model-workflow\\claude-charbaby\\out\\hair_v3_engine\\thorbo_v5_hair_beard\\03_track2_gaussianhair\\thorbo_v5_track2_gaussianhair.ply",
+    "n_gaussians": 1875000,
+    "size_mb": 127.5,
+    "mean_s_len_mm": 3.69,
+    "mean_s_rad_mm": 0.285
+  },
+  "master_sheet": "C:\\Users\\Public\\Documents\\Github\\model-workflow\\claude-charbaby\\out\\hair_v3_engine\\thorbo_v5_hair_beard\\thorbo_v5_hair_beard_master.png",
+  "out_blend": "C:\\Users\\Public\\Documents\\Github\\model-workflow\\claude-charbaby\\out\\hair_v3_engine\\thorbo_v5_hair_beard\\02_track1_cycles\\thorbo_v5_hair_and_3d_beard.blend"
+}

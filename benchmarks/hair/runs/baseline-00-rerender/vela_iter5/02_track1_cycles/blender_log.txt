@@ -1,0 +1,34 @@
+00:02.516  blend            | Read blend: "C:\Users\Public\Documents\Github\model-workflow\claude-charbaby\out\hair_v2_vela\00_base\skin_baked_ear_aligned.blend"
+00:05.547  cycles           | WARNING HIPEW initialization failed: Error opening HIP dynamic library
+[studio_hair_cycles] backend=CYCLES_OPTIX strands=(125000, 16, 3) bounces=32 shape=THICK sub=3
+00:16.938  render           | Saved: 'C:\Users\Public\Documents\Github\model-workflow\claude-charbaby\benchmarks\hair\runs\baseline-00-rerender\vela_iter5\02_track1_cycles\track1_cycles_03-01-front-head.png'
+[studio_hair_cycles] rendered beauty 03-01-front-head -> track1_cycles_03-01-front-head.png
+00:31.422  render           | Saved: 'C:\Users\Public\Documents\Github\model-workflow\claude-charbaby\benchmarks\hair\runs\baseline-00-rerender\vela_iter5\02_track1_cycles\track1_cycles_03-02-45-degree-head.png'
+[studio_hair_cycles] rendered beauty 03-02-45-degree-head -> track1_cycles_03-02-45-degree-head.png
+00:56.610  render           | Saved: 'C:\Users\Public\Documents\Github\model-workflow\claude-charbaby\benchmarks\hair\runs\baseline-00-rerender\vela_iter5\02_track1_cycles\track1_cycles_03-03-profile-head.png'
+[studio_hair_cycles] rendered beauty 03-03-profile-head -> track1_cycles_03-03-profile-head.png
+01:34.063  render           | Saved: 'C:\Users\Public\Documents\Github\model-workflow\claude-charbaby\benchmarks\hair\runs\baseline-00-rerender\vela_iter5\02_track1_cycles\track1_cycles_03-04-3-quartes-back-head.png'
+[studio_hair_cycles] rendered beauty 03-04-3-quartes-back-head -> track1_cycles_03-04-3-quartes-back-head.png
+01:59.203  render           | Saved: 'C:\Users\Public\Documents\Github\model-workflow\claude-charbaby\benchmarks\hair\runs\baseline-00-rerender\vela_iter5\02_track1_cycles\track1_cycles_03-05-back-head.png'
+[studio_hair_cycles] rendered beauty 03-05-back-head -> track1_cycles_03-05-back-head.png
+01:59.860  render           | Saved: 'C:\Users\Public\Documents\Github\model-workflow\claude-charbaby\benchmarks\hair\runs\baseline-00-rerender\vela_iter5\02_track1_cycles\track1_cycles_mask_03-01-front-head.png'
+[studio_hair_cycles] rendered mask 03-01-front-head -> track1_cycles_mask_03-01-front-head.png
+02:00.438  render           | Saved: 'C:\Users\Public\Documents\Github\model-workflow\claude-charbaby\benchmarks\hair\runs\baseline-00-rerender\vela_iter5\02_track1_cycles\track1_cycles_mask_03-02-45-degree-head.png'
+[studio_hair_cycles] rendered mask 03-02-45-degree-head -> track1_cycles_mask_03-02-45-degree-head.png
+02:01.016  render           | Saved: 'C:\Users\Public\Documents\Github\model-workflow\claude-charbaby\benchmarks\hair\runs\baseline-00-rerender\vela_iter5\02_track1_cycles\track1_cycles_mask_03-03-profile-head.png'
+[studio_hair_cycles] rendered mask 03-03-profile-head -> track1_cycles_mask_03-03-profile-head.png
+02:01.610  render           | Saved: 'C:\Users\Public\Documents\Github\model-workflow\claude-charbaby\benchmarks\hair\runs\baseline-00-rerender\vela_iter5\02_track1_cycles\track1_cycles_mask_03-04-3-quartes-back-head.png'
+[studio_hair_cycles] rendered mask 03-04-3-quartes-back-head -> track1_cycles_mask_03-04-3-quartes-back-head.png
+02:02.219  render           | Saved: 'C:\Users\Public\Documents\Github\model-workflow\claude-charbaby\benchmarks\hair\runs\baseline-00-rerender\vela_iter5\02_track1_cycles\track1_cycles_mask_03-05-back-head.png'
+[studio_hair_cycles] rendered mask 03-05-back-head -> track1_cycles_mask_03-05-back-head.png
+Blender 5.3.0 (hash 02f0899d78e3 built 2026-11-10 01:33:43)
+
+Blender quit
+
+--- stderr ---
+C:\Users\Public\Documents\Github\model-workflow\claude-charbaby\blender\render_studio_hair_cycles.py:170: DeprecationWarning: 'Material.use_nodes' is expected to be removed in Blender 6.0
+  if not mat.use_nodes:
+C:\Users\Public\Documents\Github\model-workflow\claude-charbaby\blender\render_studio_hair_cycles.py:93: DeprecationWarning: 'Material.use_nodes' is expected to be removed in Blender 6.0
+  mat.use_nodes = True
+C:\Users\Public\Documents\Github\model-workflow\claude-charbaby\blender\render_studio_hair_cycles.py:348: DeprecationWarning: 'World.use_nodes' is expected to be removed in Blender 6.0
+  world.use_nodes = True

@@ -1,0 +1,21 @@
+{
+  "rendered": {
+    "03-01-head-front": {
+      "rgb": "C:\\Users\\Public\\Documents\\Github\\model-workflow\\claude-charbaby\\out\\hair_v3_engine\\thorbo_iter2\\02_track1_cycles\\cal_p3_03-01-head-front.png",
+      "mask": "C:\\Users\\Public\\Documents\\Github\\model-workflow\\claude-charbaby\\out\\hair_v3_engine\\thorbo_iter2\\02_track1_cycles\\cal_p3_mask_03-01-head-front.png"
+    },
+    "03-02-head-45-degree": {
+      "rgb": "C:\\Users\\Public\\Documents\\Github\\model-workflow\\claude-charbaby\\out\\hair_v3_engine\\thorbo_iter2\\02_track1_cycles\\cal_p3_03-02-head-45-degree.png",
+      "mask": "C:\\Users\\Public\\Documents\\Github\\model-workflow\\claude-charbaby\\out\\hair_v3_engine\\thorbo_iter2\\02_track1_cycles\\cal_p3_mask_03-02-head-45-degree.png"
+    },
+    "03-03-head-profile": {
+      "rgb": "C:\\Users\\Public\\Documents\\Github\\model-workflow\\claude-charbaby\\out\\hair_v3_engine\\thorbo_iter2\\02_track1_cycles\\cal_p3_03-03-head-profile.png",
+      "mask": "C:\\Users\\Public\\Documents\\Github\\model-workflow\\claude-charbaby\\out\\hair_v3_engine\\thorbo_iter2\\02_track1_cycles\\cal_p3_mask_03-03-head-profile.png"
+    },
+    "03-05-head-back": {
+      "rgb": "C:\\Users\\Public\\Documents\\Github\\model-workflow\\claude-charbaby\\out\\hair_v3_engine\\thorbo_iter2\\02_track1_cycles\\cal_p3_03-05-head-back.png",
+      "mask": "C:\\Users\\Public\\Documents\\Github\\model-workflow\\claude-charbaby\\out\\hair_v3_engine\\thorbo_iter2\\02_track1_cycles\\cal_p3_mask_03-05-head-back.png"
+    }
+  },
+  "backend": "CYCLES_OPTIX"
+}

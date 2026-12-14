@@ -1,0 +1,3858 @@
+{
+ "case": "synth_vela_g0",
+ "run_id": "clean-g0-r3",
+ "fit_views": [
+  "03-01-front-head",
+  "03-02-45-degree-head",
+  "03-03-profile-head",
+  "03-05-back-head"
+ ],
+ "fit_views_source": "the reconstruction in this run",
+ "metric_spec_version": 2,
+ "groom_problems": [],
+ "reconstruct_s": 65.3,
+ "timings": {
+  "load_inputs_s": 3.55,
+  "volume_and_style_s": 4.17,
+  "orientation_field_s": 0.37,
+  "trace_guides_s": 1.06,
+  "sculpt_guides_s": 46.84,
+  "expand_strands_s": 9.24
+ },
+ "backend": "coverage",
+ "render_settings": {
+  "root_sigma_m": 0.0004,
+  "tip_sigma_m": 0.00017,
+  "length_scale": 0.64,
+  "max_sigma_m": 0.0017,
+  "opacity": 0.9,
+  "head_margin_m": 0.002,
+  "depth_tau_m": 0.0024,
+  "pixel_center_offset": 0.5,
+  "color": [
+   0.75,
+   0.75,
+   0.75
+  ],
+  "label": "coverage-v0 (legacy Track 2 width, fixed opacity 0.90)",
+  "screen_dilation_px2": 0.22,
+  "compensate_dilation": false,
+  "supersample": 1,
+  "backend": "cylindrical",
+  "ribbon_aspect": 1.0,
+  "taper_exponent": 1.35,
+  "taper_at_segment_midpoint": false,
+  "min_sigma_m": null,
+  "max_splat_length_m": null,
+  "max_segment_px": null
+ },
+ "splits": {
+  "03-01-front-head": "fit",
+  "03-02-45-degree-head": "fit",
+  "03-03-profile-head": "fit",
+  "03-05-back-head": "fit",
+  "03-04-3-quartes-back-head": "dev_validation",
+  "orbit_y000": "dev_validation",
+  "orbit_y030": "dev_validation",
+  "orbit_y060": "dev_validation",
+  "orbit_y090": "dev_validation",
+  "orbit_y120": "dev_validation",
+  "orbit_y150": "dev_validation",
+  "orbit_y180": "dev_validation",
+  "orbit_y210": "dev_validation",
+  "orbit_y240": "dev_validation",
+  "orbit_y270": "dev_validation",
+  "orbit_y300": "dev_validation",
+  "orbit_y330": "dev_validation",
+  "orbit_y000_p+40": "dev_validation",
+  "orbit_y180_p+40": "dev_validation"
+ },
+ "per_view": {
+  "03-01-front-head": {
+   "view": "03-01-front-head",
+   "thresholds": {
+    "pred": 0.5,
+    "ref": 0.5
+   },
+   "areas_px": {
+    "pred_hair": 135528,
+    "ref_hair": 141564
+   },
+   "masks": {
+    "hair_iou": {
+     "num": 131636,
+     "den": 145456,
+     "value": 0.9049884501154989
+    },
+    "hair_precision": {
+     "num": 131636,
+     "den": 135528,
+     "value": 0.9712826869724337
+    },
+    "hair_recall": {
+     "num": 131636,
+     "den": 141564,
+     "value": 0.9298691757791528
+    },
+    "hair_outside_target": {
+     "num": 3892,
+     "den": 135528,
+     "value": 0.02871731302756626
+    },
+    "coverage_ratio": {
+     "num": 135528,
+     "den": 141564,
+     "value": 0.9573620411969145
+    },
+    "soft_iou": {
+     "num": 132044.1810715613,
+     "den": 145938.6088018366,
+     "value": 0.9047926532646208
+    },
+    "skin_false_hair": {
+     "num": 2000,
+     "den": 198470,
+     "value": 0.010077089736484104
+    },
+    "fg_iou": {
+     "num": 330814,
+     "den": 341926,
+     "value": 0.9675017401426039
+    }
+   },
+   "threshold_sweep": [
+    {
+     "threshold": 0.1,
+     "hair_iou": 0.9002308232696618,
+     "coverage_ratio": 1.006286909101184
+    },
+    {
+     "threshold": 0.2,
+     "hair_iou": 0.9036644824484883,
+     "coverage_ratio": 0.9885846684185244
+    },
+    {
+     "threshold": 0.3,
+     "hair_iou": 0.9052844531633154,
+     "coverage_ratio": 0.97586250741714
+    },
+    {
+     "threshold": 0.35,
+     "hair_iou": 0.9053134817647862,
+     "coverage_ratio": 0.9706705094515555
+    },
+    {
+     "threshold": 0.4,
+     "hair_iou": 0.905365346039831,
+     "coverage_ratio": 0.9659729874826933
+    },
+    {
+     "threshold": 0.5,
+     "hair_iou": 0.9049884501154989,
+     "coverage_ratio": 0.9573620411969145
+    },
+    {
+     "threshold": 0.6,
+     "hair_iou": 0.9040621464249248,
+     "coverage_ratio": 0.9495775762199429
+    },
+    {
+     "threshold": 0.7,
+     "hair_iou": 0.9022328968133115,
+     "coverage_ratio": 0.9413622107315419
+    },
+    {
+     "threshold": 0.8,
+     "hair_iou": 0.899057023025859,
+     "coverage_ratio": 0.9318965273657145
+    },
+    {
+     "threshold": 0.9,
+     "hair_iou": 0.8931356221561018,
+     "coverage_ratio": 0.9191461105930886
+    }
+   ],
+   "boundary": {
+    "tolerance_px": 2.0,
+    "precision": {
+     "num": 1500,
+     "den": 3157,
+     "value": 0.4751346214760849
+    },
+    "recall": {
+     "num": 1487,
+     "den": 3303,
+     "value": 0.45019679079624586
+    },
+    "f_score": 0.46232966685836263,
+    "f_by_tolerance_px": {
+     "1.0": 0.3656113256383149,
+     "2.0": 0.46232966685836263,
+     "4.0": 0.611801525342522,
+     "8.0": 0.8399244098375813
+    }
+   },
+   "silhouette": {
+    "n_boundary_px": 3157,
+    "mean_px": -1.5338202680272037,
+    "median_px": 0.0,
+    "median_abs_px": 2.23606797749979,
+    "p95_abs_px": 13.866068747318506,
+    "max_abs_px": 28.068883707497267,
+    "min_px": -28.068883707497267,
+    "max_px": 16.0312195418814,
+    "mean_mm": -0.5827763263561271,
+    "median_mm": 0.0,
+    "median_abs_mm": 0.8495959458704911,
+    "p95_abs_mm": 5.268424713123208,
+    "max_abs_mm": 10.664796438641455,
+    "min_mm": -10.664796438641455,
+    "max_mm": 6.091075614512936
+   },
+   "holes": {
+    "pred": {
+     "num": 337,
+     "den": 135865,
+     "value": 0.002480403341552276
+    },
+    "ref": {
+     "num": 341,
+     "den": 141905,
+     "value": 0.002403016102321976
+    }
+   },
+   "metric_spec_version": 2,
+   "color": {
+    "n_px": 119169,
+    "mean_de00": 40.561651628314635,
+    "median_de00": 40.50495908619777,
+    "p90_de00": 47.17068853794069,
+    "max_de00": 61.33207478719396
+   },
+   "image": {
+    "psnr_hair": 7.230127247587168,
+    "ssim_hair": 0.35017934989660976,
+    "gmsd_hair": 0.2734234035746206,
+    "psnr_boundary_band": 11.25899334146875,
+    "ssim_boundary_band": 0.14845948165321113,
+    "band_px": 4.0
+   },
+   "depth": {
+    "n_px": 131636,
+    "median_abs_mm": 4.100888967514038,
+    "p95_abs_mm": 24.719059467315674,
+    "mean_signed_mm": -3.188502856825785
+   }
+  },
+  "03-02-45-degree-head": {
+   "view": "03-02-45-degree-head",
+   "thresholds": {
+    "pred": 0.5,
+    "ref": 0.5
+   },
+   "areas_px": {
+    "pred_hair": 123942,
+    "ref_hair": 129409
+   },
+   "masks": {
+    "hair_iou": {
+     "num": 121425,
+     "den": 131926,
+     "value": 0.920402346770159
+    },
+    "hair_precision": {
+     "num": 121425,
+     "den": 123942,
+     "value": 0.9796921140533476
+    },
+    "hair_recall": {
+     "num": 121425,
+     "den": 129409,
+     "value": 0.9383041364974616
+    },
+    "hair_outside_target": {
+     "num": 2517,
+     "den": 123942,
+     "value": 0.020307885946652466
+    },
+    "coverage_ratio": {
+     "num": 123942,
+     "den": 129409,
+     "value": 0.9577540974739006
+    },
+    "soft_iou": {
+     "num": 121795.58796369145,
+     "den": 132558.73762230668,
+     "value": 0.9188046759370765
+    },
+    "skin_false_hair": {
+     "num": 450,
+     "den": 195488,
+     "value": 0.0023019315763627437
+    },
+    "fg_iou": {
+     "num": 317436,
+     "den": 326964,
+     "value": 0.9708591771571182
+    }
+   },
+   "threshold_sweep": [
+    {
+     "threshold": 0.1,
+     "hair_iou": 0.90841221463529,
+     "coverage_ratio": 1.0128661839593847
+    },
+    {
+     "threshold": 0.2,
+     "hair_iou": 0.9157992496006538,
+     "coverage_ratio": 0.9925739322612801
+    },
+    {
+     "threshold": 0.3,
+     "hair_iou": 0.9189389681915252,
+     "coverage_ratio": 0.9789350045205512
+    },
+    {
+     "threshold": 0.35,
+     "hair_iou": 0.9198090153765179,
+     "coverage_ratio": 0.9730080597176394
+    },
+    {
+     "threshold": 0.4,
+     "hair_iou": 0.9203215492277992,
+     "coverage_ratio": 0.9677920391935646
+    },
+    {
+     "threshold": 0.5,
+     "hair_iou": 0.920402346770159,
+     "coverage_ratio": 0.9577540974739006
+    },
+    {
+     "threshold": 0.6,
+     "hair_iou": 0.918710197746346,
+     "coverage_ratio": 0.9486898129187306
+    },
+    {
+     "threshold": 0.7,
+     "hair_iou": 0.916708659733993,
+     "coverage_ratio": 0.9398882612492176
+    },
+    {
+     "threshold": 0.8,
+     "hair_iou": 0.9128919593756223,
+     "coverage_ratio": 0.9299353213455015
+    },
+    {
+     "threshold": 0.9,
+     "hair_iou": 0.9059825119481199,
+     "coverage_ratio": 0.9168373142517136
+    }
+   ],
+   "boundary": {
+    "tolerance_px": 2.0,
+    "precision": {
+     "num": 1656,
+     "den": 2909,
+     "value": 0.5692677896184256
+    },
+    "recall": {
+     "num": 1678,
+     "den": 3207,
+     "value": 0.5232304334268787
+    },
+    "f_score": 0.5452791153613771,
+    "f_by_tolerance_px": {
+     "1.0": 0.4314144641272403,
+     "2.0": 0.5452791153613771,
+     "4.0": 0.7178997186391064,
+     "8.0": 0.8419490989092769
+    }
+   },
+   "silhouette": {
+    "n_boundary_px": 2909,
+    "mean_px": -1.1897003029934106,
+    "median_px": 0.0,
+    "median_abs_px": 1.4142135623730951,
+    "p95_abs_px": 13.0,
+    "max_abs_px": 22.20360331117452,
+    "min_px": -20.0,
+    "max_px": 22.20360331117452,
+    "mean_mm": -0.48066473110298047,
+    "median_mm": 0.0,
+    "median_abs_mm": 0.571372958357578,
+    "p95_abs_mm": 5.252282014736409,
+    "max_abs_mm": 8.970737410278746,
+    "min_mm": -8.080433868825244,
+    "max_mm": 8.970737410278746
+   },
+   "holes": {
+    "pred": {
+     "num": 245,
+     "den": 124187,
+     "value": 0.0019728312947409955
+    },
+    "ref": {
+     "num": 337,
+     "den": 129746,
+     "value": 0.0025973825782683087
+    }
+   },
+   "metric_spec_version": 2,
+   "color": {
+    "n_px": 110603,
+    "mean_de00": 40.47208680254361,
+    "median_de00": 40.456725639585855,
+    "p90_de00": 47.63047631654613,
+    "max_de00": 59.869752714322175
+   },
+   "image": {
+    "psnr_hair": 7.248719537923654,
+    "ssim_hair": 0.3367028172952715,
+    "gmsd_hair": 0.2829601198250651,
+    "psnr_boundary_band": 11.66503005488088,
+    "ssim_boundary_band": 0.0990260356554394,
+    "band_px": 4.0
+   },
+   "depth": {
+    "n_px": 121425,
+    "median_abs_mm": 5.067884922027588,
+    "p95_abs_mm": 19.887876510620107,
+    "mean_signed_mm": -1.5656987330244478
+   }
+  },
+  "03-03-profile-head": {
+   "view": "03-03-profile-head",
+   "thresholds": {
+    "pred": 0.5,
+    "ref": 0.5
+   },
+   "areas_px": {
+    "pred_hair": 179629,
+    "ref_hair": 184549
+   },
+   "masks": {
+    "hair_iou": {
+     "num": 175184,
+     "den": 188994,
+     "value": 0.9269288972136681
+    },
+    "hair_precision": {
+     "num": 175184,
+     "den": 179629,
+     "value": 0.9752545524386375
+    },
+    "hair_recall": {
+     "num": 175184,
+     "den": 184549,
+     "value": 0.9492546694915713
+    },
+    "hair_outside_target": {
+     "num": 4445,
+     "den": 179629,
+     "value": 0.024745447561362585
+    },
+    "coverage_ratio": {
+     "num": 179629,
+     "den": 184549,
+     "value": 0.9733404136570776
+    },
+    "soft_iou": {
+     "num": 175624.6656137132,
+     "den": 189542.3590121125,
+     "value": 0.9265721210238294
+    },
+    "skin_false_hair": {
+     "num": 1802,
+     "den": 140909,
+     "value": 0.012788395347351838
+    },
+    "fg_iou": {
+     "num": 318552,
+     "den": 328101,
+     "value": 0.9708961569760531
+    }
+   },
+   "threshold_sweep": [
+    {
+     "threshold": 0.1,
+     "hair_iou": 0.9229539079400897,
+     "coverage_ratio": 1.013324374556351
+    },
+    {
+     "threshold": 0.2,
+     "hair_iou": 0.9259485508721916,
+     "coverage_ratio": 0.998791648830392
+    },
+    {
+     "threshold": 0.3,
+     "hair_iou": 0.9272419894259898,
+     "coverage_ratio": 0.9890435602468721
+    },
+    {
+     "threshold": 0.35,
+     "hair_iou": 0.9273191265456459,
+     "coverage_ratio": 0.9847682729248058
+    },
+    {
+     "threshold": 0.4,
+     "hair_iou": 0.9273417521288656,
+     "coverage_ratio": 0.9806663812862708
+    },
+    {
+     "threshold": 0.5,
+     "hair_iou": 0.9269288972136681,
+     "coverage_ratio": 0.9733404136570776
+    },
+    {
+     "threshold": 0.6,
+     "hair_iou": 0.9262947255558681,
+     "coverage_ratio": 0.9664804469273743
+    },
+    {
+     "threshold": 0.7,
+     "hair_iou": 0.9248102290027574,
+     "coverage_ratio": 0.9593224563666019
+    },
+    {
+     "threshold": 0.8,
+     "hair_iou": 0.9224573240383896,
+     "coverage_ratio": 0.9515521622983598
+    },
+    {
+     "threshold": 0.9,
+     "hair_iou": 0.9186110649965459,
+     "coverage_ratio": 0.9413163983549084
+    }
+   ],
+   "boundary": {
+    "tolerance_px": 2.0,
+    "precision": {
+     "num": 909,
+     "den": 2387,
+     "value": 0.38081273565144536
+    },
+    "recall": {
+     "num": 903,
+     "den": 2400,
+     "value": 0.37625
+    },
+    "f_score": 0.3785176182673013,
+    "f_by_tolerance_px": {
+     "1.0": 0.2665534643542049,
+     "2.0": 0.3785176182673013,
+     "4.0": 0.5225497507162586,
+     "8.0": 0.7529124579807228
+    }
+   },
+   "silhouette": {
+    "n_boundary_px": 2387,
+    "mean_px": -1.384101444324675,
+    "median_px": -1.0,
+    "median_abs_px": 3.605551275463989,
+    "p95_abs_px": 14.556349186104045,
+    "max_abs_px": 21.0,
+    "min_px": -21.0,
+    "max_px": 18.35755975068582,
+    "mean_mm": -0.5777182271499538,
+    "median_mm": -0.41739587045357907,
+    "median_abs_mm": 1.504942213087304,
+    "p95_abs_mm": 6.075760039160145,
+    "max_abs_mm": 8.765313279525161,
+    "min_mm": -8.765313279525161,
+    "max_mm": 7.662369631541096
+   },
+   "holes": {
+    "pred": {
+     "num": 547,
+     "den": 180176,
+     "value": 0.0030359204333540537
+    },
+    "ref": {
+     "num": 288,
+     "den": 184837,
+     "value": 0.0015581295952650173
+    }
+   },
+   "metric_spec_version": 2,
+   "color": {
+    "n_px": 165742,
+    "mean_de00": 40.79678231624591,
+    "median_de00": 40.58384285109769,
+    "p90_de00": 48.17089021610623,
+    "max_de00": 62.81799495984247
+   },
+   "image": {
+    "psnr_hair": 7.180190792740131,
+    "ssim_hair": 0.34998700697610147,
+    "gmsd_hair": 0.2773300652544692,
+    "psnr_boundary_band": 11.727618697276917,
+    "ssim_boundary_band": 0.2235493305048613,
+    "band_px": 4.0
+   },
+   "depth": {
+    "n_px": 175184,
+    "median_abs_mm": 3.889530897140503,
+    "p95_abs_mm": 22.304293513298038,
+    "mean_signed_mm": 0.6345743200301863
+   }
+  },
+  "03-04-3-quartes-back-head": {
+   "view": "03-04-3-quartes-back-head",
+   "thresholds": {
+    "pred": 0.5,
+    "ref": 0.5
+   },
+   "areas_px": {
+    "pred_hair": 301845,
+    "ref_hair": 317523
+   },
+   "masks": {
+    "hair_iou": {
+     "num": 294308,
+     "den": 325060,
+     "value": 0.905395926905802
+    },
+    "hair_precision": {
+     "num": 294308,
+     "den": 301845,
+     "value": 0.9750302307475691
+    },
+    "hair_recall": {
+     "num": 294308,
+     "den": 317523,
+     "value": 0.9268871861250996
+    },
+    "hair_outside_target": {
+     "num": 7537,
+     "den": 301845,
+     "value": 0.024969769252430885
+    },
+    "coverage_ratio": {
+     "num": 301845,
+     "den": 317523,
+     "value": 0.9506240492814694
+    },
+    "soft_iou": {
+     "num": 294685.92904242035,
+     "den": 325617.5181166115,
+     "value": 0.9050063729583683
+    },
+    "skin_false_hair": {
+     "num": 684,
+     "den": 37839,
+     "value": 0.018076587647665107
+    },
+    "fg_iou": {
+     "num": 333135,
+     "den": 362215,
+     "value": 0.9197161906602432
+    }
+   },
+   "threshold_sweep": [
+    {
+     "threshold": 0.1,
+     "hair_iou": 0.9047028050541954,
+     "coverage_ratio": 0.9768363236678917
+    },
+    {
+     "threshold": 0.2,
+     "hair_iou": 0.9057161509176103,
+     "coverage_ratio": 0.9674448780088372
+    },
+    {
+     "threshold": 0.3,
+     "hair_iou": 0.9059654794486998,
+     "coverage_ratio": 0.9607272544036181
+    },
+    {
+     "threshold": 0.35,
+     "hair_iou": 0.9059073114053509,
+     "coverage_ratio": 0.9579243078454159
+    },
+    {
+     "threshold": 0.4,
+     "hair_iou": 0.9057125580510205,
+     "coverage_ratio": 0.955335519001773
+    },
+    {
+     "threshold": 0.5,
+     "hair_iou": 0.905395926905802,
+     "coverage_ratio": 0.9506240492814694
+    },
+    {
+     "threshold": 0.6,
+     "hair_iou": 0.9049474430504608,
+     "coverage_ratio": 0.9462653099145574
+    },
+    {
+     "threshold": 0.7,
+     "hair_iou": 0.9043384524147815,
+     "coverage_ratio": 0.9417207572364836
+    },
+    {
+     "threshold": 0.8,
+     "hair_iou": 0.9032706317815783,
+     "coverage_ratio": 0.9368077273142418
+    },
+    {
+     "threshold": 0.9,
+     "hair_iou": 0.901174098487786,
+     "coverage_ratio": 0.9302255269696998
+    }
+   ],
+   "boundary": {
+    "tolerance_px": 2.0,
+    "precision": {
+     "num": 395,
+     "den": 2665,
+     "value": 0.14821763602251406
+    },
+    "recall": {
+     "num": 384,
+     "den": 2414,
+     "value": 0.15907207953603977
+    },
+    "f_score": 0.15345315116167313,
+    "f_by_tolerance_px": {
+     "1.0": 0.09015405615889394,
+     "2.0": 0.15345315116167313,
+     "4.0": 0.2678909548881185,
+     "8.0": 0.42243824183799167
+    }
+   },
+   "silhouette": {
+    "n_boundary_px": 2665,
+    "mean_px": -3.9429985937867285,
+    "median_px": -0.41421356237309515,
+    "median_abs_px": 10.313708498984761,
+    "p95_abs_px": 35.76955262170047,
+    "max_abs_px": 49.0,
+    "min_px": -49.0,
+    "max_px": 30.528675044947494,
+    "mean_mm": -1.7097512720615624,
+    "median_mm": -0.17961004761414745,
+    "median_abs_mm": 4.4721994711330435,
+    "p95_abs_mm": 15.510286560181633,
+    "max_abs_mm": 21.24723363153905,
+    "min_mm": -21.24723363153905,
+    "max_mm": 13.237752880435414
+   },
+   "holes": {
+    "pred": {
+     "num": 394,
+     "den": 302239,
+     "value": 0.0013036041013899597
+    },
+    "ref": {
+     "num": 1603,
+     "den": 319126,
+     "value": 0.005023094326378923
+    }
+   },
+   "metric_spec_version": 2,
+   "color": {
+    "n_px": 284882,
+    "mean_de00": 40.54513935754763,
+    "median_de00": 40.456725639585855,
+    "p90_de00": 48.01552871631145,
+    "max_de00": 61.580976318624224
+   },
+   "image": {
+    "psnr_hair": 7.199839375125244,
+    "ssim_hair": 0.36871562045857387,
+    "gmsd_hair": 0.2866693233355643,
+    "psnr_boundary_band": 11.987111494487017,
+    "ssim_boundary_band": 0.39023699941327633,
+    "band_px": 4.0
+   },
+   "depth": {
+    "n_px": 294308,
+    "median_abs_mm": 4.526734352111816,
+    "p95_abs_mm": 23.5338896512985,
+    "mean_signed_mm": 0.854823200582805
+   }
+  },
+  "03-05-back-head": {
+   "view": "03-05-back-head",
+   "thresholds": {
+    "pred": 0.5,
+    "ref": 0.5
+   },
+   "areas_px": {
+    "pred_hair": 300764,
+    "ref_hair": 308173
+   },
+   "masks": {
+    "hair_iou": {
+     "num": 299302,
+     "den": 309635,
+     "value": 0.9666284496261728
+    },
+    "hair_precision": {
+     "num": 299302,
+     "den": 300764,
+     "value": 0.9951390458964504
+    },
+    "hair_recall": {
+     "num": 299302,
+     "den": 308173,
+     "value": 0.9712142205838928
+    },
+    "hair_outside_target": {
+     "num": 1462,
+     "den": 300764,
+     "value": 0.004860954103549627
+    },
+    "coverage_ratio": {
+     "num": 300764,
+     "den": 308173,
+     "value": 0.9759583091315592
+    },
+    "soft_iou": {
+     "num": 299408.64998654835,
+     "den": 310027.02481796267,
+     "value": 0.9657501637554047
+    },
+    "skin_false_hair": {
+     "num": 199,
+     "den": 79886,
+     "value": 0.00249104974588789
+    },
+    "fg_iou": {
+     "num": 379867,
+     "den": 389322,
+     "value": 0.9757141903103344
+    }
+   },
+   "threshold_sweep": [
+    {
+     "threshold": 0.1,
+     "hair_iou": 0.9687792524203372,
+     "coverage_ratio": 0.9928449280112145
+    },
+    {
+     "threshold": 0.2,
+     "hair_iou": 0.969329159817146,
+     "coverage_ratio": 0.9864297002008612
+    },
+    {
+     "threshold": 0.3,
+     "hair_iou": 0.9686037667745221,
+     "coverage_ratio": 0.982139901938197
+    },
+    {
+     "threshold": 0.35,
+     "hair_iou": 0.968138282434132,
+     "coverage_ratio": 0.9803811495491169
+    },
+    {
+     "threshold": 0.4,
+     "hair_iou": 0.967745994869561,
+     "coverage_ratio": 0.9788690118861808
+    },
+    {
+     "threshold": 0.5,
+     "hair_iou": 0.9666284496261728,
+     "coverage_ratio": 0.9759583091315592
+    },
+    {
+     "threshold": 0.6,
+     "hair_iou": 0.9652510026856786,
+     "coverage_ratio": 0.9731968731848669
+    },
+    {
+     "threshold": 0.7,
+     "hair_iou": 0.9635391739642215,
+     "coverage_ratio": 0.9703121298751026
+    },
+    {
+     "threshold": 0.8,
+     "hair_iou": 0.961502371723107,
+     "coverage_ratio": 0.967135342810694
+    },
+    {
+     "threshold": 0.9,
+     "hair_iou": 0.958385537566004,
+     "coverage_ratio": 0.9628974634377444
+    }
+   ],
+   "boundary": {
+    "tolerance_px": 2.0,
+    "precision": {
+     "num": 1052,
+     "den": 2206,
+     "value": 0.4768812330009066
+    },
+    "recall": {
+     "num": 1036,
+     "den": 2627,
+     "value": 0.39436619718309857
+    },
+    "f_score": 0.43171625384728124,
+    "f_by_tolerance_px": {
+     "1.0": 0.3318781343424729,
+     "2.0": 0.43171625384728124,
+     "4.0": 0.598514733684354,
+     "8.0": 0.7535554512065056
+    }
+   },
+   "silhouette": {
+    "n_boundary_px": 2206,
+    "mean_px": -3.0931535922203164,
+    "median_px": -1.2360679774997898,
+    "median_abs_px": 2.23606797749979,
+    "p95_abs_px": 15.0,
+    "max_abs_px": 20.02379604162864,
+    "min_px": -20.02379604162864,
+    "max_px": 8.54400374531753,
+    "mean_mm": -1.288714375709418,
+    "median_mm": -0.514988513976316,
+    "median_abs_mm": 0.9316229736910557,
+    "p95_abs_mm": 6.249516895721096,
+    "max_abs_mm": 8.342603445242093,
+    "min_mm": -8.342603445242093,
+    "max_mm": 3.559726384231082
+   },
+   "holes": {
+    "pred": {
+     "num": 319,
+     "den": 301083,
+     "value": 0.0010595085076208221
+    },
+    "ref": {
+     "num": 667,
+     "den": 308840,
+     "value": 0.0021596943401113846
+    }
+   },
+   "metric_spec_version": 2,
+   "color": {
+    "n_px": 290195,
+    "mean_de00": 40.72529195842577,
+    "median_de00": 40.58384285109769,
+    "p90_de00": 48.638455878947646,
+    "max_de00": 62.22522298586376
+   },
+   "image": {
+    "psnr_hair": 7.164722812123619,
+    "ssim_hair": 0.3663138368002967,
+    "gmsd_hair": 0.2956640950453107,
+    "psnr_boundary_band": 11.641328764123687,
+    "ssim_boundary_band": 0.23493133966173732,
+    "band_px": 4.0
+   },
+   "depth": {
+    "n_px": 299302,
+    "median_abs_mm": 6.37856125831604,
+    "p95_abs_mm": 23.601326346397407,
+    "mean_signed_mm": 1.6017703376934205
+   }
+  },
+  "orbit_y000": {
+   "view": "orbit_y000",
+   "thresholds": {
+    "pred": 0.5,
+    "ref": 0.5
+   },
+   "areas_px": {
+    "pred_hair": 135028,
+    "ref_hair": 141041
+   },
+   "masks": {
+    "hair_iou": {
+     "num": 131115,
+     "den": 144954,
+     "value": 0.9045283331263712
+    },
+    "hair_precision": {
+     "num": 131115,
+     "den": 135028,
+     "value": 0.971020825310306
+    },
+    "hair_recall": {
+     "num": 131115,
+     "den": 141041,
+     "value": 0.9296233010259428
+    },
+    "hair_outside_target": {
+     "num": 3913,
+     "den": 135028,
+     "value": 0.02897917468969399
+    },
+    "coverage_ratio": {
+     "num": 135028,
+     "den": 141041,
+     "value": 0.9573670067569005
+    },
+    "soft_iou": {
+     "num": 131572.80223570717,
+     "den": 145412.5962008466,
+     "value": 0.9048239676154076
+    },
+    "skin_false_hair": {
+     "num": 1874,
+     "den": 194666,
+     "value": 0.009626745297072935
+    },
+    "fg_iou": {
+     "num": 326605,
+     "den": 337746,
+     "value": 0.9670136729968675
+    }
+   },
+   "threshold_sweep": [
+    {
+     "threshold": 0.1,
+     "hair_iou": 0.9008623589081272,
+     "coverage_ratio": 1.0035734290029141
+    },
+    {
+     "threshold": 0.2,
+     "hair_iou": 0.9036965046656563,
+     "coverage_ratio": 0.9860040697385867
+    },
+    {
+     "threshold": 0.3,
+     "hair_iou": 0.9047254325377829,
+     "coverage_ratio": 0.9748016534199275
+    },
+    {
+     "threshold": 0.35,
+     "hair_iou": 0.9047521114401668,
+     "coverage_ratio": 0.9699945405945789
+    },
+    {
+     "threshold": 0.4,
+     "hair_iou": 0.9048885224501013,
+     "coverage_ratio": 0.965719188037521
+    },
+    {
+     "threshold": 0.5,
+     "hair_iou": 0.9045283331263712,
+     "coverage_ratio": 0.9573670067569005
+    },
+    {
+     "threshold": 0.6,
+     "hair_iou": 0.9037082167880583,
+     "coverage_ratio": 0.9495324054707497
+    },
+    {
+     "threshold": 0.7,
+     "hair_iou": 0.9019049537130277,
+     "coverage_ratio": 0.9417119844584199
+    },
+    {
+     "threshold": 0.8,
+     "hair_iou": 0.8990651210744838,
+     "coverage_ratio": 0.932820952772598
+    },
+    {
+     "threshold": 0.9,
+     "hair_iou": 0.8942245159124761,
+     "coverage_ratio": 0.9205479257804469
+    }
+   ],
+   "boundary": {
+    "tolerance_px": 2.0,
+    "precision": {
+     "num": 1496,
+     "den": 3149,
+     "value": 0.47507145125436645
+    },
+    "recall": {
+     "num": 1472,
+     "den": 3290,
+     "value": 0.4474164133738602
+    },
+    "f_score": 0.46082940050860255,
+    "f_by_tolerance_px": {
+     "1.0": 0.3713201652993049,
+     "2.0": 0.46082940050860255,
+     "4.0": 0.6015751932142269,
+     "8.0": 0.8432855290744707
+    }
+   },
+   "silhouette": {
+    "n_boundary_px": 3149,
+    "mean_px": -1.4947868295223283,
+    "median_px": 0.0,
+    "median_abs_px": 2.23606797749979,
+    "p95_abs_px": 13.142135623730951,
+    "max_abs_px": 27.635642126552707,
+    "min_px": -27.635642126552707,
+    "max_px": 15.0,
+    "mean_mm": -0.5679455379181981,
+    "median_mm": 0.0,
+    "median_abs_mm": 0.8495959458704914,
+    "p95_abs_mm": 4.993365701916827,
+    "max_abs_mm": 10.50018592838113,
+    "min_mm": -10.50018592838113,
+    "max_mm": 5.699262865123951
+   },
+   "holes": {
+    "pred": {
+     "num": 322,
+     "den": 135350,
+     "value": 0.002379017362393794
+    },
+    "ref": {
+     "num": 359,
+     "den": 141400,
+     "value": 0.002538896746817539
+    }
+   },
+   "metric_spec_version": 2,
+   "color": {
+    "n_px": 118686,
+    "mean_de00": 40.58401054420568,
+    "median_de00": 40.58384285109769,
+    "p90_de00": 47.55128234746784,
+    "max_de00": 61.14306945557547
+   },
+   "image": {
+    "psnr_hair": 7.225441339585872,
+    "ssim_hair": 0.3457340003337766,
+    "gmsd_hair": 0.2737232613332795,
+    "psnr_boundary_band": 11.27215640839479,
+    "ssim_boundary_band": 0.07250056233920993,
+    "band_px": 4.0
+   },
+   "depth": {
+    "n_px": 131115,
+    "median_abs_mm": 4.162430763244629,
+    "p95_abs_mm": 23.782408237457247,
+    "mean_signed_mm": -3.2881179454329086
+   }
+  },
+  "orbit_y030": {
+   "view": "orbit_y030",
+   "thresholds": {
+    "pred": 0.5,
+    "ref": 0.5
+   },
+   "areas_px": {
+    "pred_hair": 166980,
+    "ref_hair": 170479
+   },
+   "masks": {
+    "hair_iou": {
+     "num": 156633,
+     "den": 180826,
+     "value": 0.8662083992346233
+    },
+    "hair_precision": {
+     "num": 156633,
+     "den": 166980,
+     "value": 0.9380344951491196
+    },
+    "hair_recall": {
+     "num": 156633,
+     "den": 170479,
+     "value": 0.9187817854398489
+    },
+    "hair_outside_target": {
+     "num": 10347,
+     "den": 166980,
+     "value": 0.06196550485088034
+    },
+    "coverage_ratio": {
+     "num": 166980,
+     "den": 170479,
+     "value": 0.9794754779181013
+    },
+    "soft_iou": {
+     "num": 157015.11980811087,
+     "den": 181458.67328650318,
+     "value": 0.8652941023116671
+    },
+    "skin_false_hair": {
+     "num": 3586,
+     "den": 185304,
+     "value": 0.019351983767214954
+    },
+    "fg_iou": {
+     "num": 343547,
+     "den": 362544,
+     "value": 0.9476008429321683
+    }
+   },
+   "threshold_sweep": [
+    {
+     "threshold": 0.1,
+     "hair_iou": 0.8592666059367943,
+     "coverage_ratio": 1.0233166548372528
+    },
+    {
+     "threshold": 0.2,
+     "hair_iou": 0.8632998355961544,
+     "coverage_ratio": 1.0077370233283864
+    },
+    {
+     "threshold": 0.3,
+     "hair_iou": 0.8650243875705595,
+     "coverage_ratio": 0.9962048111497603
+    },
+    {
+     "threshold": 0.35,
+     "hair_iou": 0.8655259947911516,
+     "coverage_ratio": 0.9915766751330076
+    },
+    {
+     "threshold": 0.4,
+     "hair_iou": 0.8659536031371858,
+     "coverage_ratio": 0.9872828911478834
+    },
+    {
+     "threshold": 0.5,
+     "hair_iou": 0.8662083992346233,
+     "coverage_ratio": 0.9794754779181013
+    },
+    {
+     "threshold": 0.6,
+     "hair_iou": 0.8664642472551262,
+     "coverage_ratio": 0.9723895611776231
+    },
+    {
+     "threshold": 0.7,
+     "hair_iou": 0.8664111506022083,
+     "coverage_ratio": 0.9652391203608656
+    },
+    {
+     "threshold": 0.8,
+     "hair_iou": 0.8656828260346824,
+     "coverage_ratio": 0.9569976360724781
+    },
+    {
+     "threshold": 0.9,
+     "hair_iou": 0.8634320391077148,
+     "coverage_ratio": 0.9453129124408285
+    }
+   ],
+   "boundary": {
+    "tolerance_px": 2.0,
+    "precision": {
+     "num": 1128,
+     "den": 3237,
+     "value": 0.3484708063021316
+    },
+    "recall": {
+     "num": 1131,
+     "den": 3462,
+     "value": 0.3266897746967071
+    },
+    "f_score": 0.33722895679366993,
+    "f_by_tolerance_px": {
+     "1.0": 0.27159872347614844,
+     "2.0": 0.33722895679366993,
+     "4.0": 0.45032235282957234,
+     "8.0": 0.6119662450943988
+    }
+   },
+   "silhouette": {
+    "n_boundary_px": 3237,
+    "mean_px": 0.16128466833399466,
+    "median_px": 0.0,
+    "median_abs_px": 5.0,
+    "p95_abs_px": 20.02379604162864,
+    "max_abs_px": 30.240998703626616,
+    "min_px": -30.240998703626616,
+    "max_px": 26.68332812825267,
+    "mean_mm": 0.06128024806331789,
+    "median_mm": 0.0,
+    "median_abs_mm": 1.8997542883746499,
+    "p95_abs_mm": 7.6080584799246695,
+    "max_abs_mm": 11.490093394389378,
+    "min_mm": -11.490093394389378,
+    "max_mm": 10.138353407951186
+   },
+   "holes": {
+    "pred": {
+     "num": 252,
+     "den": 167232,
+     "value": 0.0015068886337543054
+    },
+    "ref": {
+     "num": 486,
+     "den": 170965,
+     "value": 0.0028426870996987688
+    }
+   },
+   "metric_spec_version": 2,
+   "color": {
+    "n_px": 144042,
+    "mean_de00": 40.33479922554024,
+    "median_de00": 40.456725639585855,
+    "p90_de00": 47.01568459120734,
+    "max_de00": 60.63380322827263
+   },
+   "image": {
+    "psnr_hair": 7.244049467572561,
+    "ssim_hair": 0.3657915155775235,
+    "gmsd_hair": 0.280738824638881,
+    "psnr_boundary_band": 10.787835491383085,
+    "ssim_boundary_band": 0.17179677480408068,
+    "band_px": 4.0
+   },
+   "depth": {
+    "n_px": 156633,
+    "median_abs_mm": 3.476083278656006,
+    "p95_abs_mm": 18.248248100280758,
+    "mean_signed_mm": -1.2638460733376762
+   }
+  },
+  "orbit_y060": {
+   "view": "orbit_y060",
+   "thresholds": {
+    "pred": 0.5,
+    "ref": 0.5
+   },
+   "areas_px": {
+    "pred_hair": 200856,
+    "ref_hair": 202862
+   },
+   "masks": {
+    "hair_iou": {
+     "num": 192362,
+     "den": 211356,
+     "value": 0.9101326671587274
+    },
+    "hair_precision": {
+     "num": 192362,
+     "den": 200856,
+     "value": 0.9577109969331262
+    },
+    "hair_recall": {
+     "num": 192362,
+     "den": 202862,
+     "value": 0.9482406759274777
+    },
+    "hair_outside_target": {
+     "num": 8494,
+     "den": 200856,
+     "value": 0.04228900306687378
+    },
+    "coverage_ratio": {
+     "num": 200856,
+     "den": 202862,
+     "value": 0.9901115043724306
+    },
+    "soft_iou": {
+     "num": 192387.65734335128,
+     "den": 211476.67555974005,
+     "value": 0.9097346401636793
+    },
+    "skin_false_hair": {
+     "num": 4793,
+     "den": 150616,
+     "value": 0.031822648324215226
+    },
+    "fg_iou": {
+     "num": 347038,
+     "den": 357179,
+     "value": 0.9716080732629858
+    }
+   },
+   "threshold_sweep": [
+    {
+     "threshold": 0.1,
+     "hair_iou": 0.9022556041298484,
+     "coverage_ratio": 1.016262286677643
+    },
+    {
+     "threshold": 0.2,
+     "hair_iou": 0.905271481779558,
+     "coverage_ratio": 1.0072117991541047
+    },
+    {
+     "threshold": 0.3,
+     "hair_iou": 0.9071944068561119,
+     "coverage_ratio": 1.00092673837387
+    },
+    {
+     "threshold": 0.35,
+     "hair_iou": 0.90812243437653,
+     "coverage_ratio": 0.998062722441857
+    },
+    {
+     "threshold": 0.4,
+     "hair_iou": 0.9088234045864162,
+     "coverage_ratio": 0.9953810965089568
+    },
+    {
+     "threshold": 0.5,
+     "hair_iou": 0.9101326671587274,
+     "coverage_ratio": 0.9901115043724306
+    },
+    {
+     "threshold": 0.6,
+     "hair_iou": 0.9110409795221033,
+     "coverage_ratio": 0.9850193727755814
+    },
+    {
+     "threshold": 0.7,
+     "hair_iou": 0.9115271676795751,
+     "coverage_ratio": 0.9799272411787323
+    },
+    {
+     "threshold": 0.8,
+     "hair_iou": 0.9113252299072735,
+     "coverage_ratio": 0.9742534333684968
+    },
+    {
+     "threshold": 0.9,
+     "hair_iou": 0.9111153707919013,
+     "coverage_ratio": 0.9658782817876191
+    }
+   ],
+   "boundary": {
+    "tolerance_px": 2.0,
+    "precision": {
+     "num": 1117,
+     "den": 2832,
+     "value": 0.3944209039548023
+    },
+    "recall": {
+     "num": 1113,
+     "den": 2817,
+     "value": 0.3951011714589989
+    },
+    "f_score": 0.39476074464107525,
+    "f_by_tolerance_px": {
+     "1.0": 0.34554788458134184,
+     "2.0": 0.39476074464107525,
+     "4.0": 0.49505394670318387,
+     "8.0": 0.6115716026324085
+    }
+   },
+   "silhouette": {
+    "n_boundary_px": 2832,
+    "mean_px": 0.3185254421676223,
+    "median_px": 0.0,
+    "median_abs_px": 4.0,
+    "p95_abs_px": 23.0,
+    "max_abs_px": 42.93176527297759,
+    "min_px": -42.93176527297759,
+    "max_px": 24.698178070456937,
+    "mean_mm": 0.1210240149428744,
+    "median_mm": 0.0,
+    "median_abs_mm": 1.51980343069972,
+    "p95_abs_mm": 8.73886972652339,
+    "max_abs_mm": 16.31196103696661,
+    "min_mm": -16.31196103696661,
+    "max_mm": 9.38409394087826
+   },
+   "holes": {
+    "pred": {
+     "num": 199,
+     "den": 201055,
+     "value": 0.0009897789162169556
+    },
+    "ref": {
+     "num": 103,
+     "den": 202965,
+     "value": 0.0005074766585371862
+    }
+   },
+   "metric_spec_version": 2,
+   "color": {
+    "n_px": 182542,
+    "mean_de00": 40.659657796072544,
+    "median_de00": 40.58384285109769,
+    "p90_de00": 47.63047631654613,
+    "max_de00": 60.365320280382605
+   },
+   "image": {
+    "psnr_hair": 7.185662956052919,
+    "ssim_hair": 0.3743520331990211,
+    "gmsd_hair": 0.27940502209634555,
+    "psnr_boundary_band": 10.173294192457256,
+    "ssim_boundary_band": 0.24549095144428007,
+    "band_px": 4.0
+   },
+   "depth": {
+    "n_px": 192362,
+    "median_abs_mm": 2.7535557746887207,
+    "p95_abs_mm": 13.507351279258723,
+    "mean_signed_mm": -0.37299897734179704
+   }
+  },
+  "orbit_y090": {
+   "view": "orbit_y090",
+   "thresholds": {
+    "pred": 0.5,
+    "ref": 0.5
+   },
+   "areas_px": {
+    "pred_hair": 247957,
+    "ref_hair": 246710
+   },
+   "masks": {
+    "hair_iou": {
+     "num": 239172,
+     "den": 255495,
+     "value": 0.9361122526859625
+    },
+    "hair_precision": {
+     "num": 239172,
+     "den": 247957,
+     "value": 0.9645704698798582
+    },
+    "hair_recall": {
+     "num": 239172,
+     "den": 246710,
+     "value": 0.9694459081512707
+    },
+    "hair_outside_target": {
+     "num": 8785,
+     "den": 247957,
+     "value": 0.0354295301201418
+    },
+    "coverage_ratio": {
+     "num": 247957,
+     "den": 246710,
+     "value": 1.0050545174496373
+    },
+    "soft_iou": {
+     "num": 239267.1392399962,
+     "den": 255600.55307144672,
+     "value": 0.9360978932354465
+    },
+    "skin_false_hair": {
+     "num": 5267,
+     "den": 93085,
+     "value": 0.0565826932373637
+    },
+    "fg_iou": {
+     "num": 337035,
+     "den": 343313,
+     "value": 0.9817134801187255
+    }
+   },
+   "threshold_sweep": [
+    {
+     "threshold": 0.1,
+     "hair_iou": 0.9285066336240008,
+     "coverage_ratio": 1.0250374934133193
+    },
+    {
+     "threshold": 0.2,
+     "hair_iou": 0.9317680844458243,
+     "coverage_ratio": 1.0176644643508572
+    },
+    {
+     "threshold": 0.3,
+     "hair_iou": 0.9335529671990062,
+     "coverage_ratio": 1.0125613067974546
+    },
+    {
+     "threshold": 0.35,
+     "hair_iou": 0.9342619383720295,
+     "coverage_ratio": 1.0105630092010862
+    },
+    {
+     "threshold": 0.4,
+     "hair_iou": 0.9348205466563078,
+     "coverage_ratio": 1.0087673787037412
+    },
+    {
+     "threshold": 0.5,
+     "hair_iou": 0.9361122526859625,
+     "coverage_ratio": 1.0050545174496373
+    },
+    {
+     "threshold": 0.6,
+     "hair_iou": 0.9370307019952766,
+     "coverage_ratio": 1.001349762879494
+    },
+    {
+     "threshold": 0.7,
+     "hair_iou": 0.9377484537379631,
+     "coverage_ratio": 0.9975436747598395
+    },
+    {
+     "threshold": 0.8,
+     "hair_iou": 0.938695943548705,
+     "coverage_ratio": 0.993388999229865
+    },
+    {
+     "threshold": 0.9,
+     "hair_iou": 0.939887078075975,
+     "coverage_ratio": 0.9873089862591707
+    }
+   ],
+   "boundary": {
+    "tolerance_px": 2.0,
+    "precision": {
+     "num": 1171,
+     "den": 2638,
+     "value": 0.4438968915845337
+    },
+    "recall": {
+     "num": 1179,
+     "den": 2794,
+     "value": 0.42197566213314247
+    },
+    "f_score": 0.43265878781117323,
+    "f_by_tolerance_px": {
+     "1.0": 0.3957917348510742,
+     "2.0": 0.43265878781117323,
+     "4.0": 0.5185150693589179,
+     "8.0": 0.6435184746133836
+    }
+   },
+   "silhouette": {
+    "n_boundary_px": 2638,
+    "mean_px": 3.050917536375137,
+    "median_px": 0.0,
+    "median_abs_px": 3.4721359549995796,
+    "p95_abs_px": 31.0,
+    "max_abs_px": 42.941821107167776,
+    "min_px": -32.0,
+    "max_px": 42.941821107167776,
+    "mean_mm": 1.1591987346412176,
+    "median_mm": 0.0,
+    "median_abs_mm": 1.3192410340660523,
+    "p95_abs_mm": 11.77847658792283,
+    "max_abs_mm": 16.315781759791808,
+    "min_mm": -12.15842744559776,
+    "max_mm": 16.315781759791808
+   },
+   "holes": {
+    "pred": {
+     "num": 973,
+     "den": 248930,
+     "value": 0.003908729361667939
+    },
+    "ref": {
+     "num": 132,
+     "den": 246842,
+     "value": 0.0005347550254818871
+    }
+   },
+   "metric_spec_version": 2,
+   "color": {
+    "n_px": 230180,
+    "mean_de00": 40.55241301365983,
+    "median_de00": 40.50495908619777,
+    "p90_de00": 47.63047631654613,
+    "max_de00": 60.59108403816044
+   },
+   "image": {
+    "psnr_hair": 7.1947139437141425,
+    "ssim_hair": 0.39336650826662295,
+    "gmsd_hair": 0.2794588209178294,
+    "psnr_boundary_band": 9.815386373179948,
+    "ssim_boundary_band": 0.25273157160696547,
+    "band_px": 4.0
+   },
+   "depth": {
+    "n_px": 239172,
+    "median_abs_mm": 2.606630325317383,
+    "p95_abs_mm": 18.62609088420867,
+    "mean_signed_mm": -0.730295033979876
+   }
+  },
+  "orbit_y120": {
+   "view": "orbit_y120",
+   "thresholds": {
+    "pred": 0.5,
+    "ref": 0.5
+   },
+   "areas_px": {
+    "pred_hair": 310640,
+    "ref_hair": 304209
+   },
+   "masks": {
+    "hair_iou": {
+     "num": 299490,
+     "den": 315359,
+     "value": 0.9496795715359321
+    },
+    "hair_precision": {
+     "num": 299490,
+     "den": 310640,
+     "value": 0.9641063610610353
+    },
+    "hair_recall": {
+     "num": 299490,
+     "den": 304209,
+     "value": 0.984487638432788
+    },
+    "hair_outside_target": {
+     "num": 11150,
+     "den": 310640,
+     "value": 0.03589363893896472
+    },
+    "coverage_ratio": {
+     "num": 310640,
+     "den": 304209,
+     "value": 1.0211400714640264
+    },
+    "soft_iou": {
+     "num": 299699.88673546026,
+     "den": 315561.9933765484,
+     "value": 0.9497337861528828
+    },
+    "skin_false_hair": {
+     "num": 7227,
+     "den": 43074,
+     "value": 0.16778102799832845
+    },
+    "fg_iou": {
+     "num": 344456,
+     "den": 351206,
+     "value": 0.9807805105835322
+    }
+   },
+   "threshold_sweep": [
+    {
+     "threshold": 0.1,
+     "hair_iou": 0.9405309070443674,
+     "coverage_ratio": 1.040176326144197
+    },
+    {
+     "threshold": 0.2,
+     "hair_iou": 0.9441299872715558,
+     "coverage_ratio": 1.033447399649583
+    },
+    {
+     "threshold": 0.3,
+     "hair_iou": 0.9465448776379826,
+     "coverage_ratio": 1.0287170990996322
+    },
+    {
+     "threshold": 0.35,
+     "hair_iou": 0.9474751494821427,
+     "coverage_ratio": 1.0267546325059416
+    },
+    {
+     "threshold": 0.4,
+     "hair_iou": 0.9482740079578449,
+     "coverage_ratio": 1.024851335759297
+    },
+    {
+     "threshold": 0.5,
+     "hair_iou": 0.9496795715359321,
+     "coverage_ratio": 1.0211400714640264
+    },
+    {
+     "threshold": 0.6,
+     "hair_iou": 0.9506576961091213,
+     "coverage_ratio": 1.0176654865569394
+    },
+    {
+     "threshold": 0.7,
+     "hair_iou": 0.9517967896381574,
+     "coverage_ratio": 1.0141087213067332
+    },
+    {
+     "threshold": 0.8,
+     "hair_iou": 0.9527436833481848,
+     "coverage_ratio": 1.0098221946096269
+    },
+    {
+     "threshold": 0.9,
+     "hair_iou": 0.9538735215872304,
+     "coverage_ratio": 1.0038493272717113
+    }
+   ],
+   "boundary": {
+    "tolerance_px": 2.0,
+    "precision": {
+     "num": 1278,
+     "den": 2949,
+     "value": 0.4333672431332655
+    },
+    "recall": {
+     "num": 1323,
+     "den": 2656,
+     "value": 0.49811746987951805
+    },
+    "f_score": 0.46349186768724054,
+    "f_by_tolerance_px": {
+     "1.0": 0.42360815303927135,
+     "2.0": 0.46349186768724054,
+     "4.0": 0.5427907690771544,
+     "8.0": 0.6561743411621391
+    }
+   },
+   "silhouette": {
+    "n_boundary_px": 2949,
+    "mean_px": 6.08807968858054,
+    "median_px": 0.0,
+    "median_abs_px": 4.0,
+    "p95_abs_px": 31.698421021562382,
+    "max_abs_px": 46.09772228646444,
+    "min_px": -26.0,
+    "max_px": 46.09772228646444,
+    "mean_mm": 2.3131710992694967,
+    "median_mm": 0.0,
+    "median_abs_mm": 1.51980343069972,
+    "p95_abs_mm": 12.043842254083657,
+    "max_abs_mm": 17.5148691196029,
+    "min_mm": -9.87872229954818,
+    "max_mm": 17.5148691196029
+   },
+   "holes": {
+    "pred": {
+     "num": 238,
+     "den": 310878,
+     "value": 0.0007655736333867305
+    },
+    "ref": {
+     "num": 91,
+     "den": 304300,
+     "value": 0.0002990469930989155
+    }
+   },
+   "metric_spec_version": 2,
+   "color": {
+    "n_px": 290622,
+    "mean_de00": 40.50167849767814,
+    "median_de00": 40.58384285109769,
+    "p90_de00": 47.63047631654613,
+    "max_de00": 60.43302671357487
+   },
+   "image": {
+    "psnr_hair": 7.202203175277725,
+    "ssim_hair": 0.39213998318599547,
+    "gmsd_hair": 0.28465621796742097,
+    "psnr_boundary_band": 9.576917700968139,
+    "ssim_boundary_band": 0.2550071254574791,
+    "band_px": 4.0
+   },
+   "depth": {
+    "n_px": 299490,
+    "median_abs_mm": 3.5800039768218994,
+    "p95_abs_mm": 30.928200483322144,
+    "mean_signed_mm": 1.521430693945187
+   }
+  },
+  "orbit_y150": {
+   "view": "orbit_y150",
+   "thresholds": {
+    "pred": 0.5,
+    "ref": 0.5
+   },
+   "areas_px": {
+    "pred_hair": 365071,
+    "ref_hair": 365720
+   },
+   "masks": {
+    "hair_iou": {
+     "num": 357716,
+     "den": 373075,
+     "value": 0.958831334182135
+    },
+    "hair_precision": {
+     "num": 357716,
+     "den": 365071,
+     "value": 0.9798532340284493
+    },
+    "hair_recall": {
+     "num": 357716,
+     "den": 365720,
+     "value": 0.9781144044624303
+    },
+    "hair_outside_target": {
+     "num": 7355,
+     "den": 365071,
+     "value": 0.02014676597155074
+    },
+    "coverage_ratio": {
+     "num": 365071,
+     "den": 365720,
+     "value": 0.9982254183528383
+    },
+    "soft_iou": {
+     "num": 357803.6977472771,
+     "den": 373280.40496749384,
+     "value": 0.9585386561569861
+    },
+    "skin_false_hair": {
+     "num": 4018,
+     "den": 16342,
+     "value": 0.24586953861216498
+    },
+    "fg_iou": {
+     "num": 374168,
+     "den": 385399,
+     "value": 0.9708587723372402
+    }
+   },
+   "threshold_sweep": [
+    {
+     "threshold": 0.1,
+     "hair_iou": 0.9566958764942888,
+     "coverage_ratio": 1.0117767691129826
+    },
+    {
+     "threshold": 0.2,
+     "hair_iou": 0.9579922734597611,
+     "coverage_ratio": 1.006669036421306
+    },
+    {
+     "threshold": 0.3,
+     "hair_iou": 0.9584732171495777,
+     "coverage_ratio": 1.0034561959969375
+    },
+    {
+     "threshold": 0.35,
+     "hair_iou": 0.9586665882013065,
+     "coverage_ratio": 1.0021437165044296
+    },
+    {
+     "threshold": 0.4,
+     "hair_iou": 0.9587620862824041,
+     "coverage_ratio": 1.0007738160341244
+    },
+    {
+     "threshold": 0.5,
+     "hair_iou": 0.958831334182135,
+     "coverage_ratio": 0.9982254183528383
+    },
+    {
+     "threshold": 0.6,
+     "hair_iou": 0.9587764137653452,
+     "coverage_ratio": 0.9960270152028875
+    },
+    {
+     "threshold": 0.7,
+     "hair_iou": 0.9585209262343524,
+     "coverage_ratio": 0.9935442414962267
+    },
+    {
+     "threshold": 0.8,
+     "hair_iou": 0.9580869892675579,
+     "coverage_ratio": 0.9904790550147654
+    },
+    {
+     "threshold": 0.9,
+     "hair_iou": 0.9575675741233354,
+     "coverage_ratio": 0.9860275620693426
+    }
+   ],
+   "boundary": {
+    "tolerance_px": 2.0,
+    "precision": {
+     "num": 1007,
+     "den": 2541,
+     "value": 0.39630066902794175
+    },
+    "recall": {
+     "num": 1000,
+     "den": 2540,
+     "value": 0.3937007874015748
+    },
+    "f_score": 0.3949964501312079,
+    "f_by_tolerance_px": {
+     "1.0": 0.347372491682616,
+     "2.0": 0.3949964501312079,
+     "4.0": 0.4822991901552479,
+     "8.0": 0.6726881029953518
+    }
+   },
+   "silhouette": {
+    "n_boundary_px": 2541,
+    "mean_px": 1.451870867683229,
+    "median_px": 0.0,
+    "median_abs_px": 4.123105625617661,
+    "p95_abs_px": 23.0,
+    "max_abs_px": 45.69463863518345,
+    "min_px": -28.0,
+    "max_px": 45.69463863518345,
+    "mean_mm": 0.5516395814094878,
+    "median_mm": 0.0,
+    "median_abs_mm": 1.566577518737759,
+    "p95_abs_mm": 8.73886972652339,
+    "max_abs_mm": 17.36171714058395,
+    "min_mm": -10.63862401489804,
+    "max_mm": 17.36171714058395
+   },
+   "holes": {
+    "pred": {
+     "num": 680,
+     "den": 365751,
+     "value": 0.001859188354919057
+    },
+    "ref": {
+     "num": 111,
+     "den": 365831,
+     "value": 0.00030341879173716825
+    }
+   },
+   "metric_spec_version": 2,
+   "color": {
+    "n_px": 348743,
+    "mean_de00": 40.652299011701295,
+    "median_de00": 40.58384285109769,
+    "p90_de00": 48.01552871631145,
+    "max_de00": 62.63583362984945
+   },
+   "image": {
+    "psnr_hair": 7.174392096356385,
+    "ssim_hair": 0.38855307120179894,
+    "gmsd_hair": 0.2923525921370991,
+    "psnr_boundary_band": 10.485849898850944,
+    "ssim_boundary_band": 0.28472319564668785,
+    "band_px": 4.0
+   },
+   "depth": {
+    "n_px": 357716,
+    "median_abs_mm": 5.422055721282959,
+    "p95_abs_mm": 30.787944793701172,
+    "mean_signed_mm": 2.744265999996783
+   }
+  },
+  "orbit_y180": {
+   "view": "orbit_y180",
+   "thresholds": {
+    "pred": 0.5,
+    "ref": 0.5
+   },
+   "areas_px": {
+    "pred_hair": 397466,
+    "ref_hair": 408009
+   },
+   "masks": {
+    "hair_iou": {
+     "num": 393932,
+     "den": 411543,
+     "value": 0.9572073878063775
+    },
+    "hair_precision": {
+     "num": 393932,
+     "den": 397466,
+     "value": 0.9911086734462822
+    },
+    "hair_recall": {
+     "num": 393932,
+     "den": 408009,
+     "value": 0.9654983100862972
+    },
+    "hair_outside_target": {
+     "num": 3534,
+     "den": 397466,
+     "value": 0.008891326553717802
+    },
+    "coverage_ratio": {
+     "num": 397466,
+     "den": 408009,
+     "value": 0.9741598837280551
+    },
+    "soft_iou": {
+     "num": 394078.8682163232,
+     "den": 411997.3067098758,
+     "value": 0.9565083601234059
+    },
+    "skin_false_hair": {
+     "num": 1798,
+     "den": 12524,
+     "value": 0.14356435643564355
+    },
+    "fg_iou": {
+     "num": 406598,
+     "den": 422269,
+     "value": 0.9628885852383197
+    }
+   },
+   "threshold_sweep": [
+    {
+     "threshold": 0.1,
+     "hair_iou": 0.9584551269064915,
+     "coverage_ratio": 0.9902649206267509
+    },
+    {
+     "threshold": 0.2,
+     "hair_iou": 0.9585575210962298,
+     "coverage_ratio": 0.9841670159236684
+    },
+    {
+     "threshold": 0.3,
+     "hair_iou": 0.9583200015513347,
+     "coverage_ratio": 0.980105830998826
+    },
+    {
+     "threshold": 0.35,
+     "hair_iou": 0.9580486243005072,
+     "coverage_ratio": 0.9784637103593303
+    },
+    {
+     "threshold": 0.4,
+     "hair_iou": 0.9577015957769552,
+     "coverage_ratio": 0.9769710962258186
+    },
+    {
+     "threshold": 0.5,
+     "hair_iou": 0.9572073878063775,
+     "coverage_ratio": 0.9741598837280551
+    },
+    {
+     "threshold": 0.6,
+     "hair_iou": 0.9565315742619052,
+     "coverage_ratio": 0.9714785703256545
+    },
+    {
+     "threshold": 0.7,
+     "hair_iou": 0.955678157785174,
+     "coverage_ratio": 0.9686869652385119
+    },
+    {
+     "threshold": 0.8,
+     "hair_iou": 0.9545814596814487,
+     "coverage_ratio": 0.9655326230548836
+    },
+    {
+     "threshold": 0.9,
+     "hair_iou": 0.9526500594161842,
+     "coverage_ratio": 0.9613219316240573
+    }
+   ],
+   "boundary": {
+    "tolerance_px": 2.0,
+    "precision": {
+     "num": 767,
+     "den": 2640,
+     "value": 0.290530303030303
+    },
+    "recall": {
+     "num": 760,
+     "den": 2699,
+     "value": 0.28158577250833644
+    },
+    "f_score": 0.28598811784425643,
+    "f_by_tolerance_px": {
+     "1.0": 0.20994173854117795,
+     "2.0": 0.28598811784425643,
+     "4.0": 0.423323735517064,
+     "8.0": 0.6457362708530928
+    }
+   },
+   "silhouette": {
+    "n_boundary_px": 2640,
+    "mean_px": -3.1032588533832,
+    "median_px": -1.8284271247461903,
+    "median_abs_px": 5.0,
+    "p95_abs_px": 18.03023136964554,
+    "max_abs_px": 30.04834939252005,
+    "min_px": -30.04834939252005,
+    "max_px": 15.524174696260024,
+    "mean_mm": -1.1790858629302667,
+    "median_mm": -0.6947124542434213,
+    "median_abs_mm": 1.89975428837465,
+    "p95_abs_mm": 6.850601872974252,
+    "max_abs_mm": 11.416896123403955,
+    "min_mm": -11.416896123403955,
+    "max_mm": 5.898423490539443
+   },
+   "holes": {
+    "pred": {
+     "num": 52,
+     "den": 397518,
+     "value": 0.0001308116865148245
+    },
+    "ref": {
+     "num": 1131,
+     "den": 409140,
+     "value": 0.00276433494647309
+    }
+   },
+   "metric_spec_version": 2,
+   "color": {
+    "n_px": 384173,
+    "mean_de00": 40.60288490427232,
+    "median_de00": 40.58384285109769,
+    "p90_de00": 48.17089021610623,
+    "max_de00": 61.76530855171156
+   },
+   "image": {
+    "psnr_hair": 7.182080732331166,
+    "ssim_hair": 0.37812102935832137,
+    "gmsd_hair": 0.29396958790080174,
+    "psnr_boundary_band": 11.795955503757938,
+    "ssim_boundary_band": 0.23806109760234997,
+    "band_px": 4.0
+   },
+   "depth": {
+    "n_px": 393932,
+    "median_abs_mm": 6.0759782791137695,
+    "p95_abs_mm": 28.256702423095692,
+    "mean_signed_mm": 3.3331827059589854
+   }
+  },
+  "orbit_y210": {
+   "view": "orbit_y210",
+   "thresholds": {
+    "pred": 0.5,
+    "ref": 0.5
+   },
+   "areas_px": {
+    "pred_hair": 394086,
+    "ref_hair": 401544
+   },
+   "masks": {
+    "hair_iou": {
+     "num": 386451,
+     "den": 409179,
+     "value": 0.9444546274368919
+    },
+    "hair_precision": {
+     "num": 386451,
+     "den": 394086,
+     "value": 0.980626056241531
+    },
+    "hair_recall": {
+     "num": 386451,
+     "den": 401544,
+     "value": 0.9624125874125874
+    },
+    "hair_outside_target": {
+     "num": 7635,
+     "den": 394086,
+     "value": 0.019373943758468962
+    },
+    "coverage_ratio": {
+     "num": 394086,
+     "den": 401544,
+     "value": 0.9814266929651545
+    },
+    "soft_iou": {
+     "num": 386635.1793665788,
+     "den": 409442.7728104722,
+     "value": 0.9442960165413622
+    },
+    "skin_false_hair": {
+     "num": 1563,
+     "den": 15523,
+     "value": 0.10068929974875991
+    },
+    "fg_iou": {
+     "num": 402456,
+     "den": 423139,
+     "value": 0.9511200811080992
+    }
+   },
+   "threshold_sweep": [
+    {
+     "threshold": 0.1,
+     "hair_iou": 0.9402775427314266,
+     "coverage_ratio": 0.9986776044468352
+    },
+    {
+     "threshold": 0.2,
+     "hair_iou": 0.9419720005436788,
+     "coverage_ratio": 0.9925786464248003
+    },
+    {
+     "threshold": 0.3,
+     "hair_iou": 0.9432539866070451,
+     "coverage_ratio": 0.9881108919570458
+    },
+    {
+     "threshold": 0.35,
+     "hair_iou": 0.9435618494771447,
+     "coverage_ratio": 0.9861509573048035
+    },
+    {
+     "threshold": 0.4,
+     "hair_iou": 0.9438959835095808,
+     "coverage_ratio": 0.9845172633634172
+    },
+    {
+     "threshold": 0.5,
+     "hair_iou": 0.9444546274368919,
+     "coverage_ratio": 0.9814266929651545
+    },
+    {
+     "threshold": 0.6,
+     "hair_iou": 0.9448291900757659,
+     "coverage_ratio": 0.9784955073416612
+    },
+    {
+     "threshold": 0.7,
+     "hair_iou": 0.9452570139297626,
+     "coverage_ratio": 0.9753700715239176
+    },
+    {
+     "threshold": 0.8,
+     "hair_iou": 0.9452852668427194,
+     "coverage_ratio": 0.9720802701571932
+    },
+    {
+     "threshold": 0.9,
+     "hair_iou": 0.9443632156746911,
+     "coverage_ratio": 0.9671991114298807
+    }
+   ],
+   "boundary": {
+    "tolerance_px": 2.0,
+    "precision": {
+     "num": 975,
+     "den": 3052,
+     "value": 0.3194626474442988
+    },
+    "recall": {
+     "num": 959,
+     "den": 2704,
+     "value": 0.3546597633136095
+    },
+    "f_score": 0.3361423537388456,
+    "f_by_tolerance_px": {
+     "1.0": 0.3015983321751216,
+     "2.0": 0.3361423537388456,
+     "4.0": 0.4171088721628329,
+     "8.0": 0.577311752434665
+    }
+   },
+   "silhouette": {
+    "n_boundary_px": 3052,
+    "mean_px": -0.30438423312375606,
+    "median_px": 0.0,
+    "median_abs_px": 6.4031242374328485,
+    "p95_abs_px": 28.165220234069405,
+    "max_abs_px": 44.254833995939045,
+    "min_px": -44.254833995939045,
+    "max_px": 35.4682957019364,
+    "mean_mm": -0.11565105043809697,
+    "median_mm": 0.0,
+    "median_abs_mm": 2.432872545811743,
+    "p95_abs_mm": 10.701399584537963,
+    "max_abs_mm": 16.81466213301869,
+    "min_mm": -16.81466213301869,
+    "max_mm": 13.476209372218769
+   },
+   "holes": {
+    "pred": {
+     "num": 232,
+     "den": 394318,
+     "value": 0.0005883576199919862
+    },
+    "ref": {
+     "num": 587,
+     "den": 402131,
+     "value": 0.0014597233239914357
+    }
+   },
+   "metric_spec_version": 2,
+   "color": {
+    "n_px": 376550,
+    "mean_de00": 40.60844877399016,
+    "median_de00": 40.58384285109769,
+    "p90_de00": 48.17089021610623,
+    "max_de00": 61.7586452240145
+   },
+   "image": {
+    "psnr_hair": 7.179361288717237,
+    "ssim_hair": 0.3775817157416062,
+    "gmsd_hair": 0.2910272952359669,
+    "psnr_boundary_band": 10.232178549631074,
+    "ssim_boundary_band": 0.31834113460686875,
+    "band_px": 4.0
+   },
+   "depth": {
+    "n_px": 386451,
+    "median_abs_mm": 4.993617534637451,
+    "p95_abs_mm": 27.460455894470215,
+    "mean_signed_mm": 2.0961176687387417
+   }
+  },
+  "orbit_y240": {
+   "view": "orbit_y240",
+   "thresholds": {
+    "pred": 0.5,
+    "ref": 0.5
+   },
+   "areas_px": {
+    "pred_hair": 319076,
+    "ref_hair": 322816
+   },
+   "masks": {
+    "hair_iou": {
+     "num": 310656,
+     "den": 331236,
+     "value": 0.9378690722022969
+    },
+    "hair_precision": {
+     "num": 310656,
+     "den": 319076,
+     "value": 0.9736113026363625
+    },
+    "hair_recall": {
+     "num": 310656,
+     "den": 322816,
+     "value": 0.9623314829500397
+    },
+    "hair_outside_target": {
+     "num": 8420,
+     "den": 319076,
+     "value": 0.026388697363637505
+    },
+    "coverage_ratio": {
+     "num": 319076,
+     "den": 322816,
+     "value": 0.988414452815226
+    },
+    "soft_iou": {
+     "num": 310772.8865826209,
+     "den": 331548.0170000312,
+     "value": 0.9373389996254801
+    },
+    "skin_false_hair": {
+     "num": 2784,
+     "den": 37605,
+     "value": 0.07403270841643399
+    },
+    "fg_iou": {
+     "num": 353345,
+     "den": 366057,
+     "value": 0.9652731678399812
+    }
+   },
+   "threshold_sweep": [
+    {
+     "threshold": 0.1,
+     "hair_iou": 0.9352552606408417,
+     "coverage_ratio": 1.005659570777161
+    },
+    {
+     "threshold": 0.2,
+     "hair_iou": 0.9366922273823667,
+     "coverage_ratio": 0.999733594369548
+    },
+    {
+     "threshold": 0.3,
+     "hair_iou": 0.9373035566583954,
+     "coverage_ratio": 0.9952697511895321
+    },
+    {
+     "threshold": 0.35,
+     "hair_iou": 0.9374394055268181,
+     "coverage_ratio": 0.9933150773195877
+    },
+    {
+     "threshold": 0.4,
+     "hair_iou": 0.9376258212283768,
+     "coverage_ratio": 0.9916701774385408
+    },
+    {
+     "threshold": 0.5,
+     "hair_iou": 0.9378690722022969,
+     "coverage_ratio": 0.988414452815226
+    },
+    {
+     "threshold": 0.6,
+     "hair_iou": 0.937787063942501,
+     "coverage_ratio": 0.9852268784694687
+    },
+    {
+     "threshold": 0.7,
+     "hair_iou": 0.9377260089767585,
+     "coverage_ratio": 0.9819649583663759
+    },
+    {
+     "threshold": 0.8,
+     "hair_iou": 0.9373561074155299,
+     "coverage_ratio": 0.9785078806502776
+    },
+    {
+     "threshold": 0.9,
+     "hair_iou": 0.9362302105806922,
+     "coverage_ratio": 0.9738612708168121
+    }
+   ],
+   "boundary": {
+    "tolerance_px": 2.0,
+    "precision": {
+     "num": 1092,
+     "den": 2814,
+     "value": 0.3880597014925373
+    },
+    "recall": {
+     "num": 1077,
+     "den": 2716,
+     "value": 0.39653902798232693
+    },
+    "f_score": 0.39225354578882854,
+    "f_by_tolerance_px": {
+     "1.0": 0.3575076339704183,
+     "2.0": 0.39225354578882854,
+     "4.0": 0.45826366023375903,
+     "8.0": 0.585924438381456
+    }
+   },
+   "silhouette": {
+    "n_boundary_px": 2814,
+    "mean_px": 0.18071626456976533,
+    "median_px": 0.0,
+    "median_abs_px": 5.385164807134504,
+    "p95_abs_px": 24.181952441331898,
+    "max_abs_px": 33.0,
+    "min_px": -33.0,
+    "max_px": 29.410882339705484,
+    "mean_mm": 0.0686632997190919,
+    "median_mm": 0.0,
+    "median_abs_mm": 2.0460979871916036,
+    "p95_abs_mm": 9.187953570338422,
+    "max_abs_mm": 12.538378303272689,
+    "min_mm": -12.538378303272689,
+    "max_mm": 11.17468996994755
+   },
+   "holes": {
+    "pred": {
+     "num": 959,
+     "den": 320035,
+     "value": 0.002996547252644242
+    },
+    "ref": {
+     "num": 310,
+     "den": 323126,
+     "value": 0.0009593780754256853
+    }
+   },
+   "metric_spec_version": 2,
+   "color": {
+    "n_px": 300892,
+    "mean_de00": 40.53331310524149,
+    "median_de00": 40.58384285109769,
+    "p90_de00": 48.17089021610623,
+    "max_de00": 61.580976318624224
+   },
+   "image": {
+    "psnr_hair": 7.198722779082348,
+    "ssim_hair": 0.3660052073057359,
+    "gmsd_hair": 0.2907330017483774,
+    "psnr_boundary_band": 10.061856217666662,
+    "ssim_boundary_band": 0.3159831389399766,
+    "band_px": 4.0
+   },
+   "depth": {
+    "n_px": 310656,
+    "median_abs_mm": 3.705054521560669,
+    "p95_abs_mm": 17.420485615730286,
+    "mean_signed_mm": 0.9982437444110196
+   }
+  },
+  "orbit_y270": {
+   "view": "orbit_y270",
+   "thresholds": {
+    "pred": 0.5,
+    "ref": 0.5
+   },
+   "areas_px": {
+    "pred_hair": 233774,
+    "ref_hair": 237677
+   },
+   "masks": {
+    "hair_iou": {
+     "num": 228922,
+     "den": 242529,
+     "value": 0.9438953692135785
+    },
+    "hair_precision": {
+     "num": 228922,
+     "den": 233774,
+     "value": 0.9792449117523763
+    },
+    "hair_recall": {
+     "num": 228922,
+     "den": 237677,
+     "value": 0.9631642943995422
+    },
+    "hair_outside_target": {
+     "num": 4852,
+     "den": 233774,
+     "value": 0.020755088247623774
+    },
+    "coverage_ratio": {
+     "num": 233774,
+     "den": 237677,
+     "value": 0.9835785540881111
+    },
+    "soft_iou": {
+     "num": 229020.68887856975,
+     "den": 242796.35330977524,
+     "value": 0.9432624739069717
+    },
+    "skin_false_hair": {
+     "num": 3319,
+     "den": 108094,
+     "value": 0.03070475697078469
+    },
+    "fg_iou": {
+     "num": 343198,
+     "den": 347304,
+     "value": 0.9881775044341556
+    }
+   },
+   "threshold_sweep": [
+    {
+     "threshold": 0.1,
+     "hair_iou": 0.9424226829387835,
+     "coverage_ratio": 1.0009298333452543
+    },
+    {
+     "threshold": 0.2,
+     "hair_iou": 0.9435951048521001,
+     "coverage_ratio": 0.9946061251193847
+    },
+    {
+     "threshold": 0.3,
+     "hair_iou": 0.9440834761452696,
+     "coverage_ratio": 0.9902977570400165
+    },
+    {
+     "threshold": 0.35,
+     "hair_iou": 0.9441283788508924,
+     "coverage_ratio": 0.9884296755681029
+    },
+    {
+     "threshold": 0.4,
+     "hair_iou": 0.9441505239104926,
+     "coverage_ratio": 0.9867509266778022
+    },
+    {
+     "threshold": 0.5,
+     "hair_iou": 0.9438953692135785,
+     "coverage_ratio": 0.9835785540881111
+    },
+    {
+     "threshold": 0.6,
+     "hair_iou": 0.943558809078485,
+     "coverage_ratio": 0.9805366106101979
+    },
+    {
+     "threshold": 0.7,
+     "hair_iou": 0.942863876358735,
+     "coverage_ratio": 0.9770655132806287
+    },
+    {
+     "threshold": 0.8,
+     "hair_iou": 0.9420860613138202,
+     "coverage_ratio": 0.9731526399272963
+    },
+    {
+     "threshold": 0.9,
+     "hair_iou": 0.9409480344362618,
+     "coverage_ratio": 0.968288896275197
+    }
+   ],
+   "boundary": {
+    "tolerance_px": 2.0,
+    "precision": {
+     "num": 1141,
+     "den": 2373,
+     "value": 0.4808259587020649
+    },
+    "recall": {
+     "num": 1141,
+     "den": 2416,
+     "value": 0.4722682119205298
+    },
+    "f_score": 0.47650866569221134,
+    "f_by_tolerance_px": {
+     "1.0": 0.4362127017624388,
+     "2.0": 0.47650866569221134,
+     "4.0": 0.5587805387346001,
+     "8.0": 0.7001399831581789
+    }
+   },
+   "silhouette": {
+    "n_boundary_px": 2373,
+    "mean_px": -1.8935580262265006,
+    "median_px": 0.0,
+    "median_abs_px": 2.23606797749979,
+    "p95_abs_px": 19.0,
+    "max_abs_px": 27.319604517012593,
+    "min_px": -27.319604517012593,
+    "max_px": 20.0,
+    "mean_mm": -0.7194589961220065,
+    "median_mm": 0.0,
+    "median_abs_mm": 0.8495959458704911,
+    "p95_abs_mm": 7.219066295823669,
+    "max_abs_mm": 10.380107167578826,
+    "min_mm": -10.380107167578826,
+    "max_mm": 7.5990171534985995
+   },
+   "holes": {
+    "pred": {
+     "num": 205,
+     "den": 233979,
+     "value": 0.0008761470046457161
+    },
+    "ref": {
+     "num": 176,
+     "den": 237853,
+     "value": 0.0007399528280072145
+    }
+   },
+   "metric_spec_version": 2,
+   "color": {
+    "n_px": 220186,
+    "mean_de00": 40.745378829575984,
+    "median_de00": 40.58384285109769,
+    "p90_de00": 48.17089021610623,
+    "max_de00": 61.580976318624224
+   },
+   "image": {
+    "psnr_hair": 7.167942465388377,
+    "ssim_hair": 0.3672157193939923,
+    "gmsd_hair": 0.2837125806492901,
+    "psnr_boundary_band": 10.117524590137798,
+    "ssim_boundary_band": 0.26570683011286783,
+    "band_px": 4.0
+   },
+   "depth": {
+    "n_px": 228922,
+    "median_abs_mm": 3.1664371490478516,
+    "p95_abs_mm": 15.994998812675467,
+    "mean_signed_mm": -0.42642535912624074
+   }
+  },
+  "orbit_y300": {
+   "view": "orbit_y300",
+   "thresholds": {
+    "pred": 0.5,
+    "ref": 0.5
+   },
+   "areas_px": {
+    "pred_hair": 180168,
+    "ref_hair": 182552
+   },
+   "masks": {
+    "hair_iou": {
+     "num": 176177,
+     "den": 186543,
+     "value": 0.9444310427086516
+    },
+    "hair_precision": {
+     "num": 176177,
+     "den": 180168,
+     "value": 0.9778484525553928
+    },
+    "hair_recall": {
+     "num": 176177,
+     "den": 182552,
+     "value": 0.9650784434024278
+    },
+    "hair_outside_target": {
+     "num": 3991,
+     "den": 180168,
+     "value": 0.022151547444607254
+    },
+    "coverage_ratio": {
+     "num": 180168,
+     "den": 182552,
+     "value": 0.9869407073053158
+    },
+    "soft_iou": {
+     "num": 176537.89788008947,
+     "den": 186955.44929396082,
+     "value": 0.9442778937270171
+    },
+    "skin_false_hair": {
+     "num": 2024,
+     "den": 168047,
+     "value": 0.012044249525430385
+    },
+    "fg_iou": {
+     "num": 346580,
+     "den": 352566,
+     "value": 0.9830216186472888
+    }
+   },
+   "threshold_sweep": [
+    {
+     "threshold": 0.1,
+     "hair_iou": 0.9381581164181619,
+     "coverage_ratio": 1.016554187300057
+    },
+    {
+     "threshold": 0.2,
+     "hair_iou": 0.9415295215473363,
+     "coverage_ratio": 1.005938034094395
+    },
+    {
+     "threshold": 0.3,
+     "hair_iou": 0.9437172705140294,
+     "coverage_ratio": 0.998668872430869
+    },
+    {
+     "threshold": 0.35,
+     "hair_iou": 0.9442620675666298,
+     "coverage_ratio": 0.9952671019764232
+    },
+    {
+     "threshold": 0.4,
+     "hair_iou": 0.9445614747962959,
+     "coverage_ratio": 0.9923254743853807
+    },
+    {
+     "threshold": 0.5,
+     "hair_iou": 0.9444310427086516,
+     "coverage_ratio": 0.9869407073053158
+    },
+    {
+     "threshold": 0.6,
+     "hair_iou": 0.9437511750960221,
+     "coverage_ratio": 0.982114685130812
+    },
+    {
+     "threshold": 0.7,
+     "hair_iou": 0.9427699495139779,
+     "coverage_ratio": 0.9772722292826154
+    },
+    {
+     "threshold": 0.8,
+     "hair_iou": 0.9411364960196751,
+     "coverage_ratio": 0.971547832946229
+    },
+    {
+     "threshold": 0.9,
+     "hair_iou": 0.9387065376088249,
+     "coverage_ratio": 0.9639609535913055
+    }
+   ],
+   "boundary": {
+    "tolerance_px": 2.0,
+    "precision": {
+     "num": 1344,
+     "den": 2459,
+     "value": 0.546563643757625
+    },
+    "recall": {
+     "num": 1330,
+     "den": 2626,
+     "value": 0.5064737242955065
+    },
+    "f_score": 0.5257555574314239,
+    "f_by_tolerance_px": {
+     "1.0": 0.4619532775676298,
+     "2.0": 0.5257555574314239,
+     "4.0": 0.6251908941908901,
+     "8.0": 0.7724418483028478
+    }
+   },
+   "silhouette": {
+    "n_boundary_px": 2459,
+    "mean_px": -0.8873519149936105,
+    "median_px": 0.0,
+    "median_abs_px": 1.4142135623730951,
+    "p95_abs_px": 13.0,
+    "max_abs_px": 21.360679774997898,
+    "min_px": -21.360679774997898,
+    "max_px": 18.439088914585774,
+    "mean_mm": -0.3371501211613139,
+    "median_mm": 0.0,
+    "median_abs_mm": 0.5373316559591755,
+    "p95_abs_mm": 4.93936114977409,
+    "max_abs_mm": 8.116008601029982,
+    "min_mm": -8.116008601029982,
+    "max_mm": 7.005947647841158
+   },
+   "holes": {
+    "pred": {
+     "num": 1,
+     "den": 180169,
+     "value": 5.55034439886995e-06
+    },
+    "ref": {
+     "num": 150,
+     "den": 182702,
+     "value": 0.0008210090748869744
+    }
+   },
+   "metric_spec_version": 2,
+   "color": {
+    "n_px": 166834,
+    "mean_de00": 40.687135109884224,
+    "median_de00": 40.58384285109769,
+    "p90_de00": 48.17089021610623,
+    "max_de00": 61.580976318624224
+   },
+   "image": {
+    "psnr_hair": 7.183285555590512,
+    "ssim_hair": 0.3547714302307877,
+    "gmsd_hair": 0.2866894967834,
+    "psnr_boundary_band": 10.300953058425007,
+    "ssim_boundary_band": 0.16914860072063764,
+    "band_px": 4.0
+   },
+   "depth": {
+    "n_px": 176177,
+    "median_abs_mm": 3.9235353469848633,
+    "p95_abs_mm": 14.28112983703613,
+    "mean_signed_mm": -0.8351380606202192
+   }
+  },
+  "orbit_y330": {
+   "view": "orbit_y330",
+   "thresholds": {
+    "pred": 0.5,
+    "ref": 0.5
+   },
+   "areas_px": {
+    "pred_hair": 149363,
+    "ref_hair": 154756
+   },
+   "masks": {
+    "hair_iou": {
+     "num": 146497,
+     "den": 157622,
+     "value": 0.9294197510499803
+    },
+    "hair_precision": {
+     "num": 146497,
+     "den": 149363,
+     "value": 0.9808118476463381
+    },
+    "hair_recall": {
+     "num": 146497,
+     "den": 154756,
+     "value": 0.9466321176561814
+    },
+    "hair_outside_target": {
+     "num": 2866,
+     "den": 149363,
+     "value": 0.019188152353661884
+    },
+    "coverage_ratio": {
+     "num": 149363,
+     "den": 154756,
+     "value": 0.9651515934761818
+    },
+    "soft_iou": {
+     "num": 146864.9253662941,
+     "den": 158199.98962883046,
+     "value": 0.9283497787254554
+    },
+    "skin_false_hair": {
+     "num": 616,
+     "den": 193881,
+     "value": 0.0031772066370608777
+    },
+    "fg_iou": {
+     "num": 340990,
+     "den": 350887,
+     "value": 0.9717943383482431
+    }
+   },
+   "threshold_sweep": [
+    {
+     "threshold": 0.1,
+     "hair_iou": 0.9173304562268804,
+     "coverage_ratio": 1.0095569800201607
+    },
+    {
+     "threshold": 0.2,
+     "hair_iou": 0.9237316671655194,
+     "coverage_ratio": 0.9934929825014862
+    },
+    {
+     "threshold": 0.3,
+     "hair_iou": 0.9270056028742997,
+     "coverage_ratio": 0.9823916358654915
+    },
+    {
+     "threshold": 0.35,
+     "hair_iou": 0.9277921947040891,
+     "coverage_ratio": 0.9777197653079687
+    },
+    {
+     "threshold": 0.4,
+     "hair_iou": 0.9286138338722716,
+     "coverage_ratio": 0.9732288247305436
+    },
+    {
+     "threshold": 0.5,
+     "hair_iou": 0.9294197510499803,
+     "coverage_ratio": 0.9651515934761818
+    },
+    {
+     "threshold": 0.6,
+     "hair_iou": 0.9289829699188286,
+     "coverage_ratio": 0.9578885471322598
+    },
+    {
+     "threshold": 0.7,
+     "hair_iou": 0.927960038836936,
+     "coverage_ratio": 0.9503347204631808
+    },
+    {
+     "threshold": 0.8,
+     "hair_iou": 0.9252851844972362,
+     "coverage_ratio": 0.9423414924138644
+    },
+    {
+     "threshold": 0.9,
+     "hair_iou": 0.9198311965262969,
+     "coverage_ratio": 0.9313435343379255
+    }
+   ],
+   "boundary": {
+    "tolerance_px": 2.0,
+    "precision": {
+     "num": 1793,
+     "den": 2993,
+     "value": 0.5990644837955229
+    },
+    "recall": {
+     "num": 1816,
+     "den": 3435,
+     "value": 0.5286754002911208
+    },
+    "f_score": 0.5616732373126905,
+    "f_by_tolerance_px": {
+     "1.0": 0.463617950737151,
+     "2.0": 0.5616732373126905,
+     "4.0": 0.6951901329177055,
+     "8.0": 0.8184893254090299
+    }
+   },
+   "silhouette": {
+    "n_boundary_px": 2993,
+    "mean_px": -1.0442297871883313,
+    "median_px": 0.0,
+    "median_abs_px": 1.2360679774997898,
+    "p95_abs_px": 13.919641248391116,
+    "max_abs_px": 24.96150997149434,
+    "min_px": -24.96150997149434,
+    "max_px": 17.26267650163207,
+    "mean_mm": -0.3967560032519161,
+    "median_mm": 0.0,
+    "median_abs_mm": 0.4696450881955613,
+    "p95_abs_mm": 5.288779630853538,
+    "max_abs_mm": 9.484147122530594,
+    "min_mm": -9.484147122530594,
+    "max_mm": 6.558968742559965
+   },
+   "holes": {
+    "pred": {
+     "num": 300,
+     "den": 149663,
+     "value": 0.002004503451086775
+    },
+    "ref": {
+     "num": 444,
+     "den": 155200,
+     "value": 0.0028608247422680414
+    }
+   },
+   "metric_spec_version": 2,
+   "color": {
+    "n_px": 135510,
+    "mean_de00": 40.461073664923425,
+    "median_de00": 40.50495908619777,
+    "p90_de00": 47.63047631654613,
+    "max_de00": 60.365320280382605
+   },
+   "image": {
+    "psnr_hair": 7.236026380409469,
+    "ssim_hair": 0.3403567437675673,
+    "gmsd_hair": 0.2853409182919015,
+    "psnr_boundary_band": 11.28734390140327,
+    "ssim_boundary_band": 0.040373048872209556,
+    "band_px": 4.0
+   },
+   "depth": {
+    "n_px": 146497,
+    "median_abs_mm": 4.930555820465088,
+    "p95_abs_mm": 18.737685680389383,
+    "mean_signed_mm": -1.2502509645192932
+   }
+  },
+  "orbit_y000_p+40": {
+   "view": "orbit_y000_p+40",
+   "thresholds": {
+    "pred": 0.5,
+    "ref": 0.5
+   },
+   "areas_px": {
+    "pred_hair": 166255,
+    "ref_hair": 172770
+   },
+   "masks": {
+    "hair_iou": {
+     "num": 164764,
+     "den": 174261,
+     "value": 0.9455012882974388
+    },
+    "hair_precision": {
+     "num": 164764,
+     "den": 166255,
+     "value": 0.9910318486662055
+    },
+    "hair_recall": {
+     "num": 164764,
+     "den": 172770,
+     "value": 0.9536609365051802
+    },
+    "hair_outside_target": {
+     "num": 1491,
+     "den": 166255,
+     "value": 0.008968151333794472
+    },
+    "coverage_ratio": {
+     "num": 166255,
+     "den": 172770,
+     "value": 0.9622909069861666
+    },
+    "soft_iou": {
+     "num": 164809.37949816464,
+     "den": 174704.63827440562,
+     "value": 0.9433600683188579
+    },
+    "skin_false_hair": {
+     "num": 914,
+     "den": 287330,
+     "value": 0.003181011380642467
+    },
+    "fg_iou": {
+     "num": 455238,
+     "den": 460677,
+     "value": 0.988193463098874
+    }
+   },
+   "threshold_sweep": [
+    {
+     "threshold": 0.1,
+     "hair_iou": 0.9467785215942152,
+     "coverage_ratio": 0.9946113329860509
+    },
+    {
+     "threshold": 0.2,
+     "hair_iou": 0.9491048811726199,
+     "coverage_ratio": 0.9818776407941193
+    },
+    {
+     "threshold": 0.3,
+     "hair_iou": 0.94926753430843,
+     "coverage_ratio": 0.9739422353417839
+    },
+    {
+     "threshold": 0.35,
+     "hair_iou": 0.9484753794382254,
+     "coverage_ratio": 0.9706025351623546
+    },
+    {
+     "threshold": 0.4,
+     "hair_iou": 0.9476292510770923,
+     "coverage_ratio": 0.967627481622967
+    },
+    {
+     "threshold": 0.5,
+     "hair_iou": 0.9455012882974388,
+     "coverage_ratio": 0.9622909069861666
+    },
+    {
+     "threshold": 0.6,
+     "hair_iou": 0.9432569097282077,
+     "coverage_ratio": 0.9574289517856109
+    },
+    {
+     "threshold": 0.7,
+     "hair_iou": 0.9407964377761414,
+     "coverage_ratio": 0.9526364530879203
+    },
+    {
+     "threshold": 0.8,
+     "hair_iou": 0.9376641780727223,
+     "coverage_ratio": 0.9468831394339295
+    },
+    {
+     "threshold": 0.9,
+     "hair_iou": 0.9329921296189443,
+     "coverage_ratio": 0.9390114024425537
+    }
+   ],
+   "boundary": {
+    "tolerance_px": 2.0,
+    "precision": {
+     "num": 1407,
+     "den": 2516,
+     "value": 0.559220985691574
+    },
+    "recall": {
+     "num": 1390,
+     "den": 2432,
+     "value": 0.571546052631579
+    },
+    "f_score": 0.5653163491478038,
+    "f_by_tolerance_px": {
+     "1.0": 0.45313766612913003,
+     "2.0": 0.5653163491478038,
+     "4.0": 0.7195902305021558,
+     "8.0": 0.8641885797622567
+    }
+   },
+   "silhouette": {
+    "n_boundary_px": 2516,
+    "mean_px": -1.7602355792333024,
+    "median_px": 0.0,
+    "median_abs_px": 1.8284271247461903,
+    "p95_abs_px": 13.866068747318506,
+    "max_abs_px": 27.178005607210743,
+    "min_px": -27.178005607210743,
+    "max_px": 15.0,
+    "mean_mm": -0.6688030180396202,
+    "median_mm": 0.0,
+    "median_abs_mm": 0.694712454243421,
+    "p95_abs_mm": 5.268424713123207,
+    "max_abs_mm": 10.326306540353775,
+    "min_mm": -10.326306540353775,
+    "max_mm": 5.699262865123948
+   },
+   "holes": {
+    "pred": {
+     "num": 292,
+     "den": 166547,
+     "value": 0.0017532588398470102
+    },
+    "ref": {
+     "num": 331,
+     "den": 173101,
+     "value": 0.0019121784391771279
+    }
+   },
+   "metric_spec_version": 2,
+   "color": {
+    "n_px": 155436,
+    "mean_de00": 40.46195675045308,
+    "median_de00": 40.474297346806964,
+    "p90_de00": 46.56022499924429,
+    "max_de00": 60.63380322827263
+   },
+   "image": {
+    "psnr_hair": 7.223917389077718,
+    "ssim_hair": 0.4265471809410444,
+    "gmsd_hair": 0.26963642530247506,
+    "psnr_boundary_band": 11.005503639137576,
+    "ssim_boundary_band": 0.11118212681778548,
+    "band_px": 4.0
+   },
+   "depth": {
+    "n_px": 164764,
+    "median_abs_mm": 5.202591419219971,
+    "p95_abs_mm": 22.635108232498172,
+    "mean_signed_mm": -2.8183863675011755
+   }
+  },
+  "orbit_y180_p+40": {
+   "view": "orbit_y180_p+40",
+   "thresholds": {
+    "pred": 0.5,
+    "ref": 0.5
+   },
+   "areas_px": {
+    "pred_hair": 353963,
+    "ref_hair": 351417
+   },
+   "masks": {
+    "hair_iou": {
+     "num": 346266,
+     "den": 359114,
+     "value": 0.9642230600867691
+    },
+    "hair_precision": {
+     "num": 346266,
+     "den": 353963,
+     "value": 0.9782547893423889
+    },
+    "hair_recall": {
+     "num": 346266,
+     "den": 351417,
+     "value": 0.9853422002919608
+    },
+    "hair_outside_target": {
+     "num": 7697,
+     "den": 353963,
+     "value": 0.021745210657611105
+    },
+    "coverage_ratio": {
+     "num": 353963,
+     "den": 351417,
+     "value": 1.007244954000518
+    },
+    "soft_iou": {
+     "num": 346277.3568598218,
+     "den": 359406.05427310895,
+     "value": 0.9634711289440028
+    },
+    "skin_false_hair": {
+     "num": 268,
+     "den": 2544,
+     "value": 0.10534591194968554
+    },
+    "fg_iou": {
+     "num": 349177,
+     "den": 361390,
+     "value": 0.966205484379756
+    }
+   },
+   "threshold_sweep": [
+    {
+     "threshold": 0.1,
+     "hair_iou": 0.9606684379112557,
+     "coverage_ratio": 1.0222641477219372
+    },
+    {
+     "threshold": 0.2,
+     "hair_iou": 0.9624580844706945,
+     "coverage_ratio": 1.0167720969674205
+    },
+    {
+     "threshold": 0.3,
+     "hair_iou": 0.9633218991796272,
+     "coverage_ratio": 1.0130841706576517
+    },
+    {
+     "threshold": 0.35,
+     "hair_iou": 0.9636882372224044,
+     "coverage_ratio": 1.0114593204085176
+    },
+    {
+     "threshold": 0.4,
+     "hair_iou": 0.9639453020731382,
+     "coverage_ratio": 1.0099454494233346
+    },
+    {
+     "threshold": 0.5,
+     "hair_iou": 0.9642230600867691,
+     "coverage_ratio": 1.007244954000518
+    },
+    {
+     "threshold": 0.6,
+     "hair_iou": 0.9643897882070802,
+     "coverage_ratio": 1.0045700691770745
+    },
+    {
+     "threshold": 0.7,
+     "hair_iou": 0.964548711661924,
+     "coverage_ratio": 1.0018923387314786
+    },
+    {
+     "threshold": 0.8,
+     "hair_iou": 0.9643997651072397,
+     "coverage_ratio": 0.9990182603573532
+    },
+    {
+     "threshold": 0.9,
+     "hair_iou": 0.963873747191861,
+     "coverage_ratio": 0.9950628455652402
+    }
+   ],
+   "boundary": {
+    "tolerance_px": 2.0,
+    "precision": {
+     "num": 841,
+     "den": 2274,
+     "value": 0.3698328935795954
+    },
+    "recall": {
+     "num": 843,
+     "den": 2251,
+     "value": 0.37450022212350065
+    },
+    "f_score": 0.3721519246481628,
+    "f_by_tolerance_px": {
+     "1.0": 0.304085508811929,
+     "2.0": 0.3721519246481628,
+     "4.0": 0.5131465440117802,
+     "8.0": 0.754036606022796
+    }
+   },
+   "silhouette": {
+    "n_boundary_px": 2274,
+    "mean_px": 1.830185851919446,
+    "median_px": 0.0,
+    "median_abs_px": 4.0,
+    "p95_abs_px": 17.090728824781984,
+    "max_abs_px": 33.015148038438355,
+    "min_px": -12.416407864998739,
+    "max_px": 33.015148038438355,
+    "mean_mm": 0.6953806841413159,
+    "median_mm": 0.0,
+    "median_abs_mm": 1.51980343069972,
+    "p95_abs_mm": 6.493637075265562,
+    "max_abs_mm": 12.544133813469434,
+    "min_mm": -4.717624817548017,
+    "max_mm": 12.544133813469434
+   },
+   "holes": {
+    "pred": {
+     "num": 129,
+     "den": 354092,
+     "value": 0.0003643120996803091
+    },
+    "ref": {
+     "num": 57,
+     "den": 351474,
+     "value": 0.00016217415797470082
+    }
+   },
+   "metric_spec_version": 2,
+   "color": {
+    "n_px": 337796,
+    "mean_de00": 39.960280465023516,
+    "median_de00": 40.074905555520665,
+    "p90_de00": 47.17068853794069,
+    "max_de00": 61.3247580565371
+   },
+   "image": {
+    "psnr_hair": 7.284144038523001,
+    "ssim_hair": 0.3954123195335008,
+    "gmsd_hair": 0.29154777969338935,
+    "psnr_boundary_band": 10.526350547902117,
+    "ssim_boundary_band": 0.25909965897073267,
+    "band_px": 4.0
+   },
+   "depth": {
+    "n_px": 346266,
+    "median_abs_mm": 5.957365036010742,
+    "p95_abs_mm": 28.688937425613403,
+    "mean_signed_mm": 4.242351695929708
+   }
+  }
+ },
+ "summary": {
+  "fit": {
+   "views": [
+    "03-01-front-head",
+    "03-02-45-degree-head",
+    "03-03-profile-head",
+    "03-05-back-head"
+   ],
+   "hair_iou": {
+    "n_views": 4,
+    "n_views_without_denominator": 0,
+    "num": 727547,
+    "den": 776011,
+    "pooled": 0.9375472770360214,
+    "mean_of_views": 0.9297370359313747,
+    "worst_view": "03-01-front-head",
+    "worst": 0.9049884501154989
+   },
+   "hair_precision": {
+    "n_views": 4,
+    "n_views_without_denominator": 0,
+    "num": 727547,
+    "den": 739863,
+    "pooled": 0.9833536749371168,
+    "mean_of_views": 0.9803420998402173,
+    "worst_view": "03-01-front-head",
+    "worst": 0.9712826869724337
+   },
+   "hair_recall": {
+    "n_views": 4,
+    "n_views_without_denominator": 0,
+    "num": 727547,
+    "den": 763695,
+    "pooled": 0.9526669678340175,
+    "mean_of_views": 0.9471605505880196,
+    "worst_view": "03-01-front-head",
+    "worst": 0.9298691757791528
+   },
+   "fg_iou": {
+    "n_views": 4,
+    "n_views_without_denominator": 0,
+    "num": 1346669,
+    "den": 1386313,
+    "pooled": 0.9714032833854981,
+    "mean_of_views": 0.9712428161465274,
+    "worst_view": "03-01-front-head",
+    "worst": 0.9675017401426039
+   },
+   "soft_iou": {
+    "n_views": 4,
+    "n_views_without_denominator": 0,
+    "num": 728873.0846355143,
+    "den": 778066.7302542184,
+    "pooled": 0.9367745159818991,
+    "mean_of_views": 0.9289799034952329,
+    "worst_view": "03-01-front-head",
+    "worst": 0.9047926532646208
+   },
+   "hair_outside_target": {
+    "n_views": 4,
+    "n_views_without_denominator": 0,
+    "num": 12316,
+    "den": 739863,
+    "pooled": 0.016646325062883265,
+    "mean_of_views": 0.019657900159782735,
+    "worst_view": "03-01-front-head",
+    "worst": 0.02871731302756626
+   },
+   "skin_false_hair": {
+    "n_views": 4,
+    "n_views_without_denominator": 0,
+    "num": 4451,
+    "den": 614753,
+    "pooled": 0.007240306269347201,
+    "mean_of_views": 0.006914616601521643,
+    "worst_view": "03-03-profile-head",
+    "worst": 0.012788395347351838
+   },
+   "coverage_ratio": {
+    "n_views": 4,
+    "mean_of_views": 0.966103715364863,
+    "worst_view": "03-01-front-head",
+    "worst": 0.9573620411969145
+   },
+   "boundary.f_score": {
+    "n_views": 4,
+    "mean_of_views": 0.45446066358358056,
+    "worst_view": "03-03-profile-head",
+    "worst": 0.3785176182673013
+   },
+   "silhouette.median_abs_px": {
+    "n_views": 4,
+    "mean_of_views": 2.372975198209166,
+    "worst_view": "03-03-profile-head",
+    "worst": 3.605551275463989
+   },
+   "silhouette.p95_abs_px": {
+    "n_views": 4,
+    "mean_of_views": 14.105604483355638,
+    "worst_view": "03-05-back-head",
+    "worst": 15.0
+   },
+   "silhouette.median_abs_mm": {
+    "n_views": 4,
+    "mean_of_views": 0.9643835227516072,
+    "worst_view": "03-03-profile-head",
+    "worst": 1.504942213087304
+   },
+   "silhouette.p95_abs_mm": {
+    "n_views": 4,
+    "mean_of_views": 5.711495915685215,
+    "worst_view": "03-05-back-head",
+    "worst": 6.249516895721096
+   },
+   "silhouette.mean_px": {
+    "n_views": 4,
+    "mean_of_views": -1.8001939018914015,
+    "worst_view": null,
+    "worst": NaN
+   },
+   "color.median_de00": {
+    "n_views": 4,
+    "mean_of_views": 40.53234260699475,
+    "worst_view": "03-03-profile-head",
+    "worst": 40.58384285109769
+   },
+   "color.p90_de00": {
+    "n_views": 4,
+    "mean_of_views": 47.902627737385174,
+    "worst_view": "03-05-back-head",
+    "worst": 48.638455878947646
+   },
+   "image.psnr_hair": {
+    "n_views": 4,
+    "mean_of_views": 7.205940097593643,
+    "worst_view": "03-05-back-head",
+    "worst": 7.164722812123619
+   },
+   "image.ssim_hair": {
+    "n_views": 4,
+    "mean_of_views": 0.35079575274206987,
+    "worst_view": "03-02-45-degree-head",
+    "worst": 0.3367028172952715
+   },
+   "image.gmsd_hair": {
+    "n_views": 4,
+    "mean_of_views": 0.2823444209248664,
+    "worst_view": "03-05-back-head",
+    "worst": 0.2956640950453107
+   },
+   "depth.median_abs_mm": {
+    "n_views": 4,
+    "mean_of_views": 4.859216511249542,
+    "worst_view": "03-05-back-head",
+    "worst": 6.37856125831604
+   },
+   "depth.p95_abs_mm": {
+    "n_views": 4,
+    "mean_of_views": 22.628138959407806,
+    "worst_view": "03-01-front-head",
+    "worst": 24.719059467315674
+   },
+   "depth.mean_signed_mm": {
+    "n_views": 4,
+    "mean_of_views": -0.6294642330316566,
+    "worst_view": null,
+    "worst": NaN
+   }
+  },
+  "dev_validation": {
+   "views": [
+    "03-04-3-quartes-back-head",
+    "orbit_y000",
+    "orbit_y030",
+    "orbit_y060",
+    "orbit_y090",
+    "orbit_y120",
+    "orbit_y150",
+    "orbit_y180",
+    "orbit_y210",
+    "orbit_y240",
+    "orbit_y270",
+    "orbit_y300",
+    "orbit_y330",
+    "orbit_y000_p+40",
+    "orbit_y180_p+40"
+   ],
+   "hair_iou": {
+    "n_views": 15,
+    "n_views_without_denominator": 0,
+    "num": 3824461,
+    "den": 4078152,
+    "pooled": 0.9377926570662398,
+    "mean_of_views": 0.9331926722421026,
+    "worst_view": "orbit_y030",
+    "worst": 0.8662083992346233
+   },
+   "hair_precision": {
+    "n_views": 15,
+    "n_views_without_denominator": 0,
+    "num": 3824461,
+    "den": 3922528,
+    "pooled": 0.9749990312369982,
+    "mean_of_views": 0.9735242996930894,
+    "worst_view": "orbit_y030",
+    "worst": 0.9380344951491196
+   },
+   "hair_recall": {
+    "n_views": 15,
+    "n_views_without_denominator": 0,
+    "num": 3824461,
+    "den": 3980085,
+    "pooled": 0.9608993275269246,
+    "mean_of_views": 0.9573134181512716,
+    "worst_view": "orbit_y030",
+    "worst": 0.9187817854398489
+   },
+   "fg_iou": {
+    "n_views": 15,
+    "n_views_without_denominator": 0,
+    "num": 5403566,
+    "den": 5583891,
+    "pooled": 0.9677062105975922,
+    "mean_of_views": 0.9677310523990987,
+    "worst_view": "03-04-3-quartes-back-head",
+    "worst": 0.9197161906602432
+   },
+   "soft_iou": {
+    "n_views": 15,
+    "n_views_without_denominator": 0,
+    "num": 3827429.414800786,
+    "den": 4083458.9958796506,
+    "pooled": 0.9373008076395019,
+    "mean_of_views": 0.9326729425671326,
+    "worst_view": "orbit_y030",
+    "worst": 0.8652941023116671
+   },
+   "hair_outside_target": {
+    "n_views": 15,
+    "n_views_without_denominator": 0,
+    "num": 98067,
+    "den": 3922528,
+    "pooled": 0.02500096876300182,
+    "mean_of_views": 0.026475700306910602,
+    "worst_view": "orbit_y030",
+    "worst": 0.06196550485088034
+   },
+   "skin_false_hair": {
+    "n_views": 15,
+    "n_views_without_denominator": 0,
+    "num": 40735,
+    "den": 1546474,
+    "pooled": 0.02634056569977898,
+    "mean_of_views": 0.06812338172989779,
+    "worst_view": "orbit_y150",
+    "worst": 0.24586953861216498
+   },
+   "coverage_ratio": {
+    "n_views": 15,
+    "mean_of_views": 0.9834137193973422,
+    "worst_view": "03-04-3-quartes-back-head",
+    "worst": 0.9506240492814694
+   },
+   "boundary.f_score": {
+    "n_views": 15,
+    "mean_of_views": 0.4102139406892577,
+    "worst_view": "03-04-3-quartes-back-head",
+    "worst": 0.15345315116167313
+   },
+   "silhouette.median_abs_px": {
+    "n_views": 15,
+    "mean_of_views": 4.0432055829192,
+    "worst_view": "03-04-3-quartes-back-head",
+    "worst": 10.313708498984761
+   },
+   "silhouette.p95_abs_px": {
+    "n_views": 15,
+    "mean_of_views": 21.659183211610728,
+    "worst_view": "03-04-3-quartes-back-head",
+    "worst": 35.76955262170047
+   },
+   "silhouette.median_abs_mm": {
+    "n_views": 15,
+    "mean_of_views": 1.573119234395187,
+    "worst_view": "03-04-3-quartes-back-head",
+    "worst": 4.4721994711330435
+   },
+   "silhouette.p95_abs_mm": {
+    "n_views": 15,
+    "mean_of_views": 8.35739952865114,
+    "worst_view": "03-04-3-quartes-back-head",
+    "worst": 15.510286560181633
+   },
+   "silhouette.mean_px": {
+    "n_views": 15,
+    "mean_of_views": -0.08994823318853488,
+    "worst_view": null,
+    "worst": NaN
+   },
+   "color.median_de00": {
+    "n_views": 15,
+    "mean_of_views": 40.515143867584946,
+    "worst_view": "orbit_y000",
+    "worst": 40.58384285109769
+   },
+   "color.p90_de00": {
+    "n_views": 15,
+    "mean_of_views": 47.71368628367991,
+    "worst_view": "orbit_y180",
+    "worst": 48.17089021610623
+   },
+   "image.psnr_hair": {
+    "n_views": 15,
+    "mean_of_views": 7.205452198853645,
+    "worst_view": "orbit_y270",
+    "worst": 7.167942465388377
+   },
+   "image.ssim_hair": {
+    "n_views": 15,
+    "mean_of_views": 0.37564427189972455,
+    "worst_view": "orbit_y330",
+    "worst": 0.3403567437675673
+   },
+   "image.gmsd_hair": {
+    "n_views": 15,
+    "mean_of_views": 0.2846440765354681,
+    "worst_view": "orbit_y180",
+    "worst": 0.29396958790080174
+   },
+   "depth.median_abs_mm": {
+    "n_views": 15,
+    "mean_of_views": 4.298841953277588,
+    "worst_view": "orbit_y180",
+    "worst": 6.0759782791137695
+   },
+   "depth.p95_abs_mm": {
+    "n_views": 15,
+    "mean_of_views": 22.192642490069066,
+    "worst_view": "orbit_y120",
+    "worst": 30.928200483322144
+   },
+   "depth.mean_signed_mm": {
+    "n_views": 15,
+    "mean_of_views": 0.32033046184693625,
+    "worst_view": null,
+    "worst": NaN
+   }
+  },
+  "gap": {
+   "hair_iou_fit_minus_dev_validation": -0.003455636310727872
+  }
+ },
+ "extent": {
+  "bins": {
+   "az_step_deg": 15.0,
+   "el_step_deg": 15.0,
+   "percentile": 98.0,
+   "min_points": 8
+  },
+  "zones": {
+   "crown": {
+    "n_bins": 65,
+    "mean_signed_mm": -0.9255134900553234,
+    "mean_abs_mm": 4.072374957833603,
+    "max_abs_mm": 17.86305363915748,
+    "ref_only_bins": 1,
+    "pred_only_bins": 0
+   },
+   "front": {
+    "n_bins": 0,
+    "mean_signed_mm": NaN,
+    "mean_abs_mm": NaN,
+    "max_abs_mm": NaN,
+    "ref_only_bins": 0,
+    "pred_only_bins": 0
+   },
+   "temple_left": {
+    "n_bins": 11,
+    "mean_signed_mm": -2.872534030189965,
+    "mean_abs_mm": 3.0714721471272353,
+    "max_abs_mm": 9.87161171691736,
+    "ref_only_bins": 0,
+    "pred_only_bins": 0
+   },
+   "temple_right": {
+    "n_bins": 12,
+    "mean_signed_mm": 0.315789541088976,
+    "mean_abs_mm": 2.2749652178491364,
+    "max_abs_mm": 3.8883595344549606,
+    "ref_only_bins": 0,
+    "pred_only_bins": 0
+   },
+   "occiput": {
+    "n_bins": 24,
+    "mean_signed_mm": -1.6649589898105852,
+    "mean_abs_mm": 5.02202106272433,
+    "max_abs_mm": 18.68567842785837,
+    "ref_only_bins": 0,
+    "pred_only_bins": 0
+   },
+   "nape": {
+    "n_bins": 19,
+    "mean_signed_mm": -2.8649839512638535,
+    "mean_abs_mm": 6.4583237513237215,
+    "max_abs_mm": 14.58535514041595,
+    "ref_only_bins": 0,
+    "pred_only_bins": 1
+   },
+   "side_low_left": {
+    "n_bins": 1,
+    "mean_signed_mm": -2.5207774053829652,
+    "mean_abs_mm": 2.5207774053829652,
+    "max_abs_mm": 2.5207774053829652,
+    "ref_only_bins": 1,
+    "pred_only_bins": 0
+   },
+   "side_low_right": {
+    "n_bins": 1,
+    "mean_signed_mm": -4.171364025413488,
+    "mean_abs_mm": 4.171364025413488,
+    "max_abs_mm": 4.171364025413488,
+    "ref_only_bins": 1,
+    "pred_only_bins": 0
+   },
+   "front_low": {
+    "n_bins": 0,
+    "mean_signed_mm": NaN,
+    "mean_abs_mm": NaN,
+    "max_abs_mm": NaN,
+    "ref_only_bins": 0,
+    "pred_only_bins": 0
+   }
+  },
+  "all": {
+   "n_bins": 133,
+   "mean_signed_mm": -1.4214483379915914,
+   "mean_abs_mm": 4.328713884985748,
+   "max_abs_mm": 18.68567842785837,
+   "ref_only_bins": 3,
+   "pred_only_bins": 1
+  }
+ }
+}

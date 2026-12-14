@@ -1,0 +1,61 @@
+{
+  "in_blend": "C:\\Users\\Public\\Documents\\Github\\model-workflow\\claude-charbaby\\out\\hair_v2_vela\\00_base\\skin_baked_ear_aligned.blend",
+  "studio_cfg_json": "C:\\Users\\Public\\Documents\\Github\\model-workflow\\claude-charbaby\\out\\hair_v3_engine\\vela_iter7_gpt26\\_studio_cfg_6view.json",
+  "strands_npz": "C:\\Users\\Public\\Documents\\Github\\model-workflow\\claude-charbaby\\out\\hair_v3_engine\\vela_iter7_gpt26\\02_track1_cycles\\vela_iter7_gpt26_track1.npz",
+  "root_cap_npz": "C:\\Users\\Public\\Documents\\Github\\model-workflow\\claude-charbaby\\out\\hair_v3_engine\\vela_iter7_gpt26\\02_track1_cycles\\vela_iter7_gpt26_root_cap.npz",
+  "hair_light_gains": {
+    "front": 1.18,
+    "side": 1.05,
+    "back": 1.38,
+    "top": 1.05
+  },
+  "max_bounces": 32,
+  "transmission_bounces": 32,
+  "curve_shape": "ROUNDED",
+  "out_dir": "C:\\Users\\Public\\Documents\\Github\\model-workflow\\claude-charbaby\\out\\hair_v3_engine\\vela_iter7_gpt26\\02_track1_cycles",
+  "res": 384,
+  "samples": 16,
+  "prefix": "cal_p1",
+  "use_point_color": true,
+  "view_names": [
+    "03-01-front-head",
+    "03-03-profile-head",
+    "03-05-back-head",
+    "03-06-left-profile-head"
+  ],
+  "hair_material": {
+    "root_rgb_lin": [
+      0.30603199999999997,
+      0.24756599999999998,
+      0.231632
+    ],
+    "mid_rgb_lin": [
+      0.4936,
+      0.3993,
+      0.3736
+    ],
+    "tip_rgb_lin": [
+      0.54296,
+      0.43923,
+      0.41096
+    ],
+    "root_cap_rgb_lin": [
+      0.355392,
+      0.287496,
+      0.268992
+    ],
+    "root_cap_opacity": 0.9,
+    "color_scale": [
+      1.0,
+      1.0,
+      1.0
+    ],
+    "roughness": 0.27,
+    "radial_roughness": 0.36,
+    "coat": 0.05,
+    "cuticle_angle_deg": 2.0,
+    "random_color": 0.06,
+    "root_radius_m": 0.000185,
+    "tip_radius_m": 7.2e-05
+  }
+}

@@ -1,0 +1,522 @@
+{
+  "in_blend": "C:\\Users\\Public\\Documents\\Github\\model-workflow\\claude-charbaby\\out\\hair_v2_vela\\00_base\\skin_baked_ear_aligned.blend",
+  "out_dir": "C:\\Users\\Public\\Documents\\Github\\model-workflow\\claude-charbaby\\out\\hair_v2_vela\\00_base\\studio_bald",
+  "head_center": [
+    -1.931897155690759e-06,
+    -0.09825948512586734,
+    1.5617368946534709
+  ],
+  "z_chin": 1.486653882932969,
+  "res": 768,
+  "samples": 64,
+  "views": {
+    "03-01-front-head": {
+      "name": "03-01-front-head",
+      "kind": "front",
+      "image_path": "C:\\Users\\Public\\Documents\\Github\\model-workflow\\claude-charbaby\\out\\_external\\comfy_input_characters\\vela_marr\\03-01-front-head.png",
+      "width": 1254,
+      "height": 1254,
+      "K": [
+        [
+          3385.8,
+          0.0,
+          627.0
+        ],
+        [
+          0.0,
+          3385.8,
+          627.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "R": [
+        [
+          0.9996090292615317,
+          0.02240108417655805,
+          -0.016732604296185723
+        ],
+        [
+          -0.014327813553081058,
+          -0.1035120206567339,
+          -0.994524999855885
+        ],
+        [
+          -0.02401046391901079,
+          0.9943759113168796,
+          -0.10315059192810881
+        ]
+      ],
+      "t": [
+        0.03030917777126665,
+        1.5470775905004779,
+        1.0466670022760216
+      ],
+      "method": "pnp_landmarks",
+      "masks_dir": "C:\\Users\\Public\\Documents\\Github\\model-workflow\\claude-charbaby\\out\\vela_marr_bald_v2_test\\00_ingest\\03-01-front-head\\masks",
+      "iid_albedo_path": "C:\\Users\\Public\\Documents\\Github\\model-workflow\\claude-charbaby\\out\\vela_marr_bald_v2_test\\00_ingest\\03-01-front-head\\iid_albedo.npy",
+      "iid_roughness_path": "C:\\Users\\Public\\Documents\\Github\\model-workflow\\claude-charbaby\\out\\vela_marr_bald_v2_test\\00_ingest\\03-01-front-head\\iid_roughness.npy",
+      "normal_path": "C:\\Users\\Public\\Documents\\Github\\model-workflow\\claude-charbaby\\out\\vela_marr_bald_v2_test\\00_ingest\\03-01-front-head\\normal.npy"
+    },
+    "03-02-45-degree-head": {
+      "name": "03-02-45-degree-head",
+      "kind": "three_quarter_right",
+      "image_path": "C:\\Users\\Public\\Documents\\Github\\model-workflow\\claude-charbaby\\out\\_external\\comfy_input_characters\\vela_marr\\03-02-45-degree-head.png",
+      "width": 1254,
+      "height": 1254,
+      "K": [
+        [
+          2508.0,
+          0.0,
+          627.0
+        ],
+        [
+          0.0,
+          2508.0,
+          627.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "R": [
+        [
+          0.9029102101531779,
+          -0.42978359738519856,
+          -0.006261934188581425
+        ],
+        [
+          -0.040221531859880505,
+          -0.06997690911166232,
+          -0.9967374080298296
+        ],
+        [
+          0.4279431980718811,
+          0.9002162471372176,
+          -0.08046942036696363
+        ]
+      ],
+      "t": [
+        -6.47502173563637e-05,
+        1.5517099410066582,
+        0.8347049954921361
+      ],
+      "method": "pnp_landmarks",
+      "masks_dir": "C:\\Users\\Public\\Documents\\Github\\model-workflow\\claude-charbaby\\out\\vela_marr_bald_v2_test\\00_ingest\\03-02-45-degree-head\\masks",
+      "iid_albedo_path": "C:\\Users\\Public\\Documents\\Github\\model-workflow\\claude-charbaby\\out\\vela_marr_bald_v2_test\\00_ingest\\03-02-45-degree-head\\iid_albedo.npy",
+      "iid_roughness_path": "C:\\Users\\Public\\Documents\\Github\\model-workflow\\claude-charbaby\\out\\vela_marr_bald_v2_test\\00_ingest\\03-02-45-degree-head\\iid_roughness.npy",
+      "normal_path": "C:\\Users\\Public\\Documents\\Github\\model-workflow\\claude-charbaby\\out\\vela_marr_bald_v2_test\\00_ingest\\03-02-45-degree-head\\normal.npy"
+    },
+    "03-03-profile-head": {
+      "name": "03-03-profile-head",
+      "kind": "profile_right",
+      "image_path": "C:\\Users\\Public\\Documents\\Github\\model-workflow\\claude-charbaby\\out\\_external\\comfy_input_characters\\vela_marr\\03-03-profile-head.png",
+      "width": 1254,
+      "height": 1254,
+      "K": [
+        [
+          3385.8,
+          0.0,
+          627.0
+        ],
+        [
+          0.0,
+          3385.8,
+          627.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "R": [
+        [
+          0.4203433719306278,
+          -0.9063113912497435,
+          -0.04371626430682639
+        ],
+        [
+          0.005792804961524867,
+          0.050858813224233024,
+          -0.9986890529729964
+        ],
+        [
+          0.9073466223470872,
+          0.4195390842440987,
+          0.026628250166982132
+        ]
+      ],
+      "t": [
+        0.03485847594316288,
+        1.5658125556487423,
+        0.865151203555065
+      ],
+      "method": "silhouette_orbit+landmarks",
+      "masks_dir": "C:\\Users\\Public\\Documents\\Github\\model-workflow\\claude-charbaby\\out\\vela_marr_bald_v2_test\\00_ingest\\03-03-profile-head\\masks",
+      "iid_albedo_path": "C:\\Users\\Public\\Documents\\Github\\model-workflow\\claude-charbaby\\out\\vela_marr_bald_v2_test\\00_ingest\\03-03-profile-head\\iid_albedo.npy",
+      "iid_roughness_path": "C:\\Users\\Public\\Documents\\Github\\model-workflow\\claude-charbaby\\out\\vela_marr_bald_v2_test\\00_ingest\\03-03-profile-head\\iid_roughness.npy",
+      "normal_path": "C:\\Users\\Public\\Documents\\Github\\model-workflow\\claude-charbaby\\out\\vela_marr_bald_v2_test\\00_ingest\\03-03-profile-head\\normal.npy",
+      "method_detail": "silhouette_orbit+near_side_landmarks",
+      "solve": {
+        "method": "silhouette_orbit+near_side_landmarks",
+        "yaw_deg": 65.19,
+        "elev_deg": -1.53,
+        "roll_deg": -2.51,
+        "dist_m": 0.8653,
+        "shift_m": [
+          0.05615,
+          0.00049
+        ],
+        "focal_px": 3385.8,
+        "silhouette_residual_px": 1.96,
+        "silhouette_rows": 96,
+        "near_side_landmark_residual_px": 11.55,
+        "near_side_landmark_ids": [
+          33,
+          133,
+          61,
+          70,
+          46,
+          129,
+          234
+        ],
+        "near_side_landmark_err_px": [
+          6.4,
+          11.3,
+          3.4,
+          5.2,
+          6.6,
+          7.9,
+          95.6
+        ],
+        "yaw_scan": [
+          [
+            42.0,
+            23.61
+          ],
+          [
+            46.0,
+            19.8
+          ],
+          [
+            50.0,
+            16.8
+          ],
+          [
+            54.0,
+            15.34
+          ],
+          [
+            58.0,
+            13.13
+          ],
+          [
+            60.0,
+            10.83
+          ],
+          [
+            62.0,
+            9.15
+          ],
+          [
+            64.0,
+            8.07
+          ],
+          [
+            66.0,
+            7.67
+          ],
+          [
+            70.0,
+            11.19
+          ],
+          [
+            74.0,
+            15.01
+          ],
+          [
+            78.0,
+            17.06
+          ],
+          [
+            82.0,
+            17.47
+          ],
+          [
+            86.0,
+            18.59
+          ],
+          [
+            90.0,
+            19.15
+          ]
+        ],
+        "pipeline_camera_before": {
+          "kind": "profile_right",
+          "method": "profile_calibrated",
+          "yaw_deg": 95.3,
+          "K": [
+            [
+              2508.0,
+              0.0,
+              627.0
+            ],
+            [
+              0.0,
+              2508.0,
+              627.0
+            ],
+            [
+              0.0,
+              0.0,
+              1.0
+            ]
+          ],
+          "R": [
+            [
+              6.405132834369498e-17,
+              -0.999999999999,
+              0.0
+            ],
+            [
+              0.0,
+              0.0,
+              -0.9999999999974616
+            ],
+            [
+              0.9999999999984616,
+              6.405132834366049e-17,
+              0.0
+            ]
+          ],
+          "t": [
+            -0.03913811414466663,
+            1.5617428278682721,
+            0.6484232960470562
+          ]
+        }
+      }
+    },
+    "03-05-back-head": {
+      "name": "03-05-back-head",
+      "kind": "back",
+      "image_path": "C:\\Users\\Public\\Documents\\Github\\model-workflow\\claude-charbaby\\out\\_external\\comfy_input_characters\\vela_marr\\03-05-back-head.png",
+      "masks_dir": "C:\\Users\\Public\\Documents\\Github\\model-workflow\\claude-charbaby\\out\\vela_marr_bald_v2_test\\00_ingest\\03-05-back-head\\masks",
+      "width": 1254,
+      "height": 1254,
+      "K": [
+        [
+          3385.8,
+          0.0,
+          627.0
+        ],
+        [
+          0.0,
+          3385.8,
+          627.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "R": [
+        [
+          -0.9978201562937873,
+          0.06599193658199443,
+          0.0
+        ],
+        [
+          -0.006812478425361496,
+          -0.10300695265543944,
+          -0.9946573067355128
+        ],
+        [
+          -0.06563936190690733,
+          -0.9924891092655869,
+          0.10323198224220999
+        ]
+      ],
+      "t": [
+        -0.002461373283399292,
+        1.5277688436482264,
+        0.6051904246106491
+      ],
+      "method": "back_shoulder_silhouette_calibrated",
+      "calibration": {
+        "yaw_deg": 176.22,
+        "elev_deg": -5.93,
+        "dist_m": 0.8639,
+        "shift_m": [
+          -0.00894,
+          -0.0155
+        ],
+        "focal_px": 3385.8,
+        "y_min_frac": 0.64,
+        "lower_silhouette_iou": 0.946
+      }
+    },
+    "03-04-3-quartes-back-head": {
+      "name": "03-04-3-quartes-back-head",
+      "kind": "three_quarter_back_heldout",
+      "width": 1254,
+      "height": 1254,
+      "K": [
+        [
+          3385.8,
+          0.0,
+          627.0
+        ],
+        [
+          0.0,
+          3385.8,
+          627.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "R": [
+        [
+          -0.6903700077083879,
+          -0.723011315430479,
+          0.025374991944996237
+        ],
+        [
+          -0.07955613582531776,
+          0.04100906921686997,
+          -0.995986484594299
+        ],
+        [
+          0.7190688935764528,
+          -0.6896179333525587,
+          -0.08583141784499318
+        ]
+      ],
+      "t": [
+        -0.06226382353123987,
+        1.5623543350623905,
+        0.9654342159970087
+      ],
+      "image_path": "C:\\Users\\Public\\Documents\\Github\\model-workflow\\claude-charbaby\\out\\_external\\comfy_input_characters\\vela_marr\\03-04-3-quartes-back-head.png",
+      "masks_dir": "C:\\Users\\Public\\Documents\\Github\\model-workflow\\claude-charbaby\\out\\vela_marr_bald_v2_test\\00_ingest\\03-04-3-quartes-back-head\\masks",
+      "method": "heldout_ear_silhouette_calibrated",
+      "calib_score": 0.6452
+    },
+    "03-06-left-profile-head": {
+      "name": "03-06-left-profile-head",
+      "kind": "profile_left_synthesized",
+      "width": 1254,
+      "height": 1254,
+      "K": [
+        [
+          3385.8,
+          0.0,
+          627.0
+        ],
+        [
+          0.0,
+          3385.8,
+          627.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "R": [
+        [
+          0.4203433719306278,
+          0.9063113912497435,
+          0.04371626430682639
+        ],
+        [
+          -0.005792804961524867,
+          0.050858813224233024,
+          -0.9986890529729964
+        ],
+        [
+          -0.9073466223470872,
+          0.4195390842440987,
+          0.026628250166982132
+        ]
+      ],
+      "t": [
+        -0.03485685182283365,
+        1.5658125332665356,
+        0.8651476977543472
+      ]
+    }
+  },
+  "sss_weight": 0.2,
+  "spec_ior_level": 0.32,
+  "world_cam_rgb": [
+    0.145,
+    0.139,
+    0.145
+  ],
+  "shirt_rgb": [
+    0.048,
+    0.047,
+    0.056
+  ],
+  "tee": true,
+  "rig_follow_camera": false,
+  "rig_mirror": false,
+  "light_energy_scale": 1.0,
+  "light_scale": {
+    "Key": 0.961,
+    "Fill": 1.595,
+    "SideKeyR": 0.507,
+    "Clamshell": 1.369,
+    "Top": 0.149,
+    "BackKeyL": 0.39,
+    "BackKeyR": 0.295
+  },
+  "view_light_gain": {
+    "03-02-45-degree-head": 1.045,
+    "03-03-profile-head": 1.026,
+    "03-05-back-head": 1.062,
+    "03-04-3-quartes-back-head": 1.05,
+    "03-06-left-profile-head": 1.026
+  },
+  "view_pose": {
+    "03-03-profile-head": {
+      "torso_yaw_deg": -48.2
+    },
+    "03-06-left-profile-head": {
+      "torso_yaw_deg": 48.2
+    }
+  },
+  "collar_line": [
+    [
+      -0.0604,
+      1.4108
+    ],
+    [
+      0.0276,
+      1.4285
+    ]
+  ],
+  "collar_fit": [
+    1.42154,
+    0.23541,
+    0.03275
+  ],
+  "collar_y_range": [
+    -0.1234,
+    0.0279
+  ],
+  "skin_sat": 1.25,
+  "skin_val": 0.9
+}

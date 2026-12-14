@@ -1,0 +1,77 @@
+{
+  "in_blend": "C:\\Users\\Public\\Documents\\Github\\model-workflow\\claude-charbaby\\out\\rexThorbo_bald_clean_v5\\03_skin\\skin_baked.blend",
+  "studio_cfg_json": "C:\\Users\\Public\\Documents\\Github\\model-workflow\\claude-charbaby\\benchmarks\\hair\\data\\stored_baseline\\thorbo_v5_hair_beard\\00_base\\studio_render_cfg_5view.json",
+  "strands_npz": "C:\\Users\\Public\\Documents\\Github\\model-workflow\\claude-charbaby\\benchmarks\\hair\\data\\stored_baseline\\thorbo_v5_hair_beard\\02_track1_cycles\\thorbo_v5_track1_125k.npz",
+  "beard_strands_npz": "C:\\Users\\Public\\Documents\\Github\\model-workflow\\claude-charbaby\\benchmarks\\hair\\data\\stored_baseline\\thorbo_v5_hair_beard\\02_track1_cycles\\thorbo_v5_beard_42k.npz",
+  "hair_light_gains": {
+    "front": 2.2,
+    "side": 0.283,
+    "back": 0.214,
+    "top": 0.7
+  },
+  "max_bounces": 32,
+  "transmission_bounces": 32,
+  "curve_shape": "THICK",
+  "out_dir": "C:\\Users\\Public\\Documents\\Github\\model-workflow\\claude-charbaby\\benchmarks\\hair\\runs\\parity-02\\thorbo_v5_hair_beard\\cap_without_cap",
+  "res": 768,
+  "samples": 8,
+  "prefix": "track1_cycles",
+  "use_point_color": true,
+  "view_names": [
+    "03-01-head-front",
+    "03-02-head-45-degree",
+    "03-03-head-profile",
+    "03-04-head-3quarter-back",
+    "03-05-head-back"
+  ],
+  "hair_material": {
+    "root_rgb_lin": [
+      0.013588714599609376,
+      0.012,
+      0.012
+    ],
+    "mid_rgb_lin": [
+      0.0301971435546875,
+      0.018035888671875,
+      0.0173492431640625
+    ],
+    "tip_rgb_lin": [
+      0.034726715087890624,
+      0.02074127197265625,
+      0.019951629638671874
+    ],
+    "root_cap_rgb_lin": [
+      0.045,
+      0.03,
+      0.018
+    ],
+    "root_cap_opacity": 0.94,
+    "color_scale": [
+      0.12263782227710943,
+      0.05,
+      0.05
+    ],
+    "roughness": 0.26,
+    "radial_roughness": 0.3,
+    "coat": 0.0,
+    "ior": 1.46,
+    "cuticle_angle_deg": 2.0,
+    "random_color": 0.08,
+    "root_radius_m": 0.000175,
+    "tip_radius_m": 5.8e-05
+  },
+  "beard_material": {
+    "color_scale": [
+      0.24,
+      0.14,
+      0.08
+    ],
+    "root_radius_m": 6.8e-05,
+    "tip_radius_m": 2.6e-05,
+    "roughness": 0.28,
+    "radial_roughness": 0.32,
+    "coat": 0.0,
+    "ior": 1.46,
+    "random_color": 0.1
+  }
+}

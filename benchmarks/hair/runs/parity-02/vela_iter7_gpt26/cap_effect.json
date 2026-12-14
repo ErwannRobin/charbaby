@@ -1,0 +1,66 @@
+{
+ "has_cap": true,
+ "per_view": {
+  "03-01-front-head": {
+   "mask_px_with_cap": 94120,
+   "mask_px_without_cap": 88414,
+   "cap_only_px": 5706,
+   "cap_only_share_of_mask": 0.06062473438164046
+  },
+  "03-02-45-degree-head": {
+   "mask_px_with_cap": 90128,
+   "mask_px_without_cap": 86799,
+   "cap_only_px": 3329,
+   "cap_only_share_of_mask": 0.03693635718089828
+  },
+  "03-03-profile-head": {
+   "mask_px_with_cap": 138278,
+   "mask_px_without_cap": 136196,
+   "cap_only_px": 2082,
+   "cap_only_share_of_mask": 0.01505662505966242
+  },
+  "03-04-3-quartes-back-head": {
+   "mask_px_with_cap": 198995,
+   "mask_px_without_cap": 198811,
+   "cap_only_px": 184,
+   "cap_only_share_of_mask": 0.0009246463478981884
+  },
+  "03-05-back-head": {
+   "mask_px_with_cap": 247334,
+   "mask_px_without_cap": 247312,
+   "cap_only_px": 22,
+   "cap_only_share_of_mask": 8.894854730849781e-05
+  },
+  "03-06-left-profile-head": {
+   "mask_px_with_cap": 125723,
+   "mask_px_without_cap": 121237,
+   "cap_only_px": 4486,
+   "cap_only_share_of_mask": 0.035681617524239796
+  },
+  "novel_minus90_right_ear": {
+   "mask_px_with_cap": 154969,
+   "mask_px_without_cap": 152899,
+   "cap_only_px": 2070,
+   "cap_only_share_of_mask": 0.013357510211719763
+  },
+  "novel_plus135_3qback_left": {
+   "mask_px_with_cap": 240995,
+   "mask_px_without_cap": 239924,
+   "cap_only_px": 1071,
+   "cap_only_share_of_mask": 0.004444075603228283
+  },
+  "novel_plus45_front_left": {
+   "mask_px_with_cap": 94916,
+   "mask_px_without_cap": 89775,
+   "cap_only_px": 5141,
+   "cap_only_share_of_mask": 0.05416368157107337
+  },
+  "novel_plus90_left_ear": {
+   "mask_px_with_cap": 163604,
+   "mask_px_without_cap": 160072,
+   "cap_only_px": 3532,
+   "cap_only_share_of_mask": 0.021588714212366446
+  }
+ },
+ "worst_cap_only_share": 0.06062473438164046
+}

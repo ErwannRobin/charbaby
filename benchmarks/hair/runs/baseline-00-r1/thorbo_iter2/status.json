@@ -1,0 +1,27 @@
+{
+ "run_name": "thorbo_iter2",
+ "run_id": "baseline-00-r1",
+ "driver": "C:\\Users\\Public\\Documents\\Github\\model-workflow\\claude-charbaby\\out\\hair_v3_engine\\thorbo\\01_run_thorbo_v3_tracks123.py",
+ "driver_sha256": "57297fcb7cbbf1577adc59cec112adb395de6a6ff036c00b8178b67287a7e4d9",
+ "argv": [
+  "--iter-name",
+  "thorbo_iter2"
+ ],
+ "command": [
+  "C:\\Users\\Public\\Documents\\Github\\model-workflow\\charbaby\\.venv\\Scripts\\python.exe",
+  "-u",
+  "-m",
+  "charbaby.hairbench._driver_launcher",
+  "C:\\Users\\Public\\Documents\\Github\\model-workflow\\claude-charbaby\\out\\hair_v3_engine\\thorbo\\01_run_thorbo_v3_tracks123.py",
+  "--iter-name",
+  "thorbo_iter2"
+ ],
+ "started_utc": "2026-12-11T16:36:55+00:00",
+ "elapsed_s": 212.39,
+ "returncode": 0,
+ "timed_out": false,
+ "gpu_peak": {
+  "peak_allocated_mb": 4795.6,
+  "peak_reserved_mb": 5422.0
+ }
+}

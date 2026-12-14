@@ -1,0 +1,1 @@
+C:\Users\Public\Documents\Github\model-workflow\claude-charbaby\src\charbaby\hairbench\__main__.py reconstruct --case benchmarks/hair/manifests/cases/rex_4v.json --run-id general-g4air16-full --set far_air_dilate_px=16

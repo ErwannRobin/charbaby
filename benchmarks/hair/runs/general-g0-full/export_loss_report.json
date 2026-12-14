@@ -1,0 +1,36 @@
+{
+ "vela_4v": {
+  "groom_npz": {
+   "max_abs_error_mm": 0.0,
+   "attributes_lost": []
+  },
+  "cbhair_v2": {
+   "guide_ctrl_max_abs_error_mm": 0.48828125,
+   "root_max_abs_error_mm": 0.48828125,
+   "attributes_lost": [
+    "strands",
+    "child_guide_idx",
+    "child_guide_w",
+    "strand_layer"
+   ],
+   "bytes": 113330
+  }
+ },
+ "rex_4v": {
+  "groom_npz": {
+   "max_abs_error_mm": 0.0,
+   "attributes_lost": []
+  },
+  "cbhair_v2": {
+   "guide_ctrl_max_abs_error_mm": 0.48828125,
+   "root_max_abs_error_mm": 0.48828125,
+   "attributes_lost": [
+    "strands",
+    "child_guide_idx",
+    "child_guide_w",
+    "strand_layer"
+   ],
+   "bytes": 111299
+  }
+ }
+}

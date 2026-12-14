@@ -1,0 +1,21 @@
+{
+  "rendered": {
+    "03-01-front-head": {
+      "rgb": "C:\\Users\\Public\\Documents\\Github\\model-workflow\\claude-charbaby\\out\\hair_v3_engine\\vela_iter7_gpt26\\02_track1_cycles\\cal_p1_03-01-front-head.png",
+      "mask": "C:\\Users\\Public\\Documents\\Github\\model-workflow\\claude-charbaby\\out\\hair_v3_engine\\vela_iter7_gpt26\\02_track1_cycles\\cal_p1_mask_03-01-front-head.png"
+    },
+    "03-03-profile-head": {
+      "rgb": "C:\\Users\\Public\\Documents\\Github\\model-workflow\\claude-charbaby\\out\\hair_v3_engine\\vela_iter7_gpt26\\02_track1_cycles\\cal_p1_03-03-profile-head.png",
+      "mask": "C:\\Users\\Public\\Documents\\Github\\model-workflow\\claude-charbaby\\out\\hair_v3_engine\\vela_iter7_gpt26\\02_track1_cycles\\cal_p1_mask_03-03-profile-head.png"
+    },
+    "03-05-back-head": {
+      "rgb": "C:\\Users\\Public\\Documents\\Github\\model-workflow\\claude-charbaby\\out\\hair_v3_engine\\vela_iter7_gpt26\\02_track1_cycles\\cal_p1_03-05-back-head.png",
+      "mask": "C:\\Users\\Public\\Documents\\Github\\model-workflow\\claude-charbaby\\out\\hair_v3_engine\\vela_iter7_gpt26\\02_track1_cycles\\cal_p1_mask_03-05-back-head.png"
+    },
+    "03-06-left-profile-head": {
+      "rgb": "C:\\Users\\Public\\Documents\\Github\\model-workflow\\claude-charbaby\\out\\hair_v3_engine\\vela_iter7_gpt26\\02_track1_cycles\\cal_p1_03-06-left-profile-head.png",
+      "mask": "C:\\Users\\Public\\Documents\\Github\\model-workflow\\claude-charbaby\\out\\hair_v3_engine\\vela_iter7_gpt26\\02_track1_cycles\\cal_p1_mask_03-06-left-profile-head.png"
+    }
+  },
+  "backend": "CYCLES_OPTIX"
+}

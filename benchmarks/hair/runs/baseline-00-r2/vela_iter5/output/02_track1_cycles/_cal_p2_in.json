@@ -1,0 +1,45 @@
+{
+  "in_blend": "C:\\Users\\Public\\Documents\\Github\\model-workflow\\claude-charbaby\\out\\hair_v2_vela\\00_base\\skin_baked_ear_aligned.blend",
+  "studio_cfg_json": "C:\\Users\\Public\\Documents\\Github\\model-workflow\\claude-charbaby\\out\\hair_v2_vela\\00_base\\studio_bald\\_render_studio_bald_in.json",
+  "strands_npz": "C:\\Users\\Public\\Documents\\Github\\model-workflow\\claude-charbaby\\out\\hair_v3_engine\\vela_iter5\\02_track1_cycles\\vela_iter5_track1_125k.npz",
+  "out_dir": "C:\\Users\\Public\\Documents\\Github\\model-workflow\\claude-charbaby\\out\\hair_v3_engine\\vela_iter5\\02_track1_cycles",
+  "res": 384,
+  "samples": 16,
+  "prefix": "cal_p2",
+  "use_point_color": true,
+  "view_names": [
+    "03-01-front-head",
+    "03-02-45-degree-head",
+    "03-03-profile-head",
+    "03-05-back-head"
+  ],
+  "hair_material": {
+    "root_rgb_lin": [
+      0.276196,
+      0.22556199999999998,
+      0.22260399999999997
+    ],
+    "mid_rgb_lin": [
+      0.4762,
+      0.3889,
+      0.3838
+    ],
+    "tip_rgb_lin": [
+      0.533344,
+      0.43556800000000007,
+      0.429856
+    ],
+    "color_scale": [
+      1.0365991592407227,
+      0.932750940322876,
+      0.914793848991394
+    ],
+    "roughness": 0.24,
+    "radial_roughness": 0.34,
+    "coat": 0.05,
+    "cuticle_angle_deg": 2.0,
+    "random_color": 0.05,
+    "root_radius_m": 0.000205,
+    "tip_radius_m": 8.8e-05
+  }
+}

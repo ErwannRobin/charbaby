@@ -1,0 +1,17 @@
+[    8.22s] [Vela Iter5] Building Phantom-Free Omega_hair v3.4 + 2,048-guide sculpt...
+[   12.72s] [Vela Iter5 Style] HairstyleAnalysis(archetype='draped', has_part=True, part_x_m=0.025999254941940303, sweep_sign=-1.0, crown_loft_m=0.013794474303722382, below_ear_hang_m=0.1070399172604084, z_hair_min=1.4642714373767376, z_hair_max=1.7066336199641228, mean_shell_thickness_m=0.05182847944442966, color_var_lab=36.96292495727539)
+[   17.13s] [Sculpt v3 | it   1/380] meanIoU=0.7004 (03-01-=0.743 03-02-=0.617 03-03-=0.703 03-05-=0.739) bleed=18.82% gabor=0.174
+[   28.60s] [Sculpt v3 | it  60/380] meanIoU=0.8715 (03-01-=0.909 03-02-=0.874 03-03-=0.956 03-05-=0.746) bleed=2.57% gabor=0.188
+[   38.44s] [Sculpt v3 | it 120/380] meanIoU=0.8816 (03-01-=0.915 03-02-=0.881 03-03-=0.959 03-05-=0.771) bleed=2.19% gabor=0.171
+[   56.03s] [Sculpt v3 | it 180/380] meanIoU=0.8870 (03-01-=0.910 03-02-=0.888 03-03-=0.959 03-05-=0.792) bleed=2.18% gabor=0.164
+[  144.54s] [Sculpt v3 | it 240/380] meanIoU=0.8890 (03-01-=0.911 03-02-=0.888 03-03-=0.960 03-05-=0.797) bleed=2.15% gabor=0.157
+[  245.94s] [Sculpt v3 | it 300/380] meanIoU=0.8935 (03-01-=0.915 03-02-=0.888 03-03-=0.965 03-05-=0.807) bleed=1.98% gabor=0.153
+[  291.82s] [Sculpt v3 | it 360/380] meanIoU=0.8941 (03-01-=0.916 03-02-=0.888 03-03-=0.965 03-05-=0.807) bleed=1.98% gabor=0.150
+[  337.06s] [Sculpt v3 | it 380/380] meanIoU=0.8942 (03-01-=0.916 03-02-=0.888 03-03-=0.965 03-05-=0.808) bleed=1.97% gabor=0.150
+[  337.06s] [Vela Iter5 Guide Sculpt] {'03-01-front-head': 0.917, '03-02-45-degree-head': 0.888, '03-03-profile-head': 0.9686, '03-05-back-head': 0.8102} mean=0.896
+[  347.26s] [Vela Iter5 Expand 125K] {'n_strands': 125000, 'n_eval': 16, 'n_meso_clumps': 600, 'archetype': 'draped', 'penetration_pct': 0.0, 'root_drift_mm': 0.0, 'layer_counts': {'undercoat': 31608, 'body': 56154, 'canopy': 29770, 'halo': 7468}, 'baby_hair_count': 650, 'flyaway_count': 6818}
+[  347.26s] 
+[  347.26s] [Vela Iter5 Track 2] Balanced Zero-Hole Phantom-Free 768px 125K Refinement...
+[  356.63s] [Vela Iter5 Track 2 | it   1/300] loss=3.6364 (03-01-=0.826 03-02-=0.808 03-03-=0.820 03-05-=0.820) SkinB=3.96%
+[  385.92s] [Vela Iter5 Track 2 | it  75/300] loss=2.2687 (03-01-=0.888 03-02-=0.867 03-03-=0.962 03-05-=0.809) SkinB=2.04%
+[  420.81s] [Vela Iter5 Track 2 | it 150/300] loss=2.7244 (03-01-=0.883 03-02-=0.865 03-03-=0.966 03-05-=0.822) SkinB=0.46%

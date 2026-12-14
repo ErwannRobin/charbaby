@@ -1,0 +1,22 @@
+{
+ "run_name": "vela_iter7_gpt26",
+ "run_id": "baseline-00-r1",
+ "driver": "C:\\Users\\Public\\Documents\\Github\\model-workflow\\claude-charbaby\\out\\hair_v3_engine\\vela\\04e_run_vela_v3_iter7_gpt26_6view.py",
+ "driver_sha256": "fe3ebfc0c95328a8fb22e0ba14596c57cfd02606c5121158844b24c59fc81034",
+ "argv": [],
+ "command": [
+  "C:\\Users\\Public\\Documents\\Github\\model-workflow\\charbaby\\.venv\\Scripts\\python.exe",
+  "-u",
+  "-m",
+  "charbaby.hairbench._driver_launcher",
+  "C:\\Users\\Public\\Documents\\Github\\model-workflow\\claude-charbaby\\out\\hair_v3_engine\\vela\\04e_run_vela_v3_iter7_gpt26_6view.py"
+ ],
+ "started_utc": "2026-12-11T16:41:09+00:00",
+ "elapsed_s": 321.27,
+ "returncode": 0,
+ "timed_out": false,
+ "gpu_peak": {
+  "peak_allocated_mb": 6417.4,
+  "peak_reserved_mb": 7508.0
+ }
+}
